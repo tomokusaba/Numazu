@@ -233,16 +233,18 @@ function srcInline(ctx, srcs) {
   return srcs.map(([n, url]) => `<a class="ext" href="${esc(url)}" rel="noreferrer">${ctx.t(n)}</a>`).join(' ');
 }
 
+function renderPhotos(ctx, images) {
+  if (!images?.length) return '';
+  return `<div class="photo-grid">${images.map((image) => `<figure class="photo"><img src="${esc(ctx.asset(image.src))}" alt="${ctx.t(image.alt)}" loading="lazy" decoding="async" width="${image.width}" height="${image.height}"><figcaption>${ctx.t(image.caption)}</figcaption></figure>`).join('')}</div>`;
+}
+
 /** 項目（部品）の並ぶシート */
 function renderEntriesPage(ctx, data) {
   let n = 10;
   const groups = data.groups
     .map((g) => {
       const items = g.items.map((e) => { const html = renderEntry(ctx, e, n); n += 2; return html; }).join('\n');
-      const images = g.images?.length
-        ? `<div class="photo-grid">${g.images.map((image) => `<figure class="photo"><img src="${esc(ctx.asset(image.src))}" alt="${ctx.t(image.alt)}" loading="lazy" decoding="async" width="${image.width}" height="${image.height}"><figcaption>${ctx.t(image.caption)}</figcaption></figure>`).join('')}</div>`
-        : '';
-      return `<section data-group id="${esc(g.id)}"><h2>${ctx.t(g.title)}</h2>${g.lead ? `<p class="group-lead">${ctx.t(g.lead)}</p>` : ''}${images}<ol class="entries">${items}</ol></section>`;
+      return `<section data-group id="${esc(g.id)}"><h2>${ctx.t(g.title)}</h2>${g.lead ? `<p class="group-lead">${ctx.t(g.lead)}</p>` : ''}${renderPhotos(ctx, g.images)}<ol class="entries">${items}</ol></section>`;
     })
     .join('\n');
   const notes = (data.notes || []).map((x) => renderNote(ctx, x)).join('\n');
@@ -305,7 +307,7 @@ function renderSectionsPage(ctx, data, all) {
   const sections = data.sections
     .map((s) => {
       seenIds(ctx.page.key, s.id);
-      return `<section id="${esc(s.id)}"><h2>${ctx.t(s.title)}</h2>${s.lead ? `<p class="group-lead">${ctx.t(s.lead)}</p>` : ''}${s.blocks.map((b) => renderBlock(ctx, b, all)).join('\n')}</section>`;
+      return `<section id="${esc(s.id)}"><h2>${ctx.t(s.title)}</h2>${s.lead ? `<p class="group-lead">${ctx.t(s.lead)}</p>` : ''}${renderPhotos(ctx, s.images)}${s.blocks.map((b) => renderBlock(ctx, b, all)).join('\n')}</section>`;
     })
     .join('\n');
   return `<div class="pagehead"><div><h1>${ctx.t(data.h1)}</h1><p class="lead">${ctx.t(data.lead)}</p></div></div>

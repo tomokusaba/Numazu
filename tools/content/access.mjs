@@ -108,6 +108,18 @@ export const access = {
       id: 'venue',
       title: L('プラサ ヴェルデ（会場）', 'Plaza Verde (the venue)'),
       lead: L('正式名称は「ふじのくに千本松フォーラム」。会議場施設の「コンベンションぬまづ」（県）と、展示イベント施設の「キラメッセぬまづ」（市）でできている。', 'Its formal name is "Fujinokuni Senbon-matsu Forum", made up of the conference facility Convention Numazu (prefecture) and the exhibition facility Kirameisse Numazu (city).'),
+      images: [
+        {
+          src: 'assets/img/plaza-verde-entrance.jpg', width: 1800, height: 1350,
+          alt: L('ガラス張りの建物の入口。自動ドアの上に「Plaza Verde」と書かれた看板がある。', 'A glass-fronted building with a “Plaza Verde” sign above the sliding entrance doors.'),
+          caption: L('プラサ ヴェルデの入口（2026年11月14日撮影）', 'Entrance to Plaza Verde, photographed on 14 November 2026.'),
+        },
+        {
+          src: 'assets/img/plaza-verde-streetside.jpg', width: 1800, height: 1350,
+          alt: L('歩道沿いに「コンベンションぬまづ」の縦看板が立ち、白い外壁に沿ってつる植物が並ぶ。', 'A vertical “Convention Numazu” sign beside the sidewalk, with rows of climbing plants against the white facade.'),
+          caption: L('通りから見た会議棟「コンベンションぬまづ」', 'Street view of Convention Numazu, the conference building.'),
+        },
+      ],
       blocks: [
         {
           type: 'contacts',

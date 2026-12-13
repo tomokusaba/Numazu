@@ -13,4 +13,4 @@ Keep the complete photograph and its original width-to-height ratio unless the u
 - If a fixed-size frame is explicitly required, use `object-fit: contain` so the full image remains visible, and accept letterboxing.
 - Check that the source and delivered image ratios match before finishing. For dimensions `W × H`, compare `W / H`; resizing should leave that value unchanged.
 
-The current site uses the `.photo-grid` and `.photo` styles in `assets/css/site.css`, with image metadata in `tools/content/see.mjs`. Keep both aligned when adding a photo.
+The current site uses the `.photo-grid` and `.photo` styles in `assets/css/site.css`. Set the image metadata in the relevant content module (for example `tools/content/see.mjs` or `tools/content/access.mjs`).

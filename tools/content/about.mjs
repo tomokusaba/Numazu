@@ -63,7 +63,7 @@ export const about = {
         {
           type: 'p',
           t: [
-            L('戸田のイメージ写真はユーザーから提供されたもの。沼津市のフォト＆ムービーライブラリーや各施設の写真は、利用条件が確認できるまで使っていない。', 'The Heda photos were supplied by the user. We have not used photos from the City of Numazu photo library or individual facilities because their terms of use have not been confirmed.'),
+            L('戸田とプラサ ヴェルデの写真は、このガイドのためにご提供いただいたもの。沼津市のフォト＆ムービーライブラリーや各施設の公式サイトからの転載はしていない。', 'The photographs of Heda and Plaza Verde were contributed to this guide. None were reproduced from the city photo library or the venues’ websites.'),
             L('図はすべて、このガイドのために描いた原画のSVG。地図・断面図・フローは概略で、測量図や設計図ではない。', 'All figures are original SVG drawings made for this guide. The map, section, and flow are sketches, not surveys or plans.'),
             L('「ラブライブ！サンシャイン!!」など、作品の名前・キャラクター・画像には著作権があるため、市の案内へのリンクだけにとどめた。', 'Titles, characters, and images of works such as "Love Live! Sunshine!!" are copyrighted, so we only link to the city\'s guidance.'),
           ],
