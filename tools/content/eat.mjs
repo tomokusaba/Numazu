@@ -68,6 +68,18 @@ export const eat = {
             [L('時間', 'Hours'), L('9:00〜18:00（ラストオーダー 17:30）。プラサ ヴェルデの休館日は休み', '9:00–18:00 (last order 17:30); closed when Plaza Verde is closed')],
             [L('価格', 'Prices'), L('現行の価格は、公式のメニューPDFで確認してほしい。', 'For current prices, see the official menu PDF.')],
           ],
+          images: [
+            {
+              src: 'assets/img/cafe-verde-menu-poster.jpg', width: 1950, height: 2600,
+              alt: L('店頭に掲示された、ドリンクやケーキなどのCafé Verdeメニュー。', 'Café Verde menu posted at the entrance, showing drinks, cakes, and other items.'),
+              caption: L('店頭メニュー（2026年10月10日撮影）。内容・価格は変更される場合があります。', 'Menu posted at the entrance, photographed 10 October 2026. Items and prices may change.'),
+            },
+            {
+              src: 'assets/img/cafe-verde-menu-board.jpg', width: 1800, height: 1350,
+              alt: L('ドリンク、軽食、ケーキなどの品名と価格が書かれたCafé Verdeのメニューボード。', 'Café Verde menu board listing drinks, light meals, cakes, and prices.'),
+              caption: L('店頭のメニューボード（2026年10月10日撮影）。内容・価格は変更される場合があります。', 'Menu board at the entrance, photographed 10 October 2026. Items and prices may change.'),
+            },
+          ],
           first: L('軽食ならクロワッサン、甘いものならあさぎりロール。', 'A croissant for a light meal; the Asagiri roll for something sweet.'),
           voice: L('セルフ式で静かに過ごせ、ロールケーキとドリンクのセットを頼んだ人が多い。値段が手頃だという口コミが複数ある。', 'Reviews describe a quiet self-service cafe where many order a roll cake and drink set, and several call it reasonably priced.'),
           tb: T('22041730', '3.06', 7, null, null),

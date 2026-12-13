@@ -171,6 +171,7 @@ function renderEntry(ctx, e, num) {
     <p>${t(e.body)}</p>
     ${facts}
     ${srcLine(ctx, srcs)}
+    ${renderPhotos(ctx, e.images)}
   </div>
   ${days}
 </li>`;

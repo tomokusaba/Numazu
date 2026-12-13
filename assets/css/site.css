@@ -382,8 +382,8 @@ body:lang(ja) { word-break: auto-phrase; line-break: strict; }
 .pagehead .fig-wrap { max-width: 32rem; width: 100%; justify-self: end; }
 .pagehead .fig-wrap .fig { border: 1px solid var(--ink); }
 
-/* ユーザー提供の戸田の風景写真 */
-.photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0 1.5rem; }
+/* ユーザー提供写真 */
+.photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 1rem; margin: 1rem 0 1.5rem; }
 .photo { min-width: 0; border: 1px solid var(--ink); padding: 0.35rem; background: var(--paper); }
 .photo img { display: block; width: 100%; height: auto; }
 .photo figcaption { font-size: 0.82rem; padding: 0.2rem 0.35rem 0.1rem; }
