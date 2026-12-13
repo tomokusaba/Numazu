@@ -63,9 +63,9 @@ export const about = {
         {
           type: 'p',
           t: [
-            L('戸田とプラサ ヴェルデの写真は、このガイドのためにご提供いただいたもの。沼津市のフォト＆ムービーライブラリーや各施設の公式サイトからの転載はしていない。', 'The photographs of Heda and Plaza Verde were contributed to this guide. None were reproduced from the city photo library or the venues’ websites.'),
+            L('掲載している現地写真は、このガイドのためにご提供いただいたもの。沼津市のフォト＆ムービーライブラリーや各施設の公式サイトからの転載はしていない。', 'The on-location photographs were contributed to this guide. None were reproduced from the city photo library or the venues’ websites.'),
             L('図はすべて、このガイドのために描いた原画のSVG。地図・断面図・フローは概略で、測量図や設計図ではない。', 'All figures are original SVG drawings made for this guide. The map, section, and flow are sketches, not surveys or plans.'),
-            L('「ラブライブ！サンシャイン!!」など、作品の名前・キャラクター・画像には著作権があるため、市の案内へのリンクだけにとどめた。', 'Titles, characters, and images of works such as "Love Live! Sunshine!!" are copyrighted, so we only link to the city\'s guidance.'),
+            L('提供写真には、現地の看板やキャラクターの掲示が写っている。写真内の図柄だけを切り出して素材として使ってはいない。', 'The contributed photographs include signs and character displays at the locations. We have not extracted the artwork from these photographs for use as separate assets.'),
           ],
         },
       ],

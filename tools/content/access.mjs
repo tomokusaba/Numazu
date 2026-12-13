@@ -70,6 +70,23 @@ export const access = {
       id: 'station',
       title: L('沼津駅の北口と南口', 'Numazu Station: north and south exits'),
       lead: L('駅は東海道本線と御殿場線が乗り入れ、住所は大手町1-1-1。', 'The station is served by the Tokaido Main Line and the Gotemba Line; its address is Otemachi 1-1-1.'),
+      images: [
+        {
+          src: 'assets/img/numazu-north-exit-sign.jpg', width: 1800, height: 1350,
+          alt: L('「沼津駅」「北口 North Side」の看板と、その下にあるキャラクターの壁面装飾。', 'The Numazu Station and North Side signs above a wall display of illustrated characters.'),
+          caption: L('沼津駅北口の駅名看板と壁面装飾（2026年10月11日撮影）', 'Station signs and wall display at the north exit, photographed on 11 October 2026.'),
+        },
+        {
+          src: 'assets/img/numazu-north-exit-entrance.jpg', width: 1800, height: 1350,
+          alt: L('沼津駅北口の入口と、その横に続く屋根付きの歩道。', 'The entrance to Numazu Station on the north side, beside a covered walkway.'),
+          caption: L('沼津駅北口の入口（2026年11月14日撮影）', 'Numazu Station north entrance, photographed on 14 November 2026.'),
+        },
+        {
+          src: 'assets/img/numazu-north-exit-square.jpg', width: 1800, height: 1350,
+          alt: L('沼津駅北口の駅前広場。白い屋根のある歩道、バス、周辺の建物が見える。', 'The square outside Numazu Station north exit, with white walkway canopies, a bus, and surrounding buildings.'),
+          caption: L('北口を出た先の駅前広場（2026年11月14日撮影）', 'The square outside the north exit, photographed on 14 November 2026.'),
+        },
+      ],
       blocks: [
         eat.notes[0],
         {
