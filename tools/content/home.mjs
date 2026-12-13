@@ -81,7 +81,7 @@ export const home = {
     },
     about: {
       head: L('このガイドの作り方と、出典の一覧', 'How this guide was made, and its sources'),
-      body: L('取得日、確かさの印の見方、食べログや口コミの扱い、写真を使わない理由、すべての出典リンク。', 'The retrieval date, how to read the confidence marks, how Tabelog and reviews are treated, why there are no photos, and every source link.'),
+      body: L('取得日、確かさの印の見方、食べログや口コミの扱い、写真と図の方針、すべての出典リンク。', 'The retrieval date, confidence marks, how Tabelog and reviews are treated, the approach to photos and figures, and every source link.'),
       go: [['principle', L('作り方', 'Method')], ['tabelog', L('食べログ', 'Tabelog')], ['sources', L('出典', 'Sources')]],
     },
   },

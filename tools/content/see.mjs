@@ -255,6 +255,18 @@ export const see = {
       id: 'toda',
       title: L('戸田・井田（西伊豆側）', 'Heda and Ida (west Izu side)'),
       lead: L('遠方。1日使う計画になる。', 'Far away; plan a full day.'),
+      images: [
+        {
+          src: 'assets/img/heda-monument.jpg',
+          alt: L('戸田の海沿いに立つモニュメント。海と空を背景に、戸田の文字が見える。', 'A monument by the sea in Heda, with the word Heda visible against the sky and water.'),
+          caption: L('戸田の海を望むモニュメント（写真提供：ユーザー）', 'A monument overlooking the sea in Heda (photo provided by the user).'),
+        },
+        {
+          src: 'assets/img/heda-harbor.jpg',
+          alt: L('山の斜面から見下ろす戸田の港と集落。山並みの向こうに海が広がる。', 'Heda harbor and town seen from a hillside, with the bay beyond the mountain ridge.'),
+          caption: L('山側から望む戸田の港と集落（写真提供：ユーザー）', 'Heda harbor and town from the hillside (photo provided by the user).'),
+        },
+      ],
       items: [
         {
           id: 'ohama', reach: 'far', ll: [34.975027, 138.764423], sched: {}, conf: 'ok',
