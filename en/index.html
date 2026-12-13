@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!--
+DESIGN CONTRACT: 特許図面シート (patent drawing sheet)
+Thesis: Numazu drawn as a patent drawing. Numbered parts are tied to the text by leader lines. No card grid.
+World: India ink on cool white bond inside one ruled frame. Hatching is the only fill. Carmine ink marks only the part under examination (the venue, hover/focus, :target). Mincho labels, Gothic prose, a numbered parts index.
+First viewport: title block at left, Fig.1 map at right, index below.
+Floor: no eyebrow above headings, no gradient text, no side-stripe borders, contrast 4.5:1 or more, 65-75ch measure, visible focus, one authored motion (leader draw-in, only under prefers-reduced-motion: no-preference).
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Numazu | Numazu guide for PyCon JP 2027 (unofficial)</title>
+<meta name="description" content="PyCon JP 2027 takes place in Numazu, Shizuoka, a port town between Japan's tallest mountain and a bay often described as Japan's deepest.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="hatch45" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path class="hp" d="M0 0V6"/></pattern>
+    <pattern id="hatchWide" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path class="hp" d="M0 0V9"/></pattern>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle class="dp" cx="1.5" cy="1.5" r=".8"/><circle class="dp" cx="5" cy="5" r=".8"/></pattern>
+    <pattern id="waves" width="14" height="9" patternUnits="userSpaceOnUse"><path class="hp" d="M0 6 Q3.5 2 7 6 T14 6"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="arrowhead" d="M0 1 L10 5 L0 9 Z"/></marker>
+  </defs>
+</svg>
+<div class="desk"><div class="sheet">
+  <div class="margin"><span><b>Numazu guide</b> · PyCon JP 2027 unofficial</span><span>SHEET 01 / 08</span><span>Retrieved 2026-12-13</span></div>
+  <div class="frame">
+    <header><nav aria-label="Sheet index"><ul class="sheets"><li><a href="../en/" aria-current="page"><span class="n">01</span>Numazu</a></li><li><a href="../en/eat/"><span class="n">02</span>Eat</a></li><li><a href="../en/port/"><span class="n">03</span>Port &amp; food</a></li><li><a href="../en/see/"><span class="n">04</span>See</a></li><li><a href="../en/history/"><span class="n">05</span>History</a></li><li><a href="../en/plan/"><span class="n">06</span>Plan</a></li><li><a href="../en/access/"><span class="n">07</span>Access</a></li><li><a href="../en/about/"><span class="n">08</span>Sources</a></li><li class="langswitch"><a href="../" lang="ja" hreflang="ja">日本語</a></li></ul></nav></header>
+    <main id="main">
+<div data-linkgroup>
+<div class="titleblock">
+  <div>
+    <h1><span>Numazu</span><span class="en" lang="en">A visitor's guide for PyCon JP 2027 attendees</span></h1>
+    <p class="lead">PyCon JP 2027 takes place in Numazu, Shizuoka, a port town between Japan's tallest mountain and a bay often described as Japan's deepest. This guide covers the good things of Numazu from three sides, eating, seeing, and history, from places you can walk to between sessions to the port and coast a half-day away. The food sheets are the heart of it.</p>
+    <dl class="dl"><dt>Dates</dt><dd>24 (Fri) and 25 (Sat) September 2027, with a sprint on 26 (Sun).</dd><dt>Venue</dt><dd>Plaza Verde (Otemachi 1-1-4, Numazu)</dd><dt>From the station</dt><dd>About a 3-minute walk from the JR Numazu Station north exit</dd><dt>From Tokyo</dt><dd>About 70 minutes (Kodama shinkansen plus the Tokaido Line)</dd><dt>Tourist office</dt><dd>Antre station building, 2nd floor, 10:00–18:00, +81-55-964-1300</dd></dl>
+    <p class="stamp">An unofficial volunteer guide, not run by PyCon JP. For conference information, see the official PyCon JP 2027 site.</p>
+  </div>
+  <figure>
+    <p class="fig-label">Fig.1</p>
+    <div class="fig-scroll" data-center="0.681" tabindex="0" role="group" aria-label="Fig.1 Positional map of central Numazu"><svg class="fig fig-map" viewBox="0 0 1000 858" role="img" aria-labelledby="map-t map-d">
+  <title id="map-t">Fig.1 Positional map of central Numazu</title>
+  <desc id="map-d">A sketch centered on the venue (numeral 10), with circles at 1 km and 3 km. North is up. The station is just south of the venue, and the Kano River runs south to Numazu Port. Numerals match the index below.</desc>
+  <defs>
+    <clipPath id="seaclip"><path clip-rule="evenodd" d="M0 0H1000V858H0Z M0 25 L147.1 75.1 L294.1 125.1 L441.2 168 L529.4 196.6 L594.1 225.2 L620.6 261 L644.1 307.5 L658.8 339.6 L691.2 346.8 L714.7 382.5 L735.3 400.4 L770.6 411.1 L817.6 446.9 L847.1 496.9 L864.7 557.7 L879.4 604.2 L889.4 679.3 L900 725.7 L897.1 754.3 L876.5 797.2 L811.8 825.8 L705.9 842.3 L588.2 849.4 L441.2 852.3 L441.2 858 L1000 858 L1000 0 L0 0 Z M0 804.4 L147.1 818.7 L252.9 825.8 L252.9 679.3 L255.9 665 L261.8 679.3 L267.6 825.8 L323.5 833 L441.2 852.3 L441.2 858 L0 858 Z"/></clipPath>
+    <clipPath id="frameclip"><rect width="1000" height="858"/></clipPath>
+  </defs>
+  <rect class="paper" width="1000" height="858"/>
+  <g clip-path="url(#seaclip)"><path class="water w1" d="M-9 31 L138.1 81.1 L285.1 131.1 L432.2 174 L520.4 202.6 L585.1 231.2 L611.6 267 L635.1 313.5 L649.8 345.6 L682.2 352.8 L705.7 388.5 L726.3 406.4 L761.6 417.1 L808.6 452.9 L838.1 502.9 L855.7 563.7 L870.4 610.2 L880.4 685.3 L891 731.7 L888.1 760.3"/><path class="water w2" d="M-18 37 L129.1 87.1 L276.1 137.1 L423.2 180 L511.4 208.6 L576.1 237.2 L602.6 273 L626.1 319.5 L640.8 351.6 L673.2 358.8 L696.7 394.5 L717.3 412.4 L752.6 423.1 L799.6 458.9 L829.1 508.9 L846.7 569.7 L861.4 616.2 L871.4 691.3 L882 737.7 L879.1 766.3"/><path class="water w3" d="M-27 43 L120.1 93.1 L267.1 143.1 L414.2 186 L502.4 214.6 L567.1 243.2 L593.6 279 L617.1 325.5 L631.8 357.6 L664.2 364.8 L687.7 400.5 L708.3 418.4 L743.6 429.1 L790.6 464.9 L820.1 514.9 L837.7 575.7 L852.4 622.2 L862.4 697.3 L873 743.7 L870.1 772.3"/><path class="swell" d="M40 560 h120 M70 600 h90 M200 760 h130 M120 800 h100 M360 480 h110 M420 620 h90"/></g>
+  <g clip-path="url(#frameclip)">
+    <path class="land" d="M0 25 L147.1 75.1 L294.1 125.1 L441.2 168 L529.4 196.6 L594.1 225.2 L620.6 261 L644.1 307.5 L658.8 339.6 L691.2 346.8 L714.7 382.5 L735.3 400.4 L770.6 411.1 L817.6 446.9 L847.1 496.9 L864.7 557.7 L879.4 604.2 L889.4 679.3 L900 725.7 L897.1 754.3 L876.5 797.2 L811.8 825.8 L705.9 842.3 L588.2 849.4 L441.2 852.3 L441.2 858 L1000 858 L1000 0 L0 0 Z"/>
+    <path class="land" d="M0 804.4 L147.1 818.7 L252.9 825.8 L252.9 679.3 L255.9 665 L261.8 679.3 L267.6 825.8 L323.5 833 L441.2 852.3 L441.2 858 L0 858 Z"/>
+    <path class="coast" d="M0 25 L147.1 75.1 L294.1 125.1 L441.2 168 L529.4 196.6 L594.1 225.2 L620.6 261 L644.1 307.5 L658.8 339.6 L691.2 346.8 L714.7 382.5 L735.3 400.4 L770.6 411.1 L817.6 446.9 L847.1 496.9 L864.7 557.7 L879.4 604.2 L889.4 679.3 L900 725.7 L897.1 754.3 L876.5 797.2 L811.8 825.8 L705.9 842.3 L588.2 849.4 L441.2 852.3"/>
+    <path class="coast" d="M0 804.4 L147.1 818.7 L252.9 825.8 L252.9 679.3 L255.9 665 L261.8 679.3 L267.6 825.8 L323.5 833 L441.2 852.3 L441.2 858 L0 858 Z"/>
+    <g class="rings"><circle class="ring" cx="681" cy="150" r="65"/><circle class="ring" cx="681" cy="150" r="194"/><text class="ringtxt" x="625.1" y="196.3" text-anchor="middle">1 km</text><text class="ringtxt" x="513.2" y="260.9" text-anchor="middle">3 km</text></g>
+    <path class="river-o" d="M714.7 0 L697.1 85.8 L670.6 143 L661.8 214.5 L655.9 286 L658.8 339.6"/><path class="river-i" d="M714.7 0 L697.1 85.8 L670.6 143 L661.8 214.5 L655.9 286 L658.8 339.6"/>
+    <path class="rail-o" d="M88.2 25 L294.1 82.2 L441.2 114.4 L588.2 146.6 L681.2 176.6 L823.5 121.6 L941.2 21.5 L976.5 -14.3"/><path class="rail-i" d="M88.2 25 L294.1 82.2 L441.2 114.4 L588.2 146.6 L681.2 176.6 L823.5 121.6 L941.2 21.5 L976.5 -14.3"/>
+    <ellipse class="island" cx="857.1" cy="612" rx="9" ry="7"/>
+  </g>
+  <text class="maptxt" x="494.1" y="101.1">JR Tokaido Line</text>
+  <text class="maptxt sea" x="130" y="470">Suruga Bay</text>
+  <text class="maptxt" x="822" y="27.5" text-anchor="middle">Mishima →</text>
+  <g class="north" transform="translate(944 66)"><path class="ln" d="M0 28V-26"/><path class="arrowhead" d="M0 -34 L-8 -14 L8 -14 Z"/><text class="maptxt" y="-42" text-anchor="middle">N</text></g>
+  <g class="scalebar" transform="translate(48 806)"><path class="ln" d="M0 0H65M0 -6V6M65 -6V6"/><text class="maptxt" x="32" y="-12" text-anchor="middle">1 km</text></g>
+  <a class="part is-subject" href="../en/access/#venue" data-ref="10" aria-label="10: Plaza Verde (venue)"><title>10 Plaza Verde (venue)</title>
+      <path class="leader" pathLength="1" d="M738 84 Q721.4 127.3 681 150"/><circle class="mark-ring" cx="681" cy="150" r="11"/><circle class="mark" cx="681" cy="150" r="4.5"/>
+      <circle class="hit" cx="738" cy="84" r="22"/>
+      <text class="refnum" x="738" y="91" text-anchor="middle">10</text></a>
+<a class="part" href="../en/access/#station" data-ref="12" aria-label="12: JR Numazu Station"><title>12 JR Numazu Station</title>
+      <path class="leader" pathLength="1" d="M790 196 Q732.1 205.9 681.2 176.6"/><rect class="mark" x="675.2" y="170.6" width="12" height="12"/>
+      <circle class="hit" cx="790" cy="196" r="22"/>
+      <text class="refnum" x="790" y="203" text-anchor="middle">12</text></a>
+<a class="part" href="../en/see/#kano" data-ref="14" aria-label="14: Kano River bank and Onari Bridge"><title>14 Kano River bank and Onari Bridge</title>
+      <path class="leader" pathLength="1" d="M586 150 Q638.8 163.3 671.1 207.2"/><circle class="mark" cx="671.1" cy="207.2" r="4.5"/>
+      <circle class="hit" cx="586" cy="150" r="22"/>
+      <text class="refnum" x="586" y="157" text-anchor="middle">14</text></a>
+<a class="part" href="../en/see/#senbonhama" data-ref="16" aria-label="16: Senbonhama and Senbon Matsubara"><title>16 Senbonhama and Senbon Matsubara</title>
+      <path class="leader" pathLength="1" d="M486 232 Q537.1 207.2 592.3 220.6"/><circle class="mark" cx="592.3" cy="220.6" r="4.5"/>
+      <circle class="hit" cx="486" cy="232" r="22"/>
+      <text class="refnum" x="486" y="239" text-anchor="middle">16</text></a>
+<a class="part" href="../en/see/#bokusui" data-ref="18" aria-label="18: Wakayama Bokusui Memorial Museum"><title>18 Wakayama Bokusui Memorial Museum</title>
+      <path class="leader" pathLength="1" d="M520 330 Q563.0 281.3 627.2 271.1"/><circle class="mark" cx="627.2" cy="271.1" r="4.5"/>
+      <circle class="hit" cx="520" cy="330" r="22"/>
+      <text class="refnum" x="520" y="337" text-anchor="middle">18</text></a>
+<a class="part" href="../en/see/#port" data-ref="20" aria-label="20: Numazu Port"><title>20 Numazu Port</title>
+      <path class="leader" pathLength="1" d="M604 398 Q610.1 342.7 650 303.9"/><circle class="mark" cx="650" cy="303.9" r="4.5"/>
+      <circle class="hit" cx="604" cy="398" r="22"/>
+      <text class="refnum" x="604" y="405" text-anchor="middle">20</text></a>
+<a class="part" href="../en/see/#kanuki" data-ref="22" aria-label="22: Mt. Kanuki"><title>22 Mt. Kanuki</title>
+      <path class="leader" pathLength="1" d="M880 266 Q821.1 260.2 779.4 218.1"/><circle class="mark" cx="779.4" cy="218.1" r="4.5"/>
+      <circle class="hit" cx="880" cy="266" r="22"/>
+      <text class="refnum" x="880" y="273" text-anchor="middle">22</text></a>
+<a class="part" href="../en/see/#goyotei" data-ref="24" aria-label="24: Numazu Imperial Villa Memorial Park"><title>24 Numazu Imperial Villa Memorial Park</title>
+      <path class="leader" pathLength="1" d="M862 440 Q798.6 432.4 754.7 386.1"/><circle class="mark" cx="754.7" cy="386.1" r="4.5"/>
+      <circle class="hit" cx="862" cy="440" r="22"/>
+      <text class="refnum" x="862" y="447" text-anchor="middle">24</text></a>
+<a class="part" href="../en/see/#awashima" data-ref="26" aria-label="26: Awashima Marine Park"><title>26 Awashima Marine Park</title>
+      <path class="leader" pathLength="1" d="M760 590 Q812.5 583.5 857.1 612"/><circle class="mark" cx="857.1" cy="612" r="4.5"/>
+      <circle class="hit" cx="760" cy="590" r="22"/>
+      <text class="refnum" x="760" y="597" text-anchor="middle">26</text></a>
+<a class="part" href="../en/see/#mitosea" data-ref="28" aria-label="28: Izu-Mito Sea Paradise"><title>28 Izu-Mito Sea Paradise</title>
+      <path class="leader" pathLength="1" d="M792 742 Q842.3 730.8 888.2 754.3"/><circle class="mark" cx="888.2" cy="754.3" r="4.5"/>
+      <circle class="hit" cx="792" cy="742" r="22"/>
+      <text class="refnum" x="792" y="749" text-anchor="middle">28</text></a>
+<a class="part" href="../en/see/#osezaki" data-ref="30" aria-label="30: Osezaki"><title>30 Osezaki</title>
+      <path class="leader" pathLength="1" d="M372 618 Q324.3 667.7 255.9 675.7"/><circle class="mark" cx="255.9" cy="675.7" r="4.5"/>
+      <circle class="hit" cx="372" cy="618" r="22"/>
+      <text class="refnum" x="372" y="625" text-anchor="middle">30</text></a>
+<a class="part" href="../en/see/#heda-museum" data-ref="32" aria-label="32: Heda (off the sheet, southwest)">
+      <path class="leader" pathLength="1" d="M78 786 Q62.0 820.0 28 836"/>
+      <circle class="hit" cx="78" cy="786" r="22"/>
+      <text class="refnum" x="78" y="793" text-anchor="middle">32</text></a>
+<a class="part" href="../en/see/#fujiview" data-ref="34" aria-label="34: Mt. Fuji (off the sheet, north)">
+      <path class="leader" pathLength="1" d="M560 52 Q570.8 25.5 596 12"/>
+      <circle class="hit" cx="560" cy="52" r="22"/>
+      <text class="refnum" x="560" y="59" text-anchor="middle">34</text></a>
+  <rect class="sheetline" x="1" y="1" width="998" height="856"/>
+</svg></div>
+    <p class="map-hint">Scrolls sideways.</p>
+    <figcaption>Coastline, river, and railway are sketches for orientation, not a survey. The numerals match the index and the entries on each sheet. Circles show straight-line distance from the venue.</figcaption>
+  </figure>
+</div>
+<h2>Index of numerals</h2>
+<ol class="legend"><li data-ref="10"><a href="../en/access/#venue" data-ref="10"><span class="rn">10</span><span class="tx"><span class="nm">Plaza Verde (venue)</span><span class="sub">The PyCon JP 2027 venue.</span></span></a></li><li data-ref="12"><a href="../en/access/#station" data-ref="12"><span class="rn">12</span><span class="tx"><span class="nm">JR Numazu Station</span><span class="sub">The north and south exits are not connected outside the gates. 0.4 km from the venue in a straight line.</span></span></a></li><li data-ref="14"><a href="../en/see/#kano" data-ref="14"><span class="rn">14</span><span class="tx"><span class="nm">Kano River bank and Onari Bridge</span><span class="sub">A bridge lit at dusk, and the river bank. 0.9 km from the venue in a straight line.</span></span></a></li><li data-ref="16"><a href="../en/see/#senbonhama" data-ref="16"><span class="rn">16</span><span class="tx"><span class="nm">Senbonhama and Senbon Matsubara</span><span class="sub">Mt. Fuji through the pines, and sunsets. 1.8 km from the venue in a straight line.</span></span></a></li><li data-ref="18"><a href="../en/see/#bokusui" data-ref="18"><span class="rn">18</span><span class="tx"><span class="nm">Wakayama Bokusui Memorial Museum</span><span class="sub">The poet Bokusui and Numazu. 2.1 km from the venue in a straight line.</span></span></a></li><li data-ref="20"><a href="../en/see/#port" data-ref="20"><span class="rn">20</span><span class="tx"><span class="nm">Numazu Port</span><span class="sub">Byuo gate, deep sea aquarium, fish market, and seafood. 2.4 km from the venue in a straight line.</span></span></a></li><li data-ref="22"><a href="../en/see/#kanuki" data-ref="22"><span class="rn">22</span><span class="tx"><span class="nm">Mt. Kanuki</span><span class="sub">A 193 m hill overlooking the town and the bay. 1.9 km from the venue in a straight line.</span></span></a></li><li data-ref="24"><a href="../en/see/#goyotei" data-ref="24"><span class="rn">24</span><span class="tx"><span class="nm">Numazu Imperial Villa Memorial Park</span><span class="sub">The former villa grounds; works and restrictions apply. 3.8 km from the venue in a straight line.</span></span></a></li><li data-ref="26"><a href="../en/see/#awashima" data-ref="26"><span class="rn">26</span><span class="tx"><span class="nm">Awashima Marine Park</span><span class="sub">An aquarium on an island reached by boat. 7.7 km from the venue in a straight line.</span></span></a></li><li data-ref="28"><a href="../en/see/#mitosea" data-ref="28"><span class="rn">28</span><span class="tx"><span class="nm">Izu-Mito Sea Paradise</span><span class="sub">An aquarium at Uchiura. 9.9 km from the venue in a straight line.</span></span></a></li><li data-ref="30"><a href="../en/see/#osezaki" data-ref="30"><span class="rn">30</span><span class="tx"><span class="nm">Osezaki</span><span class="sub">A sand spit with Mt. Fuji across the sea. 10.5 km from the venue in a straight line.</span></span></a></li><li data-ref="32"><a href="../en/see/#heda-museum" data-ref="32"><span class="rn">32</span><span class="tx"><span class="nm">Heda (off the sheet, southwest)</span><span class="sub">The west Izu port where the Heda was built.</span></span></a></li><li data-ref="34"><a href="../en/see/#fujiview" data-ref="34"><span class="rn">34</span><span class="tx"><span class="nm">Mt. Fuji (off the sheet, north)</span><span class="sub">Elevation 3,776 m.</span></span></a></li></ol>
+</div>
+<h2>The sheets</h2>
+<ul class="sheetlist"><li><span class="sn">Sheet 02</span>
+  <div><h3><a href="../en/eat/">Eat</a></h3><p><b>From inside the venue to both exits, and craft beer at night</b></p><p>Built around the shops in the author's note article &quot;21 places to eat around Numazu Station&quot;, with hours and budgets checked against Tabelog and official sites. A glance shows whether each place is open on the conference Friday, Saturday, and Sunday.</p></div>
+  <p class="go">33 entries<br><a href="../en/eat/#venue">In the venue</a> / <a href="../en/eat/#north">North exit</a> / <a href="../en/eat/#south">South exit</a> / <a href="../en/eat/#night">Night</a></p></li>
+<li><span class="sn">Sheet 03</span>
+  <div><h3><a href="../en/port/">Port &amp; food</a></h3><p><b>Port rice bowls and sushi, the horse-mackerel sandwich, dried fish, and souvenirs</b></p><p>The port is about 10–15 minutes by bus from the station. Most shops close by 15:00–16:00, so this is a lunch chapter. It also corrects outdated information such as closed shops.</p></div>
+  <p class="go">29 entries<br><a href="../en/port/#port">Port seafood</a> / <a href="../en/port/#himono">Dried fish</a> / <a href="../en/port/#brand">Local brands</a> / <a href="../en/port/#souvenir">Souvenirs</a></p></li>
+<li><span class="sn">Sheet 04</span>
+  <div><h3><a href="../en/see/">See</a></h3><p><b>Mt. Fuji and Suruga Bay, sunsets and night views, aquariums</b></p><p>From the Kano River within walking distance to the Byuo gate, Senbonhama, and the aquariums of Uchiura. With closing days and a day-by-day hint for the three conference days.</p></div>
+  <p class="go">29 entries<br><a href="../en/see/#town">Station area</a> / <a href="../en/see/#port">Port</a> / <a href="../en/see/#shore">Senbonhama to Kanuki</a> / <a href="../en/see/#uchiura">Uchiura</a></p></li>
+<li><span class="sn">Sheet 05</span>
+  <div><h3><a href="../en/history/">History</a></h3><p><b>Castle, military academy, Tokaido, Imperial Villa, and the Heda</b></p><p>With a timeline from the city's chronology and the pages of each site. Differing years are shown side by side, and museums likely to be closed on 24 September are flagged.</p></div>
+  <p class="go">17 entries<br><a href="../en/history/#station">Around the station</a> / <a href="../en/history/#kaido">Tokaido</a> / <a href="../en/history/#goyotei">Imperial Villa</a> / <a href="../en/history/#lit">Literature</a></p></li>
+<li><span class="sn">Sheet 06</span>
+  <div><h3><a href="../en/plan/">Plan</a></h3><p><b>A day-by-day outline and model plans by available time</b></p><p>Ways to spend a lunch hour, an evening, or a Sunday morning. Official suggestions and the author's guesses are kept apart.</p></div>
+  <p class="go"><a href="../en/plan/#timing">Conference days</a> / <a href="../en/plan/#plans">Model plans</a></p></li>
+<li><span class="sn">Sheet 07</span>
+  <div><h3><a href="../en/access/">Access</a></h3><p><b>About 70 minutes from Tokyo, and how to use the two exits</b></p><p>Routes, the station and the venue, buses and bikes, September weather and typhoons, tsunami preparedness, and contacts, plus venue facilities.</p></div>
+  <p class="go"><a href="../en/access/#route">Routes</a> / <a href="../en/access/#station">Station and venue</a> / <a href="../en/access/#move">Getting around</a> / <a href="../en/access/#weather">Weather</a></p></li>
+<li><span class="sn">Sheet 08</span>
+  <div><h3><a href="../en/about/">Sources</a></h3><p><b>How this guide was made, and its sources</b></p><p>The retrieval date, how to read the confidence marks, how Tabelog and reviews are treated, why there are no photos, and every source link.</p></div>
+  <p class="go"><a href="../en/about/#principle">Method</a> / <a href="../en/about/#tabelog">Tabelog</a> / <a href="../en/about/#sources">Sources</a></p></li></ul>
+    </main>
+    <nav class="pager" aria-label="Previous and next sheets"><a class="next" href="../en/eat/"><span class="pl">Next sheet</span><span class="pt">Eat</span></a></nav>
+    <footer class="colophon">
+  <p>An unofficial volunteer guide to Numazu for PyCon JP 2027 attendees. Hours, prices, operations, and closures are as of 2026-12-13 (13 December 2026) and may change by September 2027. Check each entry's source before you go.</p>
+  <p><a class="ext" href="https://2027.pycon.jp" rel="noreferrer">PyCon JP 2027 official site</a><br>
+  <a href="../en/about/#sources">List of sources</a></p>
+</footer>
+  </div>
+</div></div>
+</body>
+</html>

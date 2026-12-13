@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!--
+DESIGN CONTRACT: 特許図面シート (patent drawing sheet)
+Thesis: Numazu drawn as a patent drawing. Numbered parts are tied to the text by leader lines. No card grid.
+World: India ink on cool white bond inside one ruled frame. Hatching is the only fill. Carmine ink marks only the part under examination (the venue, hover/focus, :target). Mincho labels, Gothic prose, a numbered parts index.
+First viewport: title block at left, Fig.1 map at right, index below.
+Floor: no eyebrow above headings, no gradient text, no side-stripe borders, contrast 4.5:1 or more, 65-75ch measure, visible focus, one authored motion (leader draw-in, only under prefers-reduced-motion: no-preference).
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Eat | Numazu guide for PyCon JP 2027 (unofficial)</title>
+<meta name="description" content="Inside the venue, the north side of the station, the south side, and craft beer at night.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script src="../../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="hatch45" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path class="hp" d="M0 0V6"/></pattern>
+    <pattern id="hatchWide" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path class="hp" d="M0 0V9"/></pattern>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle class="dp" cx="1.5" cy="1.5" r=".8"/><circle class="dp" cx="5" cy="5" r=".8"/></pattern>
+    <pattern id="waves" width="14" height="9" patternUnits="userSpaceOnUse"><path class="hp" d="M0 6 Q3.5 2 7 6 T14 6"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="arrowhead" d="M0 1 L10 5 L0 9 Z"/></marker>
+  </defs>
+</svg>
+<div class="desk"><div class="sheet">
+  <div class="margin"><span><b>Numazu guide</b> · PyCon JP 2027 unofficial</span><span>SHEET 02 / 08</span><span>Retrieved 2026-12-13</span></div>
+  <div class="frame">
+    <header><nav aria-label="Sheet index"><ul class="sheets"><li><a href="../../en/"><span class="n">01</span>Numazu</a></li><li><a href="../../en/eat/" aria-current="page"><span class="n">02</span>Eat</a></li><li><a href="../../en/port/"><span class="n">03</span>Port &amp; food</a></li><li><a href="../../en/see/"><span class="n">04</span>See</a></li><li><a href="../../en/history/"><span class="n">05</span>History</a></li><li><a href="../../en/plan/"><span class="n">06</span>Plan</a></li><li><a href="../../en/access/"><span class="n">07</span>Access</a></li><li><a href="../../en/about/"><span class="n">08</span>Sources</a></li><li class="langswitch"><a href="../../eat/" lang="ja" hreflang="ja">日本語</a></li></ul></nav></header>
+    <main id="main">
+<div class="pagehead">
+  <div><h1>Where to eat around the venue and the station</h1><p class="lead">Inside the venue, the north side of the station, the south side, and craft beer at night. The picks center on 21 places the author chose from visits (see the note article). Hours and closing days were checked against Tabelog listings, supplemented by official sites where possible. We summarize review tendencies and do not quote reviews.</p><p class="small muted measure">&quot;Author's pick&quot; marks places listed in the note article by 草場友光, chosen from the author's own visits. The &quot;For a first visit&quot; dishes are suggestions from official pages and genres, not records of what was ordered on a visit.</p></div>
+  
+</div>
+<aside class="note"><h3>The north and south exits are not connected outside the ticket gates</h3><ul><li>The Shizuoka Prefecture page on the Numazu Station elevation project (updated 13 January 2023) says non-passengers cannot pass through the station, and pedestrians and cyclists detour via the Mitsume Guard or the Amane Guard.</li><li>The city expects the elevation project to finish in fiscal 2041 (Reiwa 23), so assume the current layout in September 2027.</li><li>The venue is on the north side. The bus terminal and the Nakamise shopping street are on the south side. If you stay on the north side and dine on the south, allow time to get across.</li></ul><p class="srcline"><span>Source</span><a class="ext" href="https://www.pref.shizuoka.jp/machizukuri/dobokujimusho/numazudoboku/1002167/1042738.html" rel="noreferrer">Shizuoka Prefecture: Numazu Station elevation project (for pedestrians and cyclists)</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/keikaku/station/shinchoku/tetsudokouka/index.htm" rel="noreferrer">Numazu City: Railway elevation project</a></p></aside>
+<aside class="note"><h3>Lines, sell-outs, and reservations</h3><ul><li>Reviews often mention queues outside the gyoza shops Chuo-tei and Kitaguchi-tei before opening. Chuo-tei sometimes sells out and closes early. If you want one at lunch during the conference, plan to arrive right at opening.</li><li>Reviews suggest reserving at Yamasho Honten, Ryoshi no Okazu Ebiya, and Lapin Agile. Sawayaka can have long waits; reviews mention a smartphone waiting list, so check the official page.</li><li>Tabelog shop data comes from the shops or from users and may be wrong or stale. Check each shop's latest notice before you go.</li></ul></aside>
+
+<div class="filters" data-target="#groups" role="group" aria-label="Filters">
+  <div class="fg"><span class="fl">Hide places closed on</span><button class="btn" type="button" data-filter="day" data-value="d24" aria-pressed="false">Fri 24</button><button class="btn" type="button" data-filter="day" data-value="d25" aria-pressed="false">Sat 25</button><button class="btn" type="button" data-filter="day" data-value="d26" aria-pressed="false">Sun 26</button></div>
+  <div class="fg"><span class="fl">Distance</span><button class="btn" type="button" data-filter="reach" data-value="walk" aria-pressed="false">Within a 10-minute walk</button><button class="btn" type="button" data-filter="reach" data-value="town" aria-pressed="false">A 10–20 minute walk</button><button class="btn" type="button" data-filter="reach" data-value="bus" aria-pressed="false">By bus or taxi</button></div>
+  <p class="count" role="status" data-tpl="Showing {n} of {total}">Showing 33 of 33</p>
+</div>
+<ul class="days-legend" aria-label="Key to marks">
+  <li><b>○</b>no closing rule applies</li>
+  <li><b>△</b>check</li>
+  <li><b>×</b>expected closed</li>
+</ul>
+<p class="small muted measure">The marks come from published closing rules applied to 24–26 September 2027; they are not an actual calendar. Distance classes are the author's grouping by distance from the station or venue.</p>
+<div class="groups" id="groups"><section data-group id="venue"><h2>Inside the venue (Plaza Verde)</h2><p class="group-lead">On the first and second floors of the conference building. Hours are from the facility's official guide. No regular closing day, but closed when Plaza Verde is closed.</p><ol class="entries"><li id="yatai" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="q">
+  <span class="rn" aria-hidden="true">10</span>
+  <div class="body">
+    <h3>Shizuoka Yatai<span class="kana">しずおかやたい</span> <span class="pick">Author's pick</span><span class="conf ok">Verified</span></h3>
+    <p>A casual restaurant on the first floor of the conference building, centered on sets and bowls with Suruga Bay seafood. The official guide introduces a set with black hanpen and a &quot;Taishu unadon&quot; eel bowl.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk</dd><dt>Hours</dt><dd>10:30–18:00 (last order 17:00); closed when Plaza Verde is closed</dd><dt>26 September 2027 (Sun)</dt><dd>For the Sunday after the conference, check whether the facility is open.</dd><dt>For a first visit</dt><dd>The set meal with black hanpen.</dd><dt>Tabelog</dt><dd>3.05 (9 reviews) / no budget listed</dd><dt>Review tendencies</dt><dd>Reviews describe ordering and paying first, then waiting at your seat; many had fried-food sets or the eel tempura bowl.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22034445/" rel="noreferrer">Tabelog</a><a class="ext" href="https://www.plazaverde.jp/visitor/facility_guide/" rel="noreferrer">Plaza Verde floor guide</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day q" role="img" aria-label="26 September (Sun): check"><span class="dn">26 Sun</span><span class="ds">△</span></span></div>
+</li>
+<li id="cafeverde" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="q">
+  <span class="rn" aria-hidden="true">12</span>
+  <div class="body">
+    <h3>Café Verde<span class="kana">かふぇ う゛ぇるで</span> <span class="pick">Author's pick</span><span class="conf ok">Verified</span></h3>
+    <p>An open cafe on the second floor of the conference building. The official recommendations are the &quot;Asagiri roll&quot; made with Asagiri Dairy and the freshly baked &quot;Asagiri butter croissant&quot;.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk</dd><dt>Hours</dt><dd>9:00–18:00 (last order 17:30); closed when Plaza Verde is closed</dd><dt>Prices</dt><dd>For current prices, see the official menu PDF.</dd><dt>For a first visit</dt><dd>A croissant for a light meal; the Asagiri roll for something sweet.</dd><dt>Tabelog</dt><dd>3.06 (7 reviews) / no budget listed</dd><dt>Review tendencies</dt><dd>Reviews describe a quiet self-service cafe where many order a roll cake and drink set, and several call it reasonably priced.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22041730/" rel="noreferrer">Tabelog</a><a class="ext" href="https://www.plazaverde.jp/visitor/facility_guide/" rel="noreferrer">Plaza Verde floor guide</a><a class="ext" href="https://www.plazaverde.jp/uploads/riverside_cafemenu.pdf" rel="noreferrer">Café Verde menu (PDF)</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day q" role="img" aria-label="26 September (Sun): check"><span class="dn">26 Sun</span><span class="ds">△</span></span></div>
+</li></ol></section>
+<section data-group id="north"><h2>North exit side</h2><p class="group-lead">The same side as the venue. Some are close to the station; others need a bus or a walk of 15 minutes or more. Distances are as shown on Tabelog.</p><ol class="entries"><li id="kitaguchitei" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">14</span>
+  <div class="body">
+    <h3>Numazu Gyoza no Mise Kitaguchi-tei<span class="kana">ぬまづぎょうざのみせ きたぐちてい</span> <span class="pick">Author's pick</span><span class="conf check">Check</span></h3>
+    <p>Tabelog lists it as gyoza and ramen. Reviews describe &quot;Numazu gyoza&quot;, pan-fried and then boiled or steamed, with a soft wrapper and plenty of vegetables.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk</dd><dt>Where</dt><dd>Sugisaki-cho 7-10; 636 m from the station</dd><dt>Hours</dt><dd>Tue–Sun 11:00–15:30; closed Mondays. No reservations</dd><dt>For a first visit</dt><dd>Gyoza with rice.</dd><dt>Tabelog</dt><dd>3.49 (281 reviews) / budget (aggregated from reviews) lunch —, dinner ¥1,000～1,999</dd><dt>Review tendencies</dt><dd>Reviews describe waiting by writing your name; on a Sunday more than ten groups queued before opening, and in-store seating sometimes stops early.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22003478/" rel="noreferrer">Tabelog</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="takuro" class="entry" data-reach="town" data-d24="q" data-d25="q" data-d26="q">
+  <span class="rn" aria-hidden="true">16</span>
+  <div class="body">
+    <h3>Shin Takuro Shoten<span class="kana">しん たくろうしょうてん</span> <span class="pick">Author's pick</span><span class="conf check">Check</span></h3>
+    <p>Listed on Tabelog as ramen, tsukemen, and gyoza. The former name was &quot;Menya Takuro Shoten&quot;.</p>
+    <dl class="facts"><dt>Distance</dt><dd>A 10–20 minute walk</dd><dt>Where</dt><dd>Hinode-cho 2-53; 974 m from the station (about a 15-minute walk)</dd><dt>Hours</dt><dd>11:00–15:00 and 17:30–22:00; irregular closing days. 19 seats, no reservations</dd><dt>For a first visit</dt><dd>Ramen or tsukemen.</dd><dt>Tabelog</dt><dd>3.50 (362 reviews) / budget (aggregated from reviews) lunch ¥1,000～1,999, dinner ¥1,000～1,999</dd><dt>Review tendencies</dt><dd>Reviews often praise the shio ramen and the tsukemen (shio, soy, or spicy); some order a ramen and half-fried-rice set.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000651/" rel="noreferrer">Tabelog</a><a class="ext" href="https://www.facebook.com/takuroshoten/" rel="noreferrer">Shin Takuro Shoten (Facebook)</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day q" role="img" aria-label="24 September (Fri): check"><span class="dn">24 Fri</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="25 September (Sat): check"><span class="dn">25 Sat</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="26 September (Sun): check"><span class="dn">26 Sun</span><span class="ds">△</span></span></div>
+</li>
+<li id="sumiyoshi" class="entry" data-reach="bus" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">18</span>
+  <div class="body">
+    <h3>Sumiyoshi Numazu<span class="kana">すみよし</span> <span class="pick">Author's pick</span><span class="conf check">Check</span></h3>
+    <p>The official site presents its garlic steak as the specialty, and also lists sake.</p>
+    <dl class="facts"><dt>Distance</dt><dd>By bus or taxi</dd><dt>Where</dt><dd>Ooka 1880-9; 1,226 m from Ooka Station (Tabelog). It is some distance from Numazu Station</dd><dt>Hours</dt><dd>11:11–14:15 and 17:00–19:59; closed Tuesdays. Reservations on weekdays only</dd><dt>For a first visit</dt><dd>The garlic steak.</dd><dt>Tabelog</dt><dd>3.47 (138 reviews) / budget (aggregated from reviews) lunch ¥2,000～2,999, dinner ¥2,000～2,999</dd><dt>Review tendencies</dt><dd>Orders go through a tablet, with choices of doneness and rice amount. The garlic sauce is a recurring comment; one review says prices are higher than before.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000195/" rel="noreferrer">Tabelog</a><a class="ext" href="https://numazu-sumiyoshi.com/" rel="noreferrer">Sumiyoshi (official)</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="yakumiya" class="entry" data-reach="town" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">20</span>
+  <div class="body">
+    <h3>Ramen Senmon Yakumiya<span class="kana">らーめんせんもん やくみや</span> <span class="pick">Author's pick</span><span class="conf check">Check</span></h3>
+    <p>Listed on Tabelog as ramen and tsukemen.</p>
+    <dl class="facts"><dt>Distance</dt><dd>A 10–20 minute walk</dd><dt>Where</dt><dd>Ooka 1928; 1,189 m from the station. About 4 min by bus from the north exit, then 2 min on foot from the Shiritsu Koko-mae stop</dd><dt>Hours</dt><dd>Tue–Fri 11:30–14:00 and 17:30–20:00; Sat, Sun 11:30–14:25 and 17:30–20:00; closed Mondays. 17 seats, no reservations</dd><dt>For a first visit</dt><dd>Ramen or tsukemen.</dd><dt>Tabelog</dt><dd>3.53 (278 reviews) / budget (aggregated from reviews) lunch ¥1,000～1,999, dinner ¥1,000～1,999</dd><dt>Review tendencies</dt><dd>The burnt-scallion dark-soy ramen comes up often. One review reports about ten people in line 15 minutes before opening.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000077/" rel="noreferrer">Tabelog</a><a class="ext" href="https://www.facebook.com/Yakumiya/" rel="noreferrer">Yakumiya (Facebook)</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="sawayaka" class="entry" data-reach="bus" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">22</span>
+  <div class="body">
+    <h3>Sawayaka Numazu Gakuen-dori<span class="kana">さわやか</span> <span class="pick">Author's pick</span><span class="conf check">Check</span></h3>
+    <p>A Shizuoka hamburger-steak chain. The official menu includes the &quot;Genkotsu hamburger&quot; and the &quot;Onigiri hamburger&quot;.</p>
+    <dl class="facts"><dt>Distance</dt><dd>By bus or taxi</dd><dt>Where</dt><dd>Kanda-cho 6-26; by Fujikyu bus to Numazu Gakuen-mae (about 5 min, per Tabelog)</dd><dt>Hours</dt><dd>10:45–22:00 (last order 21:00; from 10:30 on weekends and holidays); closed Thursdays (open on holidays and busy days). Check the official page for the waiting list</dd><dt>For a first visit</dt><dd>The Genkotsu hamburger.</dd><dt>Tabelog</dt><dd>3.60 (981 reviews) / budget (aggregated from reviews) lunch ¥1,000～1,999, dinner ¥2,000～2,999</dd><dt>Review tendencies</dt><dd>Reviews say waits can be long and that a smartphone waiting list is now available. Some praise the beef and the mandarin parfait.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22032345/" rel="noreferrer">Tabelog</a><a class="ext" href="https://www.genkotsu-hb.com/shop/detail/235" rel="noreferrer">Sawayaka (official shop page)</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="senraku-kita" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">24</span>
+  <div class="body">
+    <h3>Yoshoku Senraku Kita-guchi<span class="kana">せんらく きたぐちてん</span> <span class="pick">Author's pick</span><span class="conf check">Check</span></h3>
+    <p>The signature is the katsudon. Listed on Tabelog as Western-style, diner, and tonkatsu.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk</dd><dt>Where</dt><dd>Takashima-cho 5-16; 3 min on foot from the north exit, 237 m from the station</dd><dt>Hours</dt><dd>11:00–14:00 (to 14:30 on weekends and holidays) and 17:00–20:30. The closing day is listed inconsistently (Wednesday, or the 1st and 3rd Thursdays). Reservations accepted; 14 parking spaces</dd><dt>For a first visit</dt><dd>The katsudon.</dd><dt>Tabelog</dt><dd>3.52 (585 reviews) / budget (aggregated from reviews) lunch ¥1,000～1,999, dinner ¥1,000～1,999</dd><dt>Review tendencies</dt><dd>Reviews often mention the katsu-hayashi (cutlet with hashed beef rice). At lunch the shop fills up; one review waited ten-plus minutes outside.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000431/" rel="noreferrer">Tabelog</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="itarou" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">26</span>
+  <div class="body">
+    <h3>Itarou<span class="kana">いたろう</span> <span class="pick">Author's pick</span><span class="conf check">Check</span></h3>
+    <p>The official menu lists spaghetti, pizza, and steak, including Bolonia (meat sauce) and Napolitan. Reviews describe it as a Numazu place for ankake spaghetti.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk</dd><dt>Where</dt><dd>Takashima-cho 9-9; 221 m from the station (about 3 min on foot)</dd><dt>Hours</dt><dd>Mon 11:00–15:00; Wed–Sun 11:00–21:00; closed Tuesdays. 55 seats; reservations accepted</dd><dt>For a first visit</dt><dd>The Bolonia.</dd><dt>Tabelog</dt><dd>3.44 (86 reviews) / budget (aggregated from reviews) lunch ¥1,000～1,999, dinner ¥1,000～1,999</dd><dt>Review tendencies</dt><dd>Several reviews say it resembles Nagoya-style ankake spaghetti but with a lighter sauce, and mention sets with fried liver or sausages.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22004610/" rel="noreferrer">Tabelog</a><a class="ext" href="https://itarou.east-map.com/service/" rel="noreferrer">Itarou (menu)</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="ebiya" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="x">
+  <span class="rn" aria-hidden="true">28</span>
+  <div class="body">
+    <h3>Ryoshi no Okazu Ebiya<span class="kana">りょうしのおかず えびや</span> <span class="conf check">Check</span></h3>
+    <p>A seafood-centered izakaya with a high Tabelog rating, often named among the izakaya near the station.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk</dd><dt>Where</dt><dd>Takashima-cho 15-9; about 5 min on foot from the north exit (Tabelog)</dd><dt>Hours</dt><dd>17:00–22:00 (last order 21:30); closed Sundays (Mondays if Sun–Mon is a long weekend). Lunch has ended. 24 seats; reservations accepted; smoking allowed throughout</dd><dt>Tabelog</dt><dd>3.61 (270 reviews) / budget (aggregated from reviews) lunch ¥1,000～1,999, dinner ¥2,000～2,999</dd><dt>Review tendencies</dt><dd>Reviews mention namero, vinegared mackerel, and sashimi with sake, and say reservations are almost essential.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22011794/" rel="noreferrer">Tabelog</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day x" role="img" aria-label="26 September (Sun): expected to be closed"><span class="dn">26 Sun</span><span class="ds"></span></span></div>
+</li>
+<li id="lapin" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">30</span>
+  <div class="body">
+    <h3>Lapin Agile<span class="kana">らぱん あじる</span> <span class="conf check">Check</span></h3>
+    <p>A French restaurant on the second floor of the Cocochi Hotel Numazu. Reviews say game is served from November to February, so September means the regular course.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk</dd><dt>Where</dt><dd>Takashima-cho 1-12; 1 min from the north exit, 187 m from the station</dd><dt>Hours</dt><dd>11:30–15:00 (last entry 13:00) and 18:00–22:00 (last entry 20:00); closed Mondays (open if Monday is a holiday; closed the next Tuesday). 30 seats; reservations accepted</dd><dt>Tabelog</dt><dd>3.59 (105 reviews) / budget (aggregated from reviews) lunch ¥2,000～2,999, dinner ¥4,000～4,999</dd><dt>Review tendencies</dt><dd>The prix-fixe lunch course is well liked; one review says lunch was fully booked the day before.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000635/" rel="noreferrer">Tabelog</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="takachiho" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">32</span>
+  <div class="body">
+    <h3>Takachiho<span class="kana">たかちほ</span> <span class="conf check">Check</span></h3>
+    <p>A gyoza specialist. In the evening it serves only gyoza and drinks.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk</dd><dt>Where</dt><dd>Shinjuku-cho 1-18; about 8 min on foot from the north exit, 367 m from the station</dd><dt>Hours</dt><dd>Thu–Sun 11:30–14:00 and 16:00–18:00; closed Mon–Wed. 17 seats; reservations accepted</dd><dt>Tabelog</dt><dd>3.49 (275 reviews) / budget (aggregated from reviews) lunch ¥～999, dinner ¥～999</dd><dt>Review tendencies</dt><dd>Reviews describe large, cabbage-heavy gyoza served quickly, with many takeout customers.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22006049/" rel="noreferrer">Tabelog</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li></ol></section>
+<section data-group id="south"><h2>South exit side</h2><p class="group-lead">The side with the bus terminal and the Nakamise street. It mixes shops right by the station with places toward the port and Kasuga-cho.</p><ol class="entries"><li id="uogashi-sushi" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">34</span>
+  <div class="body">
+    <h3>Numazu Uogashi Sushi (Edomae, Numazu)<span class="kana">ぬまづ うおがしずし</span> <span class="pick">Author's pick</span><span class="conf check">Check</span></h3>
+    <p>A sushi shop on the third floor of Era de. The official page lists a &quot;Omotenashi lunch&quot; (11:00–14:00 daily), an omakase course, and a sushi course.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk</dd><dt>Where</dt><dd>Otemachi 1-1-6, Era de 3F; 1 min from the south exit, 154 m from the station</dd><dt>Hours</dt><dd>11:00–21:00 (last order 20:45); no regular closing day except statutory inspection days. 71 seats; no reservations</dd><dt>For a first visit</dt><dd>At lunch, the &quot;Omotenashi lunch&quot;.</dd><dt>Tabelog</dt><dd>3.43 (445 reviews) / budget (aggregated from reviews) lunch ¥1,000～1,999, dinner ¥2,000～2,999</dd><dt>Review tendencies</dt><dd>Reviews say it took walk-ins even on a Saturday evening and call the toppings generous and consistent; there are mentions of half-price draft beer days.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22004788/" rel="noreferrer">Tabelog</a><a class="ext" href="https://www.uogashizushi.co.jp/shop/e-shop/nagare-numazu/" rel="noreferrer">Uogashi Sushi (official)</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="yuuga" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">36</span>
+  <div class="body">
+    <h3>Sosaku Ryori Yuuga Numazu<span class="kana">そうさくりょうり ゆうが</span> <span class="pick">Author's pick</span><span class="conf check">Check</span></h3>
+    <p>The official top three are the &quot;direct-delivery&quot; five-kind local fish platter, a five-skewer yakitori set, and the signature &quot;Daifunka&quot; salad.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk</dd><dt>Where</dt><dd>Otemachi 3-1-2, Able Core 2F; about 160 m from the station</dd><dt>Hours</dt><dd>17:00–01:00 (last order 00:00); open daily. 170 seats; reservations accepted (a table charge applies)</dd><dt>For a first visit</dt><dd>The &quot;direct-delivery&quot; five-kind local fish platter.</dd><dt>Tabelog</dt><dd>3.40 (51 reviews) / budget (aggregated from reviews) lunch —, dinner ¥4,000～4,999</dd><dt>Review tendencies</dt><dd>Some reviews praise the local fish sashimi and the quiet window seats; others found a course meal ordinary.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22042973/" rel="noreferrer">Tabelog</a><a class="ext" href="https://www.yudai.co.jp/youga-yudai/" rel="noreferrer">Yuuga (official)</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="donguri" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">38</span>
+  <div class="body">
+    <h3>Kanmidokoro Donguri<span class="kana">かんみどころ どんぐり</span> <span class="pick">Author's pick</span><span class="conf check">Check</span></h3>
+    <p>A sweets parlor where your order floats to the table on a small barrel boat. The official site lists fruit punch, parfaits, and cream anmitsu.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk</dd><dt>Where</dt><dd>Otemachi 5-8-22; about 4 min from the south exit, 249 m from the station</dd><dt>Hours</dt><dd>11:00–18:00; closed Wed and Thu. 40 seats; no reservations. Opened in 1976</dd><dt>For a first visit</dt><dd>The fruit punch.</dd><dt>Tabelog</dt><dd>3.46 (318 reviews) / budget (aggregated from reviews) lunch ¥～999, dinner —</dd><dt>Review tendencies</dt><dd>You buy a meal ticket at the machine and send it on the barrel with your seat tag. Reviews say it is easy to enter alone, and even a holiday afternoon had no wait.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22013657/" rel="noreferrer">Tabelog</a><a class="ext" href="https://donguri-numazu.com/" rel="noreferrer">Donguri (official)</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="tonchinkan" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">40</span>
+  <div class="body">
+    <h3>Yoshokuya Tonchinkan<span class="kana">ようしょくや とんちんかん</span> <span class="pick">Author's pick</span><span class="conf check">Check</span></h3>
+    <p>Listed on Tabelog as hamburg steak, croquettes, and pasta. The hamburg steak comes in 150 g, 250 g, or 350 g.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk</dd><dt>Where</dt><dd>Otemachi 2-3-2; about 5 min from the south exit, 274 m from the station</dd><dt>Hours</dt><dd>7:30–10:30 (morning), 11:00–14:30, and 17:00–21:00; closed Tuesdays (Monday evening also closed). 16 seats; no reservations</dd><dt>For a first visit</dt><dd>A hamburg steak (for example the mushroom Japanese-style).</dd><dt>Tabelog</dt><dd>3.41 (60 reviews) / budget (aggregated from reviews) lunch ¥1,000～1,999, dinner —</dd><dt>Review tendencies</dt><dd>Reviews note about 15 hamburg variations, less crowding than Sawayaka, and a good starter soup.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000512/" rel="noreferrer">Tabelog</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="toriu" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">42</span>
+  <div class="body">
+    <h3>Toriu<span class="kana">とりう</span> <span class="pick">Author's pick</span><span class="conf check">Check</span></h3>
+    <p>The official site presents kamameshi, eel, and chicken dishes. Kamameshi and chicken tempura are menu candidates.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk</dd><dt>Where</dt><dd>Otemachi 5-2-5; 178 m from the station</dd><dt>Hours</dt><dd>11:30–14:30 and 17:30–20:00 (weekend evenings 17:00–19:30). Reservations accepted</dd><dt>For a first visit</dt><dd>The kamameshi.</dd><dt>Tabelog</dt><dd>3.38 (81 reviews) / budget (aggregated from reviews) lunch ¥1,000～1,999, dinner ¥1,000～1,999</dd><dt>Review tendencies</dt><dd>Reviews say kamameshi takes time and the fried-chicken set is crisp and large, and some value a set-meal dinner near the station. Several mention visiting as a pilgrimage for the anime &quot;Love Live! Sunshine!!&quot;.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000076/" rel="noreferrer">Tabelog</a><a class="ext" href="https://numazu-toriu.com/" rel="noreferrer">Toriu (official)</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="maguro-goya" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="x">
+  <span class="rn" aria-hidden="true">44</span>
+  <div class="body">
+    <h3>Maguro-goya Honten<span class="kana">まぐろごや</span> <span class="pick">Author's pick</span><span class="conf check">Check</span></h3>
+    <p>The official information says fresh fish is sent directly from Numazu Port. Listed on Tabelog as seafood.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk</dd><dt>Where</dt><dd>Otemachi 5-3-3; about 3 min from the south exit, 222 m from the station</dd><dt>Hours</dt><dd>11:00–22:30 (last order 22:00, no afternoon break); closed Sundays. 56 seats; reservations accepted; smoking allowed throughout</dd><dt>For a first visit</dt><dd>Seafood such as raw shirasu.</dd><dt>Tabelog</dt><dd>3.32 (82 reviews) / budget (aggregated from reviews) lunch ¥1,000～1,999, dinner ¥4,000～4,999</dd><dt>Review tendencies</dt><dd>Reviews mention raw shirasu, squid natto, and a tuna bowl, and say lunch was quiet.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000895/" rel="noreferrer">Tabelog</a><a class="ext" href="https://n114400.gorp.jp/" rel="noreferrer">Maguro-goya (official)</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day x" role="img" aria-label="26 September (Sun): expected to be closed"><span class="dn">26 Sun</span><span class="ds"></span></span></div>
+</li>
+<li id="izuya" class="entry" data-reach="town" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">46</span>
+  <div class="body">
+    <h3>Tendon and Tempura &quot;Izuya&quot;<span class="kana">いずや</span> <span class="pick">Author's pick</span><span class="conf check">Check</span></h3>
+    <p>Listed on Tabelog as tendon and tempura.</p>
+    <dl class="facts"><dt>Distance</dt><dd>A 10–20 minute walk</dd><dt>Where</dt><dd>Naka-machi 20-2; 992 m from the station (about 10 min on foot)</dd><dt>Hours</dt><dd>10:30–14:00; closed Mon and Tue. 30 seats; no reservations. Occasional extra closures</dd><dt>For a first visit</dt><dd>The tendon.</dd><dt>Tabelog</dt><dd>3.48 (203 reviews) / budget (aggregated from reviews) lunch ¥2,000～2,999, dinner ¥1,000～1,999</dd><dt>Review tendencies</dt><dd>Some people line up before opening. The tendon (prawn, squid, fish) draws praise for its sauce; one review says prices have risen.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22004076/" rel="noreferrer">Tabelog</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="senraku-honten" class="entry" data-reach="town" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">48</span>
+  <div class="body">
+    <h3>Senraku Honten<span class="kana">せんらく ほんてん</span> <span class="pick">Author's pick</span><span class="conf check">Check</span></h3>
+    <p>The signature is the katsudon. Listed on Tabelog as Western-style and diner.</p>
+    <dl class="facts"><dt>Distance</dt><dd>A 10–20 minute walk</dd><dt>Where</dt><dd>Shimohon-cho 20; about 12 min on foot from the south exit, 952 m from the station</dd><dt>Hours</dt><dd>11:00–14:30 (17:00–19:30 only on weekends); closed Tuesdays. 36 seats; no reservations</dd><dt>For a first visit</dt><dd>The katsudon.</dd><dt>Tabelog</dt><dd>3.48 (182 reviews) / budget (aggregated from reviews) lunch ¥1,000～1,999, dinner ¥1,000～1,999</dd><dt>Review tendencies</dt><dd>One review says the shop turned them away because weekdays are lunch only. The katsu-hayashi has a thick coating and careful demi-glace. Saturday afternoon is nearly full.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000699/" rel="noreferrer">Tabelog</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="kyomaru" class="entry" data-reach="bus" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">50</span>
+  <div class="body">
+    <h3>Unagidokoro Kyomaru<span class="kana">うなぎどころ きょうまる</span> <span class="pick">Author's pick</span><span class="conf check">Check</span></h3>
+    <p>Per its official information it is run directly by an eel wholesaler. It presents grilled eel that is crisp outside and soft inside, and a whole-eel dish served in a lava-stone bowl.</p>
+    <dl class="facts"><dt>Distance</dt><dd>By bus or taxi</dd><dt>Where</dt><dd>Kasuga-cho 33-7; 2,041 m from the station; about 8 min by taxi from the south exit (Tabelog)</dd><dt>Hours</dt><dd>Mon–Thu 11:00–15:00 and 17:00–20:00 (last order 19:30); Fri to 21:00; Sat, Sun, holidays 10:00–21:00 without a break; closed Tuesdays and the 2nd and 4th Mondays. 150 seats; 38 parking spaces</dd><dt>For a first visit</dt><dd>The whole grilled eel.</dd><dt>Tabelog</dt><dd>3.49 (350 reviews) / budget (aggregated from reviews) lunch ¥3,000～3,999, dinner ¥3,000～3,999</dd><dt>Review tendencies</dt><dd>Reviews mention eel sashimi and shirayaki. It is a large shop with private rooms; some find it tourist-oriented and the taste standard.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22015745/" rel="noreferrer">Tabelog</a><a class="ext" href="https://nbn5700.gorp.jp/" rel="noreferrer">Kyomaru (official)</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="shofuku" class="entry" data-reach="bus" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">52</span>
+  <div class="body">
+    <h3>Shofuku Honten<span class="kana">しょうふく ほんてん</span> <span class="pick">Author's pick</span><span class="conf check">Check</span></h3>
+    <p>The Shofuku official site presents its &quot;Umai Ramen&quot; with a 100% pork-bone soup.</p>
+    <dl class="facts"><dt>Distance</dt><dd>By bus or taxi</dd><dt>Where</dt><dd>Senbon-minatocho 57-1, White House 1F (Numazu Port); 1,993 m from the station. Izu-Hakone bus from stand 1 to Numazu Port, then 2 min on foot (Tabelog)</dd><dt>Hours</dt><dd>11:00–15:00 and 18:00–23:00. 24 counter seats; no reservations; meal tickets</dd><dt>For a first visit</dt><dd>The Umai Ramen.</dd><dt>Tabelog</dt><dd>3.22 (344 reviews) / budget (aggregated from reviews) lunch ¥1,000～1,999, dinner ¥1,000～1,999</dd><dt>Review tendencies</dt><dd>Reviews mention a rich pork-bone soup and chewy noodles, and often a free extra-noodle refill.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000481/" rel="noreferrer">Tabelog</a><a class="ext" href="https://shofuku.jp/shops/shofuku_honten/" rel="noreferrer">Shofuku (official)</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="gozenya" class="entry" data-reach="bus" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">54</span>
+  <div class="body">
+    <h3>Gozenya Maruten (Uogashi Maruten Honten)<span class="kana">ごぜんや まるてん</span> <span class="pick">Author's pick</span><span class="conf check">Check</span></h3>
+    <p>The official shared menu includes a seafood kakiage bowl and the Maruten bowl; some items differ by branch. Tabelog lists it as &quot;Gozenya Maruten&quot;, and we could not confirm how it maps to &quot;Uogashi Maruten Honten&quot;, so check the address before you go.</p>
+    <dl class="facts"><dt>Distance</dt><dd>By bus or taxi</dd><dt>Where</dt><dd>Senbon-minatocho 114-1 (Numazu Port); 2,220 m from the station</dd><dt>Hours</dt><dd>Within 7:00–15:30 (weekdays 8:00–15:00); closed Wednesdays. 73 seats; reservations accepted. Opened April 2025</dd><dt>For a first visit</dt><dd>The seafood kakiage bowl (confirm it is on the menu).</dd><dt>Tabelog</dt><dd>3.44 (69 reviews) / budget (aggregated from reviews) lunch ¥2,000～2,999, dinner —</dd><dt>Review tendencies</dt><dd>Reviews call the kakiage bowl enormous, a lot for one person; there are outdoor seats for people with dogs.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22044678/" rel="noreferrer">Tabelog</a><a class="ext" href="https://uogashi-maruten.co.jp/" rel="noreferrer">Uogashi Maruten (official)</a><a class="ext" href="https://uogashi-maruten.co.jp/menu/" rel="noreferrer">Uogashi Maruten shared menu</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="yamasho" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="x">
+  <span class="rn" aria-hidden="true">56</span>
+  <div class="body">
+    <h3>Senmo Oshokujidokoro Yamasho Honten<span class="kana">やましょう ほんてん</span> <span class="conf check">Check</span></h3>
+    <p>A seafood, sushi, and rice-bowl shop with a high Tabelog rating. Reviews mention the &quot;Yamasho bowl&quot; and a deluxe nigiri set.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk</dd><dt>Where</dt><dd>Hira-cho 3-14; about 7 min from the south exit, 525 m from the station</dd><dt>Hours</dt><dd>11:30–14:00 (last order 13:30) and 17:30–21:30 (last order 20:45); closed Sundays and Mondays. 33 seats; reservations accepted; 9 parking spaces</dd><dt>Tabelog</dt><dd>3.61 (814 reviews) / budget (aggregated from reviews) lunch ¥2,000～2,999, dinner ¥10,000～14,999</dd><dt>Review tendencies</dt><dd>Many reviewers reserve, and several found it full even on a weekday. Some praise friendly service.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22020627/" rel="noreferrer">Tabelog</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day x" role="img" aria-label="26 September (Sun): expected to be closed"><span class="dn">26 Sun</span><span class="ds"></span></span></div>
+</li>
+<li id="kami" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">58</span>
+  <div class="body">
+    <h3>Kami (Chinese)<span class="kana">かみ</span> <span class="conf check">Check</span></h3>
+    <p>Listed on Tabelog as Chinese. A large shop that can seat big groups.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk</dd><dt>Where</dt><dd>Otemachi 5-4-11; 327 m from the station</dd><dt>Hours</dt><dd>11:00–14:30 (last order 14:00) and 17:00–21:00 (last order 20:00); closed Tuesdays. 140 seats; reservations accepted</dd><dt>Tabelog</dt><dd>3.62 (224 reviews) / budget (aggregated from reviews) lunch ¥1,000～1,999, dinner —</dd><dt>Review tendencies</dt><dd>Lunch can have a line before opening; the shrimp-rich fried-rice set comes up often. One review found the second floor empty.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22035716/" rel="noreferrer">Tabelog</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="chuotei" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="q">
+  <span class="rn" aria-hidden="true">60</span>
+  <div class="body">
+    <h3>Gyoza Chuo-tei<span class="kana">ぎょうざ ちゅうおうてい</span> <span class="conf check">Check</span></h3>
+    <p>A shop chosen for Tabelog's &quot;Gyoza Top 100 2024&quot; (as shown on the list page). The menu centers on gyoza and rice.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk</dd><dt>Where</dt><dd>Soeji-cho 46; 6 min from the south exit, 364 m from the station</dd><dt>Hours</dt><dd>Tue–Sat 11:00 until sold out; Sundays and holidays takeout only; closed Mondays and the 3rd Tuesday. No reservations for dining in</dd><dt>Note</dt><dd>One review says it does not open on Sundays, so check especially for the conference-weekend Sunday (26th).</dd><dt>Tabelog</dt><dd>3.66 (341 reviews) / budget (aggregated from reviews) lunch ¥～999, dinner —</dd><dt>Review tendencies</dt><dd>Reviews report about ten people outside before opening and a sell-out before 13:00 on one day, and talk about the unique pan-fried-then-boiled texture.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22039475/" rel="noreferrer">Tabelog</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day q" role="img" aria-label="26 September (Sun): check"><span class="dn">26 Sun</span><span class="ds">△</span></span></div>
+</li>
+<li id="korogi" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">62</span>
+  <div class="body">
+    <h3>Robata to Oden Koronagirai Numazu<span class="kana">ろばたとおでん ころなぎらい</span> <span class="conf check">Check</span></h3>
+    <p>An izakaya in the basement of the Numazu Sangyo Building. Several reviews say the oden served as the table charge is all-you-can-eat (a table charge applies).</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk</dd><dt>Where</dt><dd>Otemachi 1-1-3, Numazu Sangyo Building B1F; 94 m from the station. Opened April 2026 (Tabelog)</dd><dt>Hours</dt><dd>16:00–24:00 (last food order 23:00). 130 seats; reservations accepted; smoking allowed throughout (including heated tobacco)</dd><dt>Tabelog</dt><dd>3.53 (92 reviews) / budget (aggregated from reviews) lunch —, dinner ¥2,000～2,999</dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22045389/" rel="noreferrer">Tabelog</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li></ol></section>
+<section data-group id="night"><h2>Evenings and craft beer</h2><p class="group-lead">Craft beer pubs gather near the station, and the area is a hub for eastern Shizuoka craft beer. The pubs listed here are on the south-exit side of the station.</p><ol class="entries"><li id="repubrew" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">64</span>
+  <div class="body">
+    <h3>Repubrew Numazu (station brewpub)<span class="kana">えきまえびーるこうじょう</span> <span class="pick">Author's pick</span><span class="conf ok">Verified</span></h3>
+    <p>A brewpub with 20 taps and food, described as a three-minute walk from the station (Otemachi 2-1-1, Porto Numazu B1). It is also where the PyCon JP 2027 organizers held their end-of-day debrief during the venue visit.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk (0.5 km from the venue in a straight line)</dd><dt>Hours</dt><dd>Tue–Fri 17:00–23:00; Sat, Sun, holidays 13:00–23:00; closed Mondays (Tuesday if Monday is a holiday)</dd><dt>For a first visit</dt><dd>Whichever beer on tap catches your eye; the lineup changes.</dd><dt>Tabelog</dt><dd>3.45 (96 reviews) / budget (aggregated from reviews) lunch —, dinner ¥3,000～3,999</dd><dt>Review tendencies</dt><dd>Reviews describe days when all taps are house-brewed, and good food such as lamb chops.<span class="voice-note"> (summary of Tabelog reviews)</span></dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22031470/" rel="noreferrer">Tabelog</a><a class="ext" href="https://www.repubrew.com/numazu/" rel="noreferrer">Repubrew Numazu (official)</a><a class="ext" href="https://www.repubrew.com/f/restraunt" rel="noreferrer">Repubrew restaurant page</a><a class="ext" href="https://2027.pycon.jp/blog/2026-10-venue-visit.html" rel="noreferrer">PyCon JP 2027 venue visit blog</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="baird" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">66</span>
+  <div class="body">
+    <h3>Baird Beer Station Numazu<span class="kana">べあーど びーるすてーしょん ぬまづ</span> <span class="conf ok">Verified</span></h3>
+    <p>A Baird Beer pub that opened in Kamitsuchi-cho in January 2026. It has 15 taps plus a hand-pump real ale, and the official site says you may bring your own food. About a 7-minute walk from the station.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk (0.6 km from the venue in a straight line)</dd><dt>Hours</dt><dd>Mon, Tue, Thu, Fri 16:00–22:00; Sat, Sun, holidays 13:00–22:00; closed Wednesdays</dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://bairdbeer.com/ja/pages/numazu-fishmarket" rel="noreferrer">Baird Beer (official)</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="onedrop" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">68</span>
+  <div class="body">
+    <h3>ONE DROP<span class="kana">ワンドロップ</span> <span class="conf check">Check</span></h3>
+    <p>A brewpub three minutes' walk from the south exit (Otemachi 5-2-15, B1F). One of its signature beers is &quot;Uchiura Saison&quot;, made with Numazu mandarins.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk (0.5 km from the venue in a straight line)</dd><dt>Hours</dt><dd>Closed Mon and Tue. Last order 22:15 for food and 22:30 for drinks. A change in hours has been announced; check the official schedule.</dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://onedrop-beer.com/" rel="noreferrer">ONE DROP (official)</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="26 September (Sun): no closing rule applies"><span class="dn">26 Sun</span><span class="ds">○</span></span></div>
+</li>
+<li id="masters" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="x">
+  <span class="rn" aria-hidden="true">70</span>
+  <div class="body">
+    <h3>Masters Brewing Numazu<span class="kana">ますたーず ぶりゅーいんぐ</span> <span class="conf check">Check</span></h3>
+    <p>A brewery-run beer pub in front of the station (Otemachi 5-2-3), 2–3 minutes' walk from the south exit. It is also a certified seller of the horse-mackerel-fry sandwich.</p>
+    <dl class="facts"><dt>Distance</dt><dd>Within a 10-minute walk (0.5 km from the venue in a straight line)</dd><dt>Hours</dt><dd>Open evenings Mon–Sat, closed Sundays and holidays. Closing times differ between sources, so check.</dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://masters-brewing.owst.jp/" rel="noreferrer">Masters Brewing (official)</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/office/ichiran/sangyo/suisan/ajiatru_map.htm" rel="noreferrer">Numazu City: certified seller map</a></p>
+  </div>
+  <div class="days" role="group" aria-label="Opening hint for the three conference days"><span class="day o" role="img" aria-label="24 September (Fri): no closing rule applies"><span class="dn">24 Fri</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="25 September (Sat): no closing rule applies"><span class="dn">25 Sat</span><span class="ds">○</span></span><span class="day x" role="img" aria-label="26 September (Sun): expected to be closed"><span class="dn">26 Sun</span><span class="ds"></span></span></div>
+</li>
+<li id="bars" class="entry" data-reach="town">
+  <span class="rn" aria-hidden="true">72</span>
+  <div class="body">
+    <h3>Bars and night cafes<span class="kana">ぬまづのばー</span> <span class="conf check">Check</span></h3>
+    <p>The Numazu Tourism Association presents Numazu as a town of authentic bars. The city tourism feature on evenings lists bars (TOM'S BAR, Frank BAR, VICTORY, Ninoe, The BAR BREEZE BLUE and others) and night cafes (THE BLUE WATER, Oranda-kan Kanuki).</p>
+    <dl class="facts"><dt>Distance</dt><dd>A 10–20 minute walk</dd><dt>Note</dt><dd>We did not verify hours. Ask each venue.</dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://numazukanko.jp/feature/numazunight/numazunight" rel="noreferrer">Numazu City Tourism Site</a></p>
+  </div>
+  
+</li>
+<li id="taponsuruga" class="entry" data-reach="town">
+  <span class="rn" aria-hidden="true">74</span>
+  <div class="body">
+    <h3>TAP ON SURUGA<span class="kana">タップ オン スルガ</span> <span class="conf check">Check</span></h3>
+    <p>A craft beer project run by Numazu, Mishima, and the Shizuoka craft beer cooperative. The city says 8 of the prefecture's 35 breweries are in Numazu and Mishima (as of April 2024). A festival and competition was held at the Numazu Nakamise shopping street on 12 December 2026.</p>
+    <dl class="facts"><dt>Distance</dt><dd>A 10–20 minute walk</dd><dt>Note</dt><dd>We could not confirm a similar event in September 2027.</dd></dl>
+    <p class="srcline"><span>Source</span><a class="ext" href="https://www.city.numazu.shizuoka.jp/kurashi/topics/2026/tap_on_suruga/index.htm" rel="noreferrer">Numazu City: TAP ON SURUGA</a><a class="ext" href="https://taponsuruga.jp/" rel="noreferrer">TAP ON SURUGA (official)</a></p>
+  </div>
+  
+</li></ol></section></div>
+    </main>
+    <nav class="pager" aria-label="Previous and next sheets"><a class="prev" href="../../en/"><span class="pl">Previous sheet</span><span class="pt">Numazu</span></a><a class="next" href="../../en/port/"><span class="pl">Next sheet</span><span class="pt">Port &amp; food</span></a></nav>
+    <footer class="colophon">
+  <p>An unofficial volunteer guide to Numazu for PyCon JP 2027 attendees. Hours, prices, operations, and closures are as of 2026-12-13 (13 December 2026) and may change by September 2027. Check each entry's source before you go.</p>
+  <p><a class="ext" href="https://2027.pycon.jp" rel="noreferrer">PyCon JP 2027 official site</a><br>
+  <a href="../../en/about/#sources">List of sources</a></p>
+</footer>
+  </div>
+</div></div>
+</body>
+</html>

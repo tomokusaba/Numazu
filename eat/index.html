@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<!--
+DESIGN CONTRACT: 特許図面シート (patent drawing sheet)
+Thesis: Numazu drawn as a patent drawing. Numbered parts are tied to the text by leader lines. No card grid.
+World: India ink on cool white bond inside one ruled frame. Hatching is the only fill. Carmine ink marks only the part under examination (the venue, hover/focus, :target). Mincho labels, Gothic prose, a numbered parts index.
+First viewport: title block at left, Fig.1 map at right, index below.
+Floor: no eyebrow above headings, no gradient text, no side-stripe borders, contrast 4.5:1 or more, 65-75ch measure, visible focus, one authored motion (leader draw-in, only under prefers-reduced-motion: no-preference).
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>駅周辺で食べる｜沼津ガイド（PyCon JP 2027 参加者向け・非公式）</title>
+<meta name="description" content="会場の中、駅の北口側、南口側、そして夜のクラフトビールまで。店選びは、会場近くで食事をとる参加者のために筆者が訪れた経験から選んだ21店（note記事）を軸にしている。営業時間や定休日は食べログの掲載情報で確かめ、一部は公式サイトで補った。口コミは傾向だけを要約し、本文は引用していない。">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ</a>
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="hatch45" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path class="hp" d="M0 0V6"/></pattern>
+    <pattern id="hatchWide" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path class="hp" d="M0 0V9"/></pattern>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle class="dp" cx="1.5" cy="1.5" r=".8"/><circle class="dp" cx="5" cy="5" r=".8"/></pattern>
+    <pattern id="waves" width="14" height="9" patternUnits="userSpaceOnUse"><path class="hp" d="M0 6 Q3.5 2 7 6 T14 6"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="arrowhead" d="M0 1 L10 5 L0 9 Z"/></marker>
+  </defs>
+</svg>
+<div class="desk"><div class="sheet">
+  <div class="margin"><span><b>沼津ガイド</b> · PyCon JP 2027 非公式</span><span>SHEET 02 / 08</span><span>取得日 2026-12-13</span></div>
+  <div class="frame">
+    <header><nav aria-label="シート索引"><ul class="sheets"><li><a href="../"><span class="n">01</span>沼津</a></li><li><a href="../eat/" aria-current="page"><span class="n">02</span>駅周辺で食べる</a></li><li><a href="../port/"><span class="n">03</span>港と名物</a></li><li><a href="../see/"><span class="n">04</span>観る</a></li><li><a href="../history/"><span class="n">05</span>歴史</a></li><li><a href="../plan/"><span class="n">06</span>プラン</a></li><li><a href="../access/"><span class="n">07</span>行き方</a></li><li><a href="../about/"><span class="n">08</span>出典</a></li><li class="langswitch"><a href="../en/eat/" lang="en" hreflang="en">English</a></li></ul></nav></header>
+    <main id="main">
+<div class="pagehead">
+  <div><h1>会場と沼津駅の周りで食べる</h1><p class="lead">会場の中、駅の北口側、南口側、そして夜のクラフトビールまで。店選びは、会場近くで食事をとる参加者のために筆者が訪れた経験から選んだ21店（note記事）を軸にしている。営業時間や定休日は食べログの掲載情報で確かめ、一部は公式サイトで補った。口コミは傾向だけを要約し、本文は引用していない。</p><p class="small muted measure">「筆者の選」は、草場友光のnote記事に載っている店。店のチョイスは筆者が実際に訪れた経験からのおすすめ。「初めてなら」の料理は、公式サイトなどで確認できた料理やジャンルからの提案で、訪問時の注文内容ではない。</p></div>
+  
+</div>
+<aside class="note"><h3>駅の北口と南口は、改札の外ではつながっていない</h3><ul><li>静岡県の沼津駅付近鉄道高架事業のページ（2023年1月13日更新）は、「現在、鉄道利用者以外は駅構内を通行できません」と述べ、南北を行き来したい歩行者や自転車は三ツ目ガードかあまねガードを迂回すると説明している。</li><li>鉄道高架事業の完了は令和23年度の予定（沼津市）。2027年9月は、現在の構造のままと考えて行動してほしい。</li><li>会場は北口側。路線バスのターミナルと仲見世通りは南口側にある。北口側のホテルから南口側の店へ行く夜は、行き来にかかる時間を見込む。</li></ul><p class="srcline"><span>出典</span><a class="ext" href="https://www.pref.shizuoka.jp/machizukuri/dobokujimusho/numazudoboku/1002167/1042738.html" rel="noreferrer">静岡県 沼津駅付近鉄道高架事業（自転車・歩行者の方へ）</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/keikaku/station/shinchoku/tetsudokouka/index.htm" rel="noreferrer">沼津市 鉄道高架事業</a></p></aside>
+<aside class="note"><h3>行列・売り切れ・予約</h3><ul><li>餃子の中央亭と北口亭は、開店前から外で待つ列ができるという口コミが多い。中央亭は売り切れで早く閉まる日がある。会期中のランチで使うなら、開店直後を狙う前提で計画する。</li><li>山正 本店、漁師のおかず海老や、ラパン アジルは、予約をしている人が多いと口コミにある。さわやかは待ち時間が長くなる日があり、スマホでの順番待ち受付が使えると口コミにあるので、公式ページで確認する。</li><li>食べログの店情報は、お店側または利用者の投稿で、誤りや古い内容を含みうる。出発前に各店の最新の案内を確認してほしい。</li></ul></aside>
+
+<div class="filters" data-target="#groups" role="group" aria-label="絞り込み">
+  <div class="fg"><span class="fl">この日が休みの店を隠す</span><button class="btn" type="button" data-filter="day" data-value="d24" aria-pressed="false">金 9/24</button><button class="btn" type="button" data-filter="day" data-value="d25" aria-pressed="false">土 9/25</button><button class="btn" type="button" data-filter="day" data-value="d26" aria-pressed="false">日 9/26</button></div>
+  <div class="fg"><span class="fl">会場からの距離感</span><button class="btn" type="button" data-filter="reach" data-value="walk" aria-pressed="false">徒歩10分圏</button><button class="btn" type="button" data-filter="reach" data-value="town" aria-pressed="false">徒歩10〜20分</button><button class="btn" type="button" data-filter="reach" data-value="bus" aria-pressed="false">バス・タクシー</button></div>
+  <p class="count" role="status" data-tpl="{n}件を表示（全{total}件）">33件を表示（全33件）</p>
+</div>
+<ul class="days-legend" aria-label="印の意味">
+  <li><b>○</b>定休日などに当たらない見込み</li>
+  <li><b>△</b>要確認</li>
+  <li><b>×</b>休みの見込み</li>
+</ul>
+<p class="small muted measure">○△×は、公表されている定休日のルールから2027年9月24〜26日を計算した目安で、実際の営業カレンダーではない。距離感は、駅や会場からの距離にもとづく筆者の分類。</p>
+<div class="groups" id="groups"><section data-group id="venue"><h2>会場内（プラサ ヴェルデ）</h2><p class="group-lead">会議棟の1階と2階にある。営業時間は施設公式の案内。定休日はなく、プラサ ヴェルデの休館日は休み。</p><ol class="entries"><li id="yatai" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="q">
+  <span class="rn" aria-hidden="true">10</span>
+  <div class="body">
+    <h3>静岡屋台<span class="kana">しずおかやたい</span> <span class="pick">筆者の選</span><span class="conf ok">確認済み</span></h3>
+    <p>駿河湾で水揚げされた魚介を使う定食・丼が中心のカジュアルなレストラン（会議棟1階）。黒はんぺんを使った定食や、「大衆うな丼」が公式に紹介されている。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏</dd><dt>時間</dt><dd>10:30〜18:00（ラストオーダー 17:00）。プラサ ヴェルデの休館日は休み</dd><dt>2027年9月26日（日）</dt><dd>会期外の日曜は、施設の開館日かどうかを確認してほしい。</dd><dt>初めてなら</dt><dd>黒はんぺんを使った定食。</dd><dt>食べログ</dt><dd>3.05（口コミ9件）／予算の掲載なし</dd><dt>口コミの傾向</dt><dd>先に注文と支払いをして席で待つ方式で、揚げ物定食や鰻天丼を食べた人が多い。席数の多さに触れる口コミもある。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22034445/" rel="noreferrer">食べログ</a><a class="ext" href="https://www.plazaverde.jp/visitor/facility_guide/" rel="noreferrer">プラサ ヴェルデ フロアガイド</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day q" role="img" aria-label="9月26日（日）: 要確認"><span class="dn">26 日</span><span class="ds">△</span></span></div>
+</li>
+<li id="cafeverde" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="q">
+  <span class="rn" aria-hidden="true">12</span>
+  <div class="body">
+    <h3>Café Verde<span class="kana">かふぇ う゛ぇるで</span> <span class="pick">筆者の選</span><span class="conf ok">確認済み</span></h3>
+    <p>会議棟2階のオープンカフェ。おすすめは、朝霧乳業とのコラボの「あさぎりロール」と、焼きたての「あさぎりバタークロワッサン」（公式）。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏</dd><dt>時間</dt><dd>9:00〜18:00（ラストオーダー 17:30）。プラサ ヴェルデの休館日は休み</dd><dt>価格</dt><dd>現行の価格は、公式のメニューPDFで確認してほしい。</dd><dt>初めてなら</dt><dd>軽食ならクロワッサン、甘いものならあさぎりロール。</dd><dt>食べログ</dt><dd>3.06（口コミ7件）／予算の掲載なし</dd><dt>口コミの傾向</dt><dd>セルフ式で静かに過ごせ、ロールケーキとドリンクのセットを頼んだ人が多い。値段が手頃だという口コミが複数ある。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22041730/" rel="noreferrer">食べログ</a><a class="ext" href="https://www.plazaverde.jp/visitor/facility_guide/" rel="noreferrer">プラサ ヴェルデ フロアガイド</a><a class="ext" href="https://www.plazaverde.jp/uploads/riverside_cafemenu.pdf" rel="noreferrer">Café Verde メニュー（PDF）</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day q" role="img" aria-label="9月26日（日）: 要確認"><span class="dn">26 日</span><span class="ds">△</span></span></div>
+</li></ol></section>
+<section data-group id="north"><h2>北口方面</h2><p class="group-lead">会場と同じ北口側。駅から近い店と、バスや徒歩15分以上かかる店が混じる。駅からの距離は食べログの表示。</p><ol class="entries"><li id="kitaguchitei" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">14</span>
+  <div class="body">
+    <h3>沼津餃子の店 北口亭<span class="kana">ぬまづぎょうざのみせ きたぐちてい</span> <span class="pick">筆者の選</span><span class="conf check">要確認</span></h3>
+    <p>食べログのジャンルは餃子・ラーメン。口コミでは、焼いてから茹でる（または蒸す）タイプの「沼津餃子」で、皮が柔らかく野菜が多いとされる。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏</dd><dt>場所</dt><dd>杉崎町7-10。沼津駅から636m</dd><dt>時間</dt><dd>火〜日 11:00〜15:30／月曜定休。予約不可</dd><dt>初めてなら</dt><dd>餃子とライス。</dd><dt>食べログ</dt><dd>3.49（口コミ281件）／予算（口コミ集計）昼 —、夜 ¥1,000～1,999</dd><dt>口コミの傾向</dt><dd>開店前から並び、名前を書いて待つ方式。日曜は開店前に十数組が並んだ例や、店内飲食の受付が早く終わった例がある。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22003478/" rel="noreferrer">食べログ</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="takuro" class="entry" data-reach="town" data-d24="q" data-d25="q" data-d26="q">
+  <span class="rn" aria-hidden="true">16</span>
+  <div class="body">
+    <h3>真 卓朗商店<span class="kana">しん たくろうしょうてん</span> <span class="pick">筆者の選</span><span class="conf check">要確認</span></h3>
+    <p>食べログではラーメン・つけ麺・餃子のジャンル。旧店名は「麺屋 卓朗商店」。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10〜20分</dd><dt>場所</dt><dd>日の出町2-53。沼津駅から974m（徒歩約15分）</dd><dt>時間</dt><dd>11:00〜15:00、17:30〜22:00／不定休。19席、予約不可</dd><dt>初めてなら</dt><dd>ラーメンかつけ麺。</dd><dt>食べログ</dt><dd>3.50（口コミ362件）／予算（口コミ集計）昼 ¥1,000～1,999、夜 ¥1,000～1,999</dd><dt>口コミの傾向</dt><dd>塩ラーメンと、塩・醤油・辛味から選ぶつけ麺を挙げる口コミが多い。ラーメンと半チャーハンのセットを頼んだ人もいる。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000651/" rel="noreferrer">食べログ</a><a class="ext" href="https://www.facebook.com/takuroshoten/" rel="noreferrer">真 卓朗商店 Facebook</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day q" role="img" aria-label="9月24日（金）: 要確認"><span class="dn">24 金</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="9月25日（土）: 要確認"><span class="dn">25 土</span><span class="ds">△</span></span><span class="day q" role="img" aria-label="9月26日（日）: 要確認"><span class="dn">26 日</span><span class="ds">△</span></span></div>
+</li>
+<li id="sumiyoshi" class="entry" data-reach="bus" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">18</span>
+  <div class="body">
+    <h3>住吉 沼津店<span class="kana">すみよし</span> <span class="pick">筆者の選</span><span class="conf check">要確認</span></h3>
+    <p>公式サイトが名物として紹介するのは、ガーリックステーキ。日本酒も案内している。</p>
+    <dl class="facts"><dt>距離感</dt><dd>バス・タクシー</dd><dt>場所</dt><dd>大岡1880-9。大岡駅から1,226m（食べログ）。沼津駅からは距離がある</dd><dt>時間</dt><dd>11:11〜14:15、17:00〜19:59／火曜定休。平日のみ予約可（土日祝は予約不可）</dd><dt>初めてなら</dt><dd>ガーリックステーキ。</dd><dt>食べログ</dt><dd>3.47（口コミ138件）／予算（口コミ集計）昼 ¥2,000～2,999、夜 ¥2,000～2,999</dd><dt>口コミの傾向</dt><dd>焼き加減やご飯の量を選び、タブレットで注文する方式。ニンニクの効いたソースが挙がる。以前の価格より上がったという口コミもある。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000195/" rel="noreferrer">食べログ</a><a class="ext" href="https://numazu-sumiyoshi.com/" rel="noreferrer">住吉 公式</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="yakumiya" class="entry" data-reach="town" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">20</span>
+  <div class="body">
+    <h3>らーめん専門 やくみや<span class="kana">らーめんせんもん やくみや</span> <span class="pick">筆者の選</span><span class="conf check">要確認</span></h3>
+    <p>食べログのジャンルはラーメン・つけ麺。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10〜20分</dd><dt>場所</dt><dd>大岡1928。沼津駅から1,189m。北口から伊豆箱根バスで約4分、市立高校前バス停から徒歩2分</dd><dt>時間</dt><dd>火〜金 11:30〜14:00、17:30〜20:00／土日 11:30〜14:25、17:30〜20:00／月曜定休。17席、予約不可</dd><dt>初めてなら</dt><dd>ラーメンかつけ麺。</dd><dt>食べログ</dt><dd>3.53（口コミ278件）／予算（口コミ集計）昼 ¥1,000～1,999、夜 ¥1,000～1,999</dd><dt>口コミの傾向</dt><dd>焦がしネギの濃口醤油ラーメンが多く挙がる。開店15分前に十数人が並んだという口コミがある。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000077/" rel="noreferrer">食べログ</a><a class="ext" href="https://www.facebook.com/Yakumiya/" rel="noreferrer">やくみや Facebook</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="sawayaka" class="entry" data-reach="bus" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">22</span>
+  <div class="body">
+    <h3>さわやか 沼津学園通り店<span class="kana">さわやか</span> <span class="pick">筆者の選</span><span class="conf check">要確認</span></h3>
+    <p>静岡県のハンバーグチェーン。公式メニューに「げんこつハンバーグ」「おにぎりハンバーグ」がある。</p>
+    <dl class="facts"><dt>距離感</dt><dd>バス・タクシー</dd><dt>場所</dt><dd>神田町6-26。駅から富士急バスで「沼津学園前」下車（約5分、食べログ）</dd><dt>時間</dt><dd>10:45〜22:00（L.O. 21:00、土日祝は10:30〜）／木曜定休（祝日・繁忙日は営業）。予約不可、順番待ち受付は公式で確認</dd><dt>初めてなら</dt><dd>げんこつハンバーグ。</dd><dt>食べログ</dt><dd>3.60（口コミ981件）／予算（口コミ集計）昼 ¥1,000～1,999、夜 ¥2,000～2,999</dd><dt>口コミの傾向</dt><dd>待ち時間が長くなる日があり、スマホで順番待ちを受け付けるようになったという口コミが多い。肉の味と、みかんパフェの出来に触れた感想もある。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22032345/" rel="noreferrer">食べログ</a><a class="ext" href="https://www.genkotsu-hb.com/shop/detail/235" rel="noreferrer">さわやか 公式店舗ページ</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="senraku-kita" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">24</span>
+  <div class="body">
+    <h3>洋食 千楽 北口店<span class="kana">せんらく きたぐちてん</span> <span class="pick">筆者の選</span><span class="conf check">要確認</span></h3>
+    <p>看板メニューはカツ丼。食べログのジャンルは洋食・食堂・とんかつ。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏</dd><dt>場所</dt><dd>高島町5-16。北口から徒歩3分、沼津駅から237m</dd><dt>時間</dt><dd>11:00〜14:00（土日祝は〜14:30）、17:00〜20:30。定休日の表示が食い違う（水曜／第1・第3木曜）。予約可、駐車場14台</dd><dt>初めてなら</dt><dd>カツ丼。</dd><dt>食べログ</dt><dd>3.52（口コミ585件）／予算（口コミ集計）昼 ¥1,000～1,999、夜 ¥1,000～1,999</dd><dt>口コミの傾向</dt><dd>カツハヤシ（カツとハヤシライス）を挙げる口コミが多い。昼は満席になり、十数分外で待った例がある。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000431/" rel="noreferrer">食べログ</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="itarou" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">26</span>
+  <div class="body">
+    <h3>伊太楼<span class="kana">いたろう</span> <span class="pick">筆者の選</span><span class="conf check">要確認</span></h3>
+    <p>公式メニューにはスパゲティ、ピザ、ステーキなどが並び、ボロニア（ミートソース）やナポリタンも選べる。口コミでは、沼津の「あんかけスパ」の店として語られる。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏</dd><dt>場所</dt><dd>高島町9-9。沼津駅から221m（徒歩約3分）</dd><dt>時間</dt><dd>月 11:00〜15:00／水〜日 11:00〜21:00／火曜定休。55席、予約可</dd><dt>初めてなら</dt><dd>ボロニア。</dd><dt>食べログ</dt><dd>3.44（口コミ86件）／予算（口コミ集計）昼 ¥1,000～1,999、夜 ¥1,000～1,999</dd><dt>口コミの傾向</dt><dd>名古屋のあんかけスパに見た目が似るが、ソースはさらっとしていて、揚げたレバーやウインナーの付くセットがあるという記述が複数ある。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22004610/" rel="noreferrer">食べログ</a><a class="ext" href="https://itarou.east-map.com/service/" rel="noreferrer">伊太楼 メニュー</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="ebiya" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="x">
+  <span class="rn" aria-hidden="true">28</span>
+  <div class="body">
+    <h3>漁師のおかず海老や<span class="kana">りょうしのおかず えびや</span> <span class="conf check">要確認</span></h3>
+    <p>魚介を中心にした居酒屋。食べログの評価が高く、駅周辺の居酒屋ではよく名前が挙がる。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏</dd><dt>場所</dt><dd>高島町15-9。北口から徒歩約5分（食べログ）</dd><dt>時間</dt><dd>17:00〜22:00（L.O. 21:30）／日曜定休（日・月の連休は月曜）。ランチは終了。24席、予約可、全席喫煙可</dd><dt>食べログ</dt><dd>3.61（口コミ270件）／予算（口コミ集計）昼 ¥1,000～1,999、夜 ¥2,000～2,999</dd><dt>口コミの傾向</dt><dd>なめろう、しめ鯖、お造りと日本酒の組み合わせが挙がる。予約が必須に近いという口コミがある。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22011794/" rel="noreferrer">食べログ</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day x" role="img" aria-label="9月26日（日）: 休みの見込み"><span class="dn">26 日</span><span class="ds"></span></span></div>
+</li>
+<li id="lapin" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">30</span>
+  <div class="body">
+    <h3>ラパン アジル<span class="kana">らぱん あじる</span> <span class="conf check">要確認</span></h3>
+    <p>ココチホテル沼津2階のフレンチ。口コミでは、ジビエ料理は11〜2月の提供とされるため、9月は通常のコースになる。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏</dd><dt>場所</dt><dd>高島町1-12。北口から徒歩1分、沼津駅から187m</dd><dt>時間</dt><dd>11:30〜15:00（最終入店13:00）、18:00〜22:00（最終入店20:00）／月曜定休（月曜が祝日なら営業、翌火曜休）。30席、予約可</dd><dt>食べログ</dt><dd>3.59（口コミ105件）／予算（口コミ集計）昼 ¥2,000～2,999、夜 ¥4,000～4,999</dd><dt>口コミの傾向</dt><dd>プリフィックスのランチコースを選べる点が好評。前日までに昼の予約が埋まったという口コミがある。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000635/" rel="noreferrer">食べログ</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="takachiho" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">32</span>
+  <div class="body">
+    <h3>高千穂<span class="kana">たかちほ</span> <span class="conf check">要確認</span></h3>
+    <p>餃子の専門店。夜は餃子の単品とドリンクだけを出す。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏</dd><dt>場所</dt><dd>新宿町1-18。北口から徒歩約8分、沼津駅から367m</dd><dt>時間</dt><dd>木〜日 11:30〜14:00、16:00〜18:00／月〜水曜定休。17席、予約可</dd><dt>食べログ</dt><dd>3.49（口コミ275件）／予算（口コミ集計）昼 ¥～999、夜 ¥～999</dd><dt>口コミの傾向</dt><dd>キャベツが多く大ぶりの餃子で、提供が早く、持ち帰りの客が多いという口コミ。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22006049/" rel="noreferrer">食べログ</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li></ol></section>
+<section data-group id="south"><h2>南口方面</h2><p class="group-lead">バスターミナルと仲見世通りのある側。駅前の店と、港や春日町まで足を延ばす店が混じる。</p><ol class="entries"><li id="uogashi-sushi" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">34</span>
+  <div class="body">
+    <h3>沼津魚がし鮨 江戸前鮨 沼津店<span class="kana">ぬまづ うおがしずし</span> <span class="pick">筆者の選</span><span class="conf check">要確認</span></h3>
+    <p>イーラde 3階の鮨店。公式ページでは「おもてなしランチ」（全日11〜14時）、おまかせコース、鮨コースを案内している。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏</dd><dt>場所</dt><dd>大手町1-1-6 イーラde 3F。南口から徒歩1分、駅から154m</dd><dt>時間</dt><dd>11:00〜21:00（L.O. 20:45）／定休日なし（法定点検日を除く）。71席、予約不可</dd><dt>初めてなら</dt><dd>昼は「おもてなしランチ」。</dd><dt>食べログ</dt><dd>3.43（口コミ445件）／予算（口コミ集計）昼 ¥1,000～1,999、夜 ¥2,000～2,999</dd><dt>口コミの傾向</dt><dd>土曜の夕方でも入れた、ネタが大きく安定している、という口コミがある。生ビール半額などのサービス日が出てくる。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22004788/" rel="noreferrer">食べログ</a><a class="ext" href="https://www.uogashizushi.co.jp/shop/e-shop/nagare-numazu/" rel="noreferrer">魚がし鮨 公式</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="yuuga" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">36</span>
+  <div class="body">
+    <h3>創作料理 ゆうが 沼津<span class="kana">そうさくりょうり ゆうが</span> <span class="pick">筆者の選</span><span class="conf check">要確認</span></h3>
+    <p>公式の人気TOP3は、「直送」地魚5種盛り合わせ、極撰！串焼きの盛り合わせ（5本）、名物 大噴火サラダ。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏</dd><dt>場所</dt><dd>大手町3-1-2 エイブル・コア2F。沼津駅から約160m</dd><dt>時間</dt><dd>17:00〜翌1:00（L.O. 0:00）／無休。170席、予約可（席予約はお通し代がかかる）</dd><dt>初めてなら</dt><dd>「直送」地魚5種盛り合わせ。</dd><dt>食べログ</dt><dd>3.40（口コミ51件）／予算（口コミ集計）昼 —、夜 ¥4,000～4,999</dd><dt>口コミの傾向</dt><dd>地魚のお造りが良かった、窓際の4人席が落ち着く、という口コミがある一方、コースは平凡だったという感想もある。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22042973/" rel="noreferrer">食べログ</a><a class="ext" href="https://www.yudai.co.jp/youga-yudai/" rel="noreferrer">ゆうが 公式</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="donguri" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">38</span>
+  <div class="body">
+    <h3>甘味処 どんぐり<span class="kana">かんみどころ どんぐり</span> <span class="pick">筆者の選</span><span class="conf check">要確認</span></h3>
+    <p>注文した品がたる舟に乗って流れてくる甘味処。公式サイトにはフルーツポンチ、パフェ、クリームあんみつなどが載っている。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏</dd><dt>場所</dt><dd>大手町5-8-22。南口から徒歩約4分、駅から249m</dd><dt>時間</dt><dd>11:00〜18:00／水・木曜定休。40席、予約不可。1976年開業</dd><dt>初めてなら</dt><dd>フルーツポンチ。</dd><dt>食べログ</dt><dd>3.46（口コミ318件）／予算（口コミ集計）昼 ¥～999、夜 —</dd><dt>口コミの傾向</dt><dd>入口の券売機で食券を買い、席札と一緒に桶にのせる方式。一人でも入りやすく、祝日の午後でも待たずに入れた例がある。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22013657/" rel="noreferrer">食べログ</a><a class="ext" href="https://donguri-numazu.com/" rel="noreferrer">どんぐり 公式</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="tonchinkan" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">40</span>
+  <div class="body">
+    <h3>洋食や とんちんかん<span class="kana">ようしょくや とんちんかん</span> <span class="pick">筆者の選</span><span class="conf check">要確認</span></h3>
+    <p>食べログのジャンルはハンバーグ・コロッケ・パスタ。ハンバーグは150g・250g・350gから選べる。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏</dd><dt>場所</dt><dd>大手町2-3-2。南口から徒歩約5分、駅から274m</dd><dt>時間</dt><dd>7:30〜10:30（モーニング）、11:00〜14:30、17:00〜21:00／火曜定休（月曜は夜休み）。16席、予約不可</dd><dt>初めてなら</dt><dd>ハンバーグ（きのこの和風など）。</dd><dt>食べログ</dt><dd>3.41（口コミ60件）／予算（口コミ集計）昼 ¥1,000～1,999、夜 —</dd><dt>口コミの傾向</dt><dd>ハンバーグだけで15種類ほどあり、さわやかほど混まないという口コミがある。最初に出るスープを褒める声も。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000512/" rel="noreferrer">食べログ</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="toriu" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">42</span>
+  <div class="body">
+    <h3>とり宇<span class="kana">とりう</span> <span class="pick">筆者の選</span><span class="conf check">要確認</span></h3>
+    <p>公式サイトでは、釜めし・うなぎ・鶏料理を案内している。釜めしやとり天がメニュー候補。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏</dd><dt>場所</dt><dd>大手町5-2-5。沼津駅から178m</dd><dt>時間</dt><dd>11:30〜14:30、17:30〜20:00（土日は夜17:00〜19:30）。予約可</dd><dt>初めてなら</dt><dd>釜めし。</dd><dt>食べログ</dt><dd>3.38（口コミ81件）／予算（口コミ集計）昼 ¥1,000～1,999、夜 ¥1,000～1,999</dd><dt>口コミの傾向</dt><dd>釜めしは時間がかかる、唐揚げ定食は衣がサクサクで大ぶり、という口コミ。夕食に定食を出す店は駅周辺で貴重という声もある。アニメ「ラブライブ！サンシャイン!!」の聖地巡礼で訪れた記述も複数ある。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000076/" rel="noreferrer">食べログ</a><a class="ext" href="https://numazu-toriu.com/" rel="noreferrer">とり宇 公式</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="maguro-goya" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="x">
+  <span class="rn" aria-hidden="true">44</span>
+  <div class="body">
+    <h3>鮪小屋 本店<span class="kana">まぐろごや</span> <span class="pick">筆者の選</span><span class="conf check">要確認</span></h3>
+    <p>公式情報には、沼津港から厳選した鮮魚を直送するとある。食べログのジャンルは海鮮。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏</dd><dt>場所</dt><dd>大手町5-3-3。南口から徒歩約3分、駅から222m</dd><dt>時間</dt><dd>11:00〜22:30（L.O. 22:00、通し営業）／日曜定休。56席、予約可、全席喫煙可</dd><dt>初めてなら</dt><dd>生しらすなどの魚介。</dd><dt>食べログ</dt><dd>3.32（口コミ82件）／予算（口コミ集計）昼 ¥1,000～1,999、夜 ¥4,000～4,999</dd><dt>口コミの傾向</dt><dd>生しらすやイカ納豆、鮪すきみ丼を食べた人が多く、昼は空いていたという口コミがある。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000895/" rel="noreferrer">食べログ</a><a class="ext" href="https://n114400.gorp.jp/" rel="noreferrer">鮪小屋 公式</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day x" role="img" aria-label="9月26日（日）: 休みの見込み"><span class="dn">26 日</span><span class="ds"></span></span></div>
+</li>
+<li id="izuya" class="entry" data-reach="town" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">46</span>
+  <div class="body">
+    <h3>天丼・天麩羅「伊豆家」<span class="kana">いずや</span> <span class="pick">筆者の選</span><span class="conf check">要確認</span></h3>
+    <p>食べログのジャンルは天丼・天ぷら。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10〜20分</dd><dt>場所</dt><dd>仲町20-2。駅から992m（徒歩約10分）</dd><dt>時間</dt><dd>10:30〜14:00／月・火曜定休。30席、予約不可。臨時休業が時々ある</dd><dt>初めてなら</dt><dd>天丼。</dd><dt>食べログ</dt><dd>3.48（口コミ203件）／予算（口コミ集計）昼 ¥2,000～2,999、夜 ¥1,000～1,999</dd><dt>口コミの傾向</dt><dd>開店前から並ぶ人がいる。エビ・イカ・魚の天丼で、つゆが美味しいという声が多い。以前より値上がりしたという口コミもある。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22004076/" rel="noreferrer">食べログ</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="senraku-honten" class="entry" data-reach="town" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">48</span>
+  <div class="body">
+    <h3>千楽 本店<span class="kana">せんらく ほんてん</span> <span class="pick">筆者の選</span><span class="conf check">要確認</span></h3>
+    <p>看板メニューはカツ丼。食べログのジャンルは洋食・食堂。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10〜20分</dd><dt>場所</dt><dd>下本町20。南口から徒歩約12分、駅から952m</dd><dt>時間</dt><dd>11:00〜14:30（土日のみ17:00〜19:30）／火曜定休。36席、予約不可</dd><dt>初めてなら</dt><dd>カツ丼。</dd><dt>食べログ</dt><dd>3.48（口コミ182件）／予算（口コミ集計）昼 ¥1,000～1,999、夜 ¥1,000～1,999</dd><dt>口コミの傾向</dt><dd>平日は昼のみの営業と知らずに断られた、という口コミがある。カツハヤシは厚めの衣と丁寧なデミグラスソース。土曜午後は満席に近い。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000699/" rel="noreferrer">食べログ</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="kyomaru" class="entry" data-reach="bus" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">50</span>
+  <div class="body">
+    <h3>うなぎ処 京丸<span class="kana">うなぎどころ きょうまる</span> <span class="pick">筆者の選</span><span class="conf check">要確認</span></h3>
+    <p>公式情報では問屋直営。地焼きの「パリッとふっくら秘伝焼き」と、溶岩石の器で出す「姿焼き」が紹介されている。</p>
+    <dl class="facts"><dt>距離感</dt><dd>バス・タクシー</dd><dt>場所</dt><dd>春日町33-7。駅から2,041m。南口からタクシーで約8分（食べログ）</dd><dt>時間</dt><dd>月〜木 11:00〜15:00、17:00〜20:00（L.O. 19:30）／金 〜21:00／土日祝 10:00〜21:00通し／火曜・第2・第4月曜定休。150席、駐車場38台</dd><dt>初めてなら</dt><dd>姿焼き。</dd><dt>食べログ</dt><dd>3.49（口コミ350件）／予算（口コミ集計）昼 ¥3,000～3,999、夜 ¥3,000～3,999</dd><dt>口コミの傾向</dt><dd>うなぎの刺身や白焼きを頼む人が多い。個室がある広い店で、観光客向けの雰囲気という感想や、標準的な味という感想がある。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22015745/" rel="noreferrer">食べログ</a><a class="ext" href="https://nbn5700.gorp.jp/" rel="noreferrer">京丸 公式</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="shofuku" class="entry" data-reach="bus" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">52</span>
+  <div class="body">
+    <h3>松福 本店<span class="kana">しょうふく ほんてん</span> <span class="pick">筆者の選</span><span class="conf check">要確認</span></h3>
+    <p>松福公式サイトでは、豚骨100％スープの「うまいラーメン」を紹介している。</p>
+    <dl class="facts"><dt>距離感</dt><dd>バス・タクシー</dd><dt>場所</dt><dd>千本港町57-1 ホワイトハウス1F（沼津港）。駅から1,993m。南口1番乗り場から伊豆箱根バスで「沼津港」下車、徒歩2分（食べログ）</dd><dt>時間</dt><dd>11:00〜15:00、18:00〜23:00。カウンター24席、予約不可、食券制</dd><dt>初めてなら</dt><dd>うまいラーメン。</dd><dt>食べログ</dt><dd>3.22（口コミ344件）／予算（口コミ集計）昼 ¥1,000～1,999、夜 ¥1,000～1,999</dd><dt>口コミの傾向</dt><dd>豚骨の濃さと、もちもちした麺が挙がる。替玉が無料という口コミが多い。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22000481/" rel="noreferrer">食べログ</a><a class="ext" href="https://shofuku.jp/shops/shofuku_honten/" rel="noreferrer">松福 公式</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="gozenya" class="entry" data-reach="bus" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">54</span>
+  <div class="body">
+    <h3>御膳屋丸天（魚河岸丸天本店）<span class="kana">ごぜんや まるてん</span> <span class="pick">筆者の選</span><span class="conf check">要確認</span></h3>
+    <p>公式共通メニューには海鮮かき揚げ丼や丸天丼があり、店舗によって一部の取り扱いが異なる。食べログの店名は「御膳屋丸天」で、「魚河岸丸天本店」との対応関係は確認できていない。訪問先の住所を確かめてほしい。</p>
+    <dl class="facts"><dt>距離感</dt><dd>バス・タクシー</dd><dt>場所</dt><dd>千本港町114-1（沼津港）。駅から2,220m</dd><dt>時間</dt><dd>7:00〜15:30の範囲（平日は8:00〜15:00）／水曜定休。73席、予約可。2025年4月開業</dd><dt>初めてなら</dt><dd>海鮮かき揚げ丼（取り扱いを確認して）。</dd><dt>食べログ</dt><dd>3.44（口コミ69件）／予算（口コミ集計）昼 ¥2,000～2,999、夜 —</dd><dt>口コミの傾向</dt><dd>かき揚げ丼が丼からはみ出すほど大きく、1人では量が多いという口コミ。犬連れ席が外にある。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22044678/" rel="noreferrer">食べログ</a><a class="ext" href="https://uogashi-maruten.co.jp/" rel="noreferrer">魚河岸丸天 公式</a><a class="ext" href="https://uogashi-maruten.co.jp/menu/" rel="noreferrer">魚河岸丸天 共通メニュー</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="yamasho" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="x">
+  <span class="rn" aria-hidden="true">56</span>
+  <div class="body">
+    <h3>鮮魚・お食事処 山正 本店<span class="kana">やましょう ほんてん</span> <span class="conf check">要確認</span></h3>
+    <p>食べログの評価が高い海鮮・寿司・海鮮丼の店。「山正丼」や握りのデラックスなどが口コミに挙がる。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏</dd><dt>場所</dt><dd>平町3-14。南口から徒歩約7分、沼津駅から525m</dd><dt>時間</dt><dd>11:30〜14:00（L.O. 13:30）、17:30〜21:30（L.O. 20:45）／日曜と月曜（第3月曜）定休。33席、予約可、駐車場9台</dd><dt>食べログ</dt><dd>3.61（口コミ814件）／予算（口コミ集計）昼 ¥2,000～2,999、夜 ¥10,000～14,999</dd><dt>口コミの傾向</dt><dd>予約して訪れる人が多く、平日でも満席だったという口コミが複数ある。接客が親切という声も。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22020627/" rel="noreferrer">食べログ</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day x" role="img" aria-label="9月26日（日）: 休みの見込み"><span class="dn">26 日</span><span class="ds"></span></span></div>
+</li>
+<li id="kami" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">58</span>
+  <div class="body">
+    <h3>華味<span class="kana">かみ</span> <span class="conf check">要確認</span></h3>
+    <p>食べログのジャンルは中華料理。大人数でも入れる広い店。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏</dd><dt>場所</dt><dd>大手町5-4-11。沼津駅から327m</dd><dt>時間</dt><dd>11:00〜14:30（L.O. 14:00）、17:00〜21:00（L.O. 20:00）／火曜定休。140席、予約可</dd><dt>食べログ</dt><dd>3.62（口コミ224件）／予算（口コミ集計）昼 ¥1,000～1,999、夜 —</dd><dt>口コミの傾向</dt><dd>昼は開店前から行列になる日があり、エビたっぷりの炒飯定食が挙がる。2階席は空いていたという口コミもある。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22035716/" rel="noreferrer">食べログ</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="chuotei" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="q">
+  <span class="rn" aria-hidden="true">60</span>
+  <div class="body">
+    <h3>餃子 中央亭<span class="kana">ぎょうざ ちゅうおうてい</span> <span class="conf check">要確認</span></h3>
+    <p>食べログの「餃子 百名店 2024」に選ばれた店（一覧ページの表示）。メニューは餃子とライスが中心。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏</dd><dt>場所</dt><dd>添地町46。南口から徒歩6分、沼津駅から364m</dd><dt>時間</dt><dd>火〜土 11:00〜売り切れまで／日曜・祝日は持ち帰りのみ／月曜と第3火曜定休。店内は予約不可</dd><dt>注意</dt><dd>日曜は営業しないと書く口コミもある。会期の日曜（26日）は特に確認してほしい。</dd><dt>食べログ</dt><dd>3.66（口コミ341件）／予算（口コミ集計）昼 ¥～999、夜 —</dd><dt>口コミの傾向</dt><dd>開店前から外に十人前後が並び、13時前に売り切れて閉まった例がある。焼いてから茹でる独特の食感が語られる。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22039475/" rel="noreferrer">食べログ</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day q" role="img" aria-label="9月26日（日）: 要確認"><span class="dn">26 日</span><span class="ds">△</span></span></div>
+</li>
+<li id="korogi" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">62</span>
+  <div class="body">
+    <h3>炉端とおでん 呼炉凪来 沼津店<span class="kana">ろばたとおでん ころなぎらい</span> <span class="conf check">要確認</span></h3>
+    <p>沼津産業ビルの地下1階にある居酒屋。口コミでは、お通しのおでんが食べ放題だと複数が書いている（お通し代がかかる）。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏</dd><dt>場所</dt><dd>大手町1-1-3 沼津産業ビル B1F。駅から94m。2026年4月開店（食べログ）</dd><dt>時間</dt><dd>16:00〜24:00（L.O. 料理23:00）。130席、予約可、全席喫煙可（加熱式含む）</dd><dt>食べログ</dt><dd>3.53（口コミ92件）／予算（口コミ集計）昼 —、夜 ¥2,000～2,999</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22045389/" rel="noreferrer">食べログ</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li></ol></section>
+<section data-group id="night"><h2>夜とクラフトビール</h2><p class="group-lead">沼津には駅前にクラフトビールの店が集まり、静岡県東部のクラフトビールの拠点にもなっている。ここに挙げる店は、駅の南口側にある。</p><ol class="entries"><li id="repubrew" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">64</span>
+  <div class="body">
+    <h3>駅前ビール工場 リパブリュー沼津<span class="kana">えきまえびーるこうじょう</span> <span class="pick">筆者の選</span><span class="conf ok">確認済み</span></h3>
+    <p>沼津駅から徒歩3分と案内される、20タップのクラフトビールと料理の店（大手町2-1-1 ポルト沼津B1）。PyCon JP 2027 の運営メンバーが、会場下見の夜の振り返りに使った店でもある。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏（会場から直線で約0.5 km）</dd><dt>時間</dt><dd>火〜金 17:00〜23:00／土日祝 13:00〜23:00／月曜定休（祝日の場合は火曜）</dd><dt>初めてなら</dt><dd>当日のタップから、気になる銘柄。銘柄は入れ替わる。</dd><dt>食べログ</dt><dd>3.45（口コミ96件）／予算（口コミ集計）昼 —、夜 ¥3,000～3,999</dd><dt>口コミの傾向</dt><dd>全タップが自家醸造の日があり、つまみの質が高いという口コミ。ラムチョップなどが挙がる。<span class="voice-note">（食べログの口コミの要約）</span></dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://tabelog.com/shizuoka/A2205/A220501/22031470/" rel="noreferrer">食べログ</a><a class="ext" href="https://www.repubrew.com/numazu/" rel="noreferrer">Repubrew 沼津 公式</a><a class="ext" href="https://www.repubrew.com/f/restraunt" rel="noreferrer">Repubrew 店舗ページ</a><a class="ext" href="https://2027.pycon.jp/blog/2026-10-venue-visit.html" rel="noreferrer">PyCon JP 2027 会場下見ブログ</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="baird" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">66</span>
+  <div class="body">
+    <h3>ベアード ビールステーション沼津<span class="kana">べあーど びーるすてーしょん ぬまづ</span> <span class="conf ok">確認済み</span></h3>
+    <p>2026年1月に上土町で開店した、ベアードビールの直営パブ。15タップとハンドポンプのリアルエールがあり、食事の持ち込みもできると公式サイトにある。駅から徒歩約7分。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏（会場から直線で約0.6 km）</dd><dt>時間</dt><dd>月・火・木・金 16:00〜22:00／土日祝 13:00〜22:00／水曜定休</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://bairdbeer.com/ja/pages/numazu-fishmarket" rel="noreferrer">ベアードビール 公式</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="onedrop" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">68</span>
+  <div class="body">
+    <h3>ONE DROP<span class="kana">ワンドロップ</span> <span class="conf check">要確認</span></h3>
+    <p>沼津駅南口から徒歩3分のブルーパブ（大手町5-2-15 B1F）。沼津みかんを使うセゾン「内浦セゾン」が看板ビールのひとつ。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏（会場から直線で約0.5 km）</dd><dt>時間</dt><dd>月・火曜定休。ラストオーダーは食事22:15、ドリンク22:30。営業時間変更のお知らせが出ているので、公式の営業スケジュールを確認。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://onedrop-beer.com/" rel="noreferrer">ONE DROP 公式</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="masters" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="x">
+  <span class="rn" aria-hidden="true">70</span>
+  <div class="body">
+    <h3>マスターズブリューイング 沼津駅前醸造所<span class="kana">ますたーず ぶりゅーいんぐ</span> <span class="conf check">要確認</span></h3>
+    <p>沼津駅前の醸造所直営のビアパブ（大手町5-2-3）。南口から徒歩2〜3分。あじフライたるたるサンドの認定店でもある。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏（会場から直線で約0.5 km）</dd><dt>時間</dt><dd>月〜土の夜営業、日曜・祝日休。ただし閉店時刻の記載が情報源によって異なるため要確認。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://masters-brewing.owst.jp/" rel="noreferrer">マスターズブリューイング 公式</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/office/ichiran/sangyo/suisan/ajiatru_map.htm" rel="noreferrer">沼津市 認定店マップ</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day x" role="img" aria-label="9月26日（日）: 休みの見込み"><span class="dn">26 日</span><span class="ds"></span></span></div>
+</li>
+<li id="bars" class="entry" data-reach="town">
+  <span class="rn" aria-hidden="true">72</span>
+  <div class="body">
+    <h3>沼津のバーと夜カフェ<span class="kana">ぬまづのばー</span> <span class="conf check">要確認</span></h3>
+    <p>沼津観光協会は「オーセンティックバーの街」として沼津を紹介している。市観光サイトの特集「沼津の夜の楽しみ方」は、BAR（TOM'S BAR、Frank BAR、VICTORY、Ninoe、The BAR BREEZE BLUE など）とナイトカフェ（THE BLUE WATER、阿蘭陀館 香貫店）を挙げる。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10〜20分</dd><dt>注意</dt><dd>営業日時は確認していない。各店に問い合わせること。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://numazukanko.jp/feature/numazunight/numazunight" rel="noreferrer">沼津市公式観光サイト</a></p>
+  </div>
+  
+</li>
+<li id="taponsuruga" class="entry" data-reach="town">
+  <span class="rn" aria-hidden="true">74</span>
+  <div class="body">
+    <h3>TAP ON SURUGA<span class="kana">タップ オン スルガ</span> <span class="conf check">要確認</span></h3>
+    <p>沼津市・三島市・静岡クラフトビール協同組合が運営するクラフトビールのプロジェクト。市の情報では、県内35か所の醸造所のうち8か所が沼津・三島にある（2024年4月時点）。2026年12月12日には沼津仲見世商店街でフェスティバルと品評会が開かれた。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10〜20分</dd><dt>注意</dt><dd>2027年9月に同様のイベントがあるかは未確認。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.city.numazu.shizuoka.jp/kurashi/topics/2026/tap_on_suruga/index.htm" rel="noreferrer">沼津市 TAP ON SURUGA</a><a class="ext" href="https://taponsuruga.jp/" rel="noreferrer">TAP ON SURUGA 公式</a></p>
+  </div>
+  
+</li></ol></section></div>
+    </main>
+    <nav class="pager" aria-label="前後のシート"><a class="prev" href="../"><span class="pl">前のシート</span><span class="pt">沼津</span></a><a class="next" href="../port/"><span class="pl">次のシート</span><span class="pt">港と名物</span></a></nav>
+    <footer class="colophon">
+  <p>PyCon JP 2027 参加者のための、ボランティアによる非公式の沼津案内。営業時間・料金・運行・休館は2026-12-13（2026年12月13日）時点の情報で、2027年9月に変わることがある。出発前に各項目の出典で確かめてほしい。</p>
+  <p><a class="ext" href="https://2027.pycon.jp" rel="noreferrer">PyCon JP 2027 公式サイト</a><br>
+  <a href="../about/#sources">出典の一覧</a></p>
+</footer>
+  </div>
+</div></div>
+</body>
+</html>

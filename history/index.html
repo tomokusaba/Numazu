@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<!--
+DESIGN CONTRACT: 特許図面シート (patent drawing sheet)
+Thesis: Numazu drawn as a patent drawing. Numbered parts are tied to the text by leader lines. No card grid.
+World: India ink on cool white bond inside one ruled frame. Hatching is the only fill. Carmine ink marks only the part under examination (the venue, hover/focus, :target). Mincho labels, Gothic prose, a numbered parts index.
+First viewport: title block at left, Fig.1 map at right, index below.
+Floor: no eyebrow above headings, no gradient text, no side-stripe borders, contrast 4.5:1 or more, 65-75ch measure, visible focus, one authored motion (leader draw-in, only under prefers-reduced-motion: no-preference).
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>歴史｜沼津ガイド（PyCon JP 2027 参加者向け・非公式）</title>
+<meta name="description" content="市は沼津を「港町・宿場町であり、のち城下町の性格が加わった町」と説明している。会場の隣の駅から、鉄道、城、兵学校、東海道、御用邸、そして幕末のロシア船まで、沼津の歴史は駅の周りだけでも読みごたえがある。資料によって年号が違うものは、両方を並べた。">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ</a>
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="hatch45" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path class="hp" d="M0 0V6"/></pattern>
+    <pattern id="hatchWide" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path class="hp" d="M0 0V9"/></pattern>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle class="dp" cx="1.5" cy="1.5" r=".8"/><circle class="dp" cx="5" cy="5" r=".8"/></pattern>
+    <pattern id="waves" width="14" height="9" patternUnits="userSpaceOnUse"><path class="hp" d="M0 6 Q3.5 2 7 6 T14 6"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="arrowhead" d="M0 1 L10 5 L0 9 Z"/></marker>
+  </defs>
+</svg>
+<div class="desk"><div class="sheet">
+  <div class="margin"><span><b>沼津ガイド</b> · PyCon JP 2027 非公式</span><span>SHEET 05 / 08</span><span>取得日 2026-12-13</span></div>
+  <div class="frame">
+    <header><nav aria-label="シート索引"><ul class="sheets"><li><a href="../"><span class="n">01</span>沼津</a></li><li><a href="../eat/"><span class="n">02</span>駅周辺で食べる</a></li><li><a href="../port/"><span class="n">03</span>港と名物</a></li><li><a href="../see/"><span class="n">04</span>観る</a></li><li><a href="../history/" aria-current="page"><span class="n">05</span>歴史</a></li><li><a href="../plan/"><span class="n">06</span>プラン</a></li><li><a href="../access/"><span class="n">07</span>行き方</a></li><li><a href="../about/"><span class="n">08</span>出典</a></li><li class="langswitch"><a href="../en/history/" lang="en" hreflang="en">English</a></li></ul></nav></header>
+    <main id="main">
+<div class="pagehead">
+  <div><h1>港町、宿場町、そして城下町</h1><p class="lead">市は沼津を「港町・宿場町であり、のち城下町の性格が加わった町」と説明している。会場の隣の駅から、鉄道、城、兵学校、東海道、御用邸、そして幕末のロシア船まで、沼津の歴史は駅の周りだけでも読みごたえがある。資料によって年号が違うものは、両方を並べた。</p></div>
+  <div class="fig-wrap" data-linkgroup><figure>
+  <p class="fig-label">Fig.4</p>
+  <svg class="fig fig-schooner" viewBox="0 0 560 320" role="img" aria-labelledby="sc-t">
+  <title id="sc-t">Fig.4 スクーナー型帆船の模式図</title>
+  <rect class="paper" width="560" height="320"/>
+  <path class="water w1" d="M20 262 q22 -9 44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0"/>
+  <path class="water w2" d="M50 282 q22 -9 44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0"/>
+  <path class="hull" d="M70 196 L470 196 C452 238 408 258 344 258 L190 258 C128 256 90 232 70 196 Z"/>
+  <path class="hull-hatch fill-hatch" d="M86 214 L458 214 C440 240 404 252 344 252 L190 252 C132 250 100 236 86 214 Z"/>
+  <path class="ln" d="M70 196 L470 196 M96 206 H444"/>
+  <path class="mast" d="M200 196 V36 M338 196 V56"/>
+  <path class="sail fill-hatch" d="M204 52 L204 186 L112 186 Z"/>
+  <path class="sail" d="M198 58 L198 186 L128 186 L128 130 Z" fill="none"/>
+  <path class="sail fill-hatch" d="M342 70 L342 186 L240 186 L240 118 Z"/>
+  <path class="ln" d="M338 62 L470 190 M470 190 L540 172 M200 40 L470 190"/>
+  <path class="jib fill-hatch" d="M344 74 L344 186 L466 190 Z"/>
+  <path class="ln" d="M470 196 L540 172"/>
+  <g class="part flat" data-ref="402"><path class="leader static" d="M160 120 L102 70"/><circle class="mark" cx="160" cy="120" r="3.5"/><text class="refnum" x="80" y="64" text-anchor="middle">402</text></g>
+  <g class="part flat" data-ref="404"><path class="leader static" d="M300 140 L392 44"/><circle class="mark" cx="300" cy="140" r="3.5"/><text class="refnum" x="414" y="38" text-anchor="middle">404</text></g>
+  <g class="part flat" data-ref="406"><path class="leader static" d="M260 232 L296 292"/><circle class="mark" cx="260" cy="232" r="3.5"/><text class="refnum" x="312" y="308" text-anchor="middle">406</text></g>
+</svg>
+  <figcaption>スクーナー型の帆船の模式図。幕末に戸田で造られた「ヘダ号」はスクーナー船とされるが、これはその実際の図面ではなく、帆船の構造を示す一般的な略図である。</figcaption>
+  <ol class="legend fig-legend"><li data-ref="402"><div class="row"><span class="rn">402</span><span class="tx"><span class="nm">後ろのマストの帆</span></span></div></li><li data-ref="404"><div class="row"><span class="rn">404</span><span class="tx"><span class="nm">前のマストの帆</span></span></div></li><li data-ref="406"><div class="row"><span class="rn">406</span><span class="tx"><span class="nm">船体</span></span></div></li></ol>
+</figure></div>
+</div>
+<aside class="note"><h3>会期中の休館に注意</h3><ul><li>9月23日（木）は秋分の日。明治史料館・芹沢光治良記念館・歴史民俗資料館・戸田造船郷土資料博物館の公式ページには「祝日の翌日は休館」の趣旨の記載があり、会期初日の9月24日（金）は休館になる見込みである。2027年の開館日カレンダーは未確認なので、行く前に各館へ確認してほしい。</li><li>若山牧水記念館は月曜休みのため、会期中は開いている見込み（千本。「観る」の章）。</li></ul></aside>
+<aside class="note"><h3>年号が資料で違うもの</h3><ul><li>「沼津」の地名の初出: 吾妻鏡の記事は1208年（市の解説ページ）。市の年表一覧は1218年。</li><li>興国寺城に北条早雲（伊勢新九郎盛時）が入った年: 1488年（城のページ）と1487年（市年表）。</li><li>沼津兵学校の開校: 明治元年（1868）12月（市の歴史ページ）、明治2年（1869）正月（城岡神社のページから読める）。</li><li>沼津御用邸の造営: 1892年着工・1893年完成（公園公式）と、1899年（市年表）。</li><li>御用邸記念公園の開園: 1970年7月（公園公式）。観光サイトは1969年と書く。</li></ul></aside>
+<aside class="note"><h3>駅の北口と南口は、改札の外ではつながっていない</h3><ul><li>静岡県の沼津駅付近鉄道高架事業のページ（2023年1月13日更新）は、「現在、鉄道利用者以外は駅構内を通行できません」と述べ、南北を行き来したい歩行者や自転車は三ツ目ガードかあまねガードを迂回すると説明している。</li><li>鉄道高架事業の完了は令和23年度の予定（沼津市）。2027年9月は、現在の構造のままと考えて行動してほしい。</li><li>会場は北口側。路線バスのターミナルと仲見世通りは南口側にある。北口側のホテルから南口側の店へ行く夜は、行き来にかかる時間を見込む。</li></ul><p class="srcline"><span>出典</span><a class="ext" href="https://www.pref.shizuoka.jp/machizukuri/dobokujimusho/numazudoboku/1002167/1042738.html" rel="noreferrer">静岡県 沼津駅付近鉄道高架事業（自転車・歩行者の方へ）</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/keikaku/station/shinchoku/tetsudokouka/index.htm" rel="noreferrer">沼津市 鉄道高架事業</a></p></aside>
+<section id="timeline"><h2>年表</h2><p class="group-lead">沼津市の年表と各史跡のページから、おもな出来事を抜き出した。</p><ol class="timeline"><li><span class="yr">約37,000年前</span><div class="ev">愛鷹山麓で人が住み始める（旧石器時代。市年表の見出しによる）。<small><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/rekishi/genshikara/index.htm" rel="noreferrer">沼津市 歴史年表</a></small></div></li><li><span class="yr">3世紀中ごろ</span><div class="ev">高尾山古墳（前方後方墳）の築造と埋葬。市は両者がほぼ同時期と見ている。<small><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/kofun/takaosan.htm" rel="noreferrer">沼津市 高尾山古墳</a></small></div></li><li><span class="yr">1208年（市年表は1218年）</span><div class="ev">吾妻鏡に「沼津」の地名が初めて現れる。<small><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/rekishi/genshikara/azuma.htm" rel="noreferrer">沼津市 吾妻鏡と沼津</a></small></div></li><li><span class="yr">1487年（城のページは1488年）</span><div class="ev">伊勢新九郎盛時（北条早雲）が興国寺城の城主となる。廃城は1607年。<small><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/siro/kouk.htm" rel="noreferrer">沼津市 興国寺城跡</a></small></div></li><li><span class="yr">1579年</span><div class="ev">三枚橋城が築かれる（武田勝頼によるとされ、根拠は北条氏政の書状）。翌1580年には千本浜の沖と千本付近で武田・北条両軍が戦う。<small><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/siro/sanmai.htm" rel="noreferrer">沼津市 三枚橋城跡</a> <a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/rekishi/genshikara/ikusa.htm" rel="noreferrer">沼津市 千本浜合戦</a></small></div></li><li><span class="yr">1601年・1614年</span><div class="ev">大久保忠佐が三枚橋城主となる。1614年、跡継ぎがなく廃城となる。<small><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/siro/sanmai.htm" rel="noreferrer">沼津市 三枚橋城跡</a></small></div></li><li><span class="yr">1777年〜1868年</span><div class="ev">水野忠友が沼津城地を拝領し、沼津藩が置かれる。水野氏は約90年続き、1868年に上総菊間へ移される。<small><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/rekishi/genshikara/numa_shiro.htm" rel="noreferrer">沼津市 沼津城と沼津藩</a></small></div></li><li><span class="yr">1854〜1855年</span><div class="ev">ロシアのディアナ号が遭難し、戸田で「ヘダ号」が建造される（1855年出港）。<small><a class="ext" href="https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/zosen/zosen/index.htm" rel="noreferrer">沼津市 戸田造船郷土資料博物館</a></small></div></li><li><span class="yr">1868年末または1869年初〜1872年</span><div class="ev">沼津兵学校が開校する（資料により開校年が違う）。1872年5月に東京へ移る。<small><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/rekishi/genshikara/numa_hei.htm" rel="noreferrer">沼津市 沼津兵学校</a> <a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/toukai/sirooka.htm" rel="noreferrer">沼津市 城岡神社</a></small></div></li><li><span class="yr">1889年</span><div class="ev">沼津停車場が2月に置かれ、4月に東海道線の全線が開通する。<small><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/rekishi/genshikara/numa_eki.htm" rel="noreferrer">沼津市 沼津駅と鉄道</a></small></div></li><li><span class="yr">1892〜1893年（市年表は1899年）</span><div class="ev">沼津御用邸が造営される。<small><a class="ext" href="https://numazu-goyotei.com/" rel="noreferrer">沼津御用邸記念公園 公式</a></small></div></li><li><span class="yr">1945年7月17日</span><div class="ev">沼津大空襲。米軍機130機の焼夷弾で9,523戸が焼け、274人が亡くなった（市の記述）。慰霊や展示の場所は市のページに記載がないので、ここでは年表の背景としてだけ触れる。<small><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/rekishi/genshikara/kuusyu.htm" rel="noreferrer">沼津市 沼津大空襲</a></small></div></li><li><span class="yr">1956年</span><div class="ev">沼津駅の北口が開設される（市年表）。会場のある側はこのときにできた。<small><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/rekishi/genshikara/index.htm" rel="noreferrer">沼津市 歴史年表</a></small></div></li><li><span class="yr">1970年</span><div class="ev">芹沢文学館が竣工する（設計は菊竹清訓）。御用邸が7月に記念公園として開園する。<small><a class="ext" href="https://numazu-goyotei.com/" rel="noreferrer">沼津御用邸記念公園 公式</a> <a class="ext" href="https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/serizawa/shisetsu/index.htm" rel="noreferrer">沼津市 芹沢光治良記念館</a></small></div></li><li><span class="yr">2024年10月11日</span><div class="ev">高尾山古墳が国史跡に指定される（官報告示）。市内の国史跡の指定は、興国寺城跡（1995年）以来およそ30年ぶり。<small><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/kofun/takaosan.htm" rel="noreferrer">沼津市 高尾山古墳</a></small></div></li></ol></section>
+<div class="filters" data-target="#groups" role="group" aria-label="絞り込み">
+  <div class="fg"><span class="fl">この日が休みの店を隠す</span><button class="btn" type="button" data-filter="day" data-value="d24" aria-pressed="false">金 9/24</button><button class="btn" type="button" data-filter="day" data-value="d25" aria-pressed="false">土 9/25</button><button class="btn" type="button" data-filter="day" data-value="d26" aria-pressed="false">日 9/26</button></div>
+  <div class="fg"><span class="fl">会場からの距離感</span><button class="btn" type="button" data-filter="reach" data-value="walk" aria-pressed="false">徒歩10分圏</button><button class="btn" type="button" data-filter="reach" data-value="town" aria-pressed="false">徒歩10〜20分</button><button class="btn" type="button" data-filter="reach" data-value="bus" aria-pressed="false">バス・タクシー</button><button class="btn" type="button" data-filter="reach" data-value="far" aria-pressed="false">遠方</button></div>
+  <p class="count" role="status" data-tpl="{n}件を表示（全{total}件）">17件を表示（全17件）</p>
+</div>
+<ul class="days-legend" aria-label="印の意味">
+  <li><b>○</b>定休日などに当たらない見込み</li>
+  <li><b>△</b>要確認</li>
+  <li><b>×</b>休みの見込み</li>
+</ul>
+<p class="small muted measure">○△×は、公表されている定休日のルールから2027年9月24〜26日を計算した目安で、実際の営業カレンダーではない。距離感は、駅や会場からの距離にもとづく筆者の分類。</p>
+<div class="groups" id="groups"><section data-group id="station"><h2>駅の周りで歴史をたどる</h2><p class="group-lead">会場から歩ける範囲か、すぐ先にあるもの。</p><ol class="entries"><li id="station-rail" class="entry" data-reach="walk" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">10</span>
+  <div class="body">
+    <h3>沼津駅と東海道線（蛇松線）<span class="kana">ぬまづえきととうかいどうせん</span> <span class="conf ok">確認済み</span></h3>
+    <p>東海道ルートの最終決定は1886年7月。静岡県内で最初に工事されたのは、横浜から船で運んだ資材を狩野川河口から市街地へ運ぶための蛇松線だった。沼津停車場は1889年2月に置かれ、同年4月に東京〜京都の全線が完成した。当時、新橋を6:10に出た汽車は沼津に10:40に着いた。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏（会場から直線で約0.4 km）</dd><dt>今の見どころ</dt><dd>旧貨物線の跡は、蛇松緑道（約1.8 km）になっている。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/rekishi/genshikara/numa_eki.htm" rel="noreferrer">沼津市 沼津駅と鉄道</a><a class="ext" href="https://numazukanko.jp/spot/40187" rel="noreferrer">沼津市公式観光サイト</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="castle" class="entry" data-reach="town" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">12</span>
+  <div class="body">
+    <h3>三枚橋城跡・沼津城跡（中央公園）<span class="kana">さんまいばしじょうあと・ぬまづじょうあと</span> <span class="conf check">要確認</span></h3>
+    <p>三枚橋城は、武田勝頼が1579年に築いたとされる城。武田氏の滅亡後は徳川氏の城となり、1614年に廃城になった。1777年に水野忠友が荒れた跡に沼津城（観潮城とも）を築き、水野氏は約90年続いた。建物は1872年に払い下げられて解体され、1889年の東海道線開通に伴って城域を南北に貫く道が通された。いまは中央公園に本丸跡の記念碑があり、石垣がわずかに残る。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10〜20分（会場から直線で約0.6 km）</dd><dt>場所</dt><dd>沼津駅の南側。観光協会は「沼津駅周辺」と紹介している。会場（北口）から歩く時間は公式に記載がなく、線路を越える必要がある（要確認）。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/siro/sanmai.htm" rel="noreferrer">沼津市 三枚橋城跡</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/rekishi/genshikara/numa_shiro.htm" rel="noreferrer">沼津市 沼津城と沼津藩</a><a class="ext" href="https://numazutravel.com/watch/station/" rel="noreferrer">沼津観光協会</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="academy" class="entry" data-reach="town" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">14</span>
+  <div class="body">
+    <h3>沼津兵学校と城岡神社<span class="kana">ぬまづへいがっこうとしろおかじんじゃ</span> <span class="conf check">要確認</span></h3>
+    <p>徳川氏の駿府移封にともない、阿部邦之助（潜）と江原素六の尽力で開かれた学校。校舎は旧沼津城の二の丸御殿で、頭取（校長）は西周だった。40数人の教授がいて、英語・フランス語、漢学、数学、器械学、図画、乗馬、鉄砲、操練などを教えた。1872年5月に東京へ移り、約3年あまりで沼津から姿を消した。後の陸軍士官学校の制度のもとになったと市は述べる。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10〜20分</dd><dt>場所</dt><dd>駅前通り付近の城岡神社の境内（旧沼津城二の丸付近）。北口からの距離は公式に記載がない。</dd><dt>開校年</dt><dd>1868年12月（市の歴史ページ）／1869年正月（城岡神社ページ）。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/rekishi/genshikara/numa_hei.htm" rel="noreferrer">沼津市 沼津兵学校</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/toukai/sirooka.htm" rel="noreferrer">沼津市 城岡神社</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="meiji" class="entry" data-reach="bus" data-d24="x" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">16</span>
+  <div class="body">
+    <h3>沼津市明治史料館<span class="kana">ぬまづし めいじしりょうかん</span> <span class="conf check">要確認</span></h3>
+    <p>1984年開館。江原素六と沼津兵学校を中心とする展示で、3階南に沼津の歴史、3階北に江原素六、4階に兵学校コーナーがある。江原素六は1842年に江戸で生まれ、1868年に沼津へ移り、沼津兵学校のほか、集成舎、沼津中学校、駿東高等女学校の設立にかかわった。</p>
+    <dl class="facts"><dt>距離感</dt><dd>バス・タクシー</dd><dt>時間</dt><dd>9:00〜16:30／月曜（祝日の場合は開館）、祝日の翌日、毎月の最終平日、12/29〜1/3は休み。観覧料は大人200円、小人100円（市内の小中学生は無料）</dd><dt>行き方</dt><dd>北口から徒歩約30分、またはバスで「明治史料館前」「江原公園」下車（南口の富士急バス8番のりば発）。西熊堂372-1、TEL 055-923-3335</dd><dt>2027年9月</dt><dd>24日（金）は祝日の翌日のため休館の見込み。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/meiji/index.htm" rel="noreferrer">沼津市 明治史料館</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/meiji/goriyou/index.htm" rel="noreferrer">沼津市 明治史料館 ご利用案内</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/meiji/ebara/index.htm" rel="noreferrer">沼津市 江原素六</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day x" role="img" aria-label="9月24日（金）: 休みの見込み"><span class="dn">24 金</span><span class="ds"></span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li></ol></section>
+<section data-group id="kaido"><h2>東海道 沼津宿</h2><p class="group-lead">市の「東海道（沼津宿）編」が8か所を並べている。南口からバスで行く場所が多い。</p><ol class="entries"><li id="hie" class="entry" data-reach="bus" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">18</span>
+  <div class="body">
+    <h3>日枝神社（山王霊験記）<span class="kana">ひえじんじゃ</span> <span class="conf ok">確認済み</span></h3>
+    <p>平安時代の創建とされ、山王社と呼ばれた。国指定重要文化財の絵巻「紙本着色山王霊験記」1巻を所蔵する。奥書は弘安11年（1288）初春で、鎌倉期の作とされる。</p>
+    <dl class="facts"><dt>距離感</dt><dd>バス・タクシー</dd><dt>行き方</dt><dd>南口バスターミナルから三島方面行き（東海バス・伊豆箱根バス）で約4分、「山王前」下車、徒歩4分（270 m）。平町7-24</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/toukai/hiejin.htm" rel="noreferrer">沼津市 日枝神社</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="ichirizuka" class="entry" data-reach="bus" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">20</span>
+  <div class="body">
+    <h3>一里塚公園と玉砥石<span class="kana">いちりづかこうえん</span> <span class="conf ok">確認済み</span></h3>
+    <p>江戸から数えて29番目の一里塚で、沼津宿の面影をよく残す唯一の一里塚。2代目のエノキが植えられている。隣に県指定有形文化財（考古資料）の「玉砥石」がある。</p>
+    <dl class="facts"><dt>距離感</dt><dd>バス・タクシー</dd><dt>場所</dt><dd>日枝神社の旧参道付近のため、行き方は日枝神社と同じ。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/toukai/ichiri.htm" rel="noreferrer">沼津市 一里塚公園</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/toukai/toukai_n.htm" rel="noreferrer">沼津市 東海道（沼津宿）編</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="kongoji-rokudai" class="entry" data-reach="bus" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">22</span>
+  <div class="body">
+    <h3>金剛寺と六代松の碑<span class="kana">こんごうじ・ろくだいまつ</span> <span class="conf ok">確認済み</span></h3>
+    <p>金剛寺は臨済宗妙心寺派の寺で、戦国期に今川義元の重臣・太原雪斎が中興した。六代松の碑は天保12年（1841）の建立で、平家物語につながる六代（平維盛の子）が千本松原で処刑されそうになったという伝承にちなむ。</p>
+    <dl class="facts"><dt>距離感</dt><dd>バス・タクシー</dd><dt>行き方（金剛寺）</dt><dd>南口バスターミナルから富士急シティバスで約9分、「間門中」下車、徒歩約3分（200 m）。西間門518</dd><dt>行き方（六代松）</dt><dd>同じく約9分、「東間門」下車、徒歩約3分（210 m）。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/toukai/kongoji.htm" rel="noreferrer">沼津市 金剛寺</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/toukai/rokud.htm" rel="noreferrer">沼津市 六代松</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="heisaku" class="entry" data-reach="bus">
+  <span class="rn" aria-hidden="true">24</span>
+  <div class="body">
+    <h3>平作地蔵と西榜示杭<span class="kana">へいさくじぞう</span> <span class="conf check">要確認</span></h3>
+    <p>平作地蔵は、歌舞伎・人形浄瑠璃「伊賀越道中双六 沼津の段」にちなみ、子育て延命地蔵がそう呼ばれる。物語は1634年の伊賀上野鍵屋の辻の仇討ちを脚色したもの。西榜示杭は、藩主・水野忠友が1778年に藩の西の境として建てた石の杭で、下半分は欠けており「従是東」と刻まれている。八幡神社の鳥居の横にある。</p>
+    <dl class="facts"><dt>距離感</dt><dd>バス・タクシー</dd><dt>場所</dt><dd>平作地蔵の所在地は市のページに記載がない。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/toukai/heisak.htm" rel="noreferrer">沼津市 平作地蔵</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/toukai/nisib.htm" rel="noreferrer">沼津市 西榜示杭</a></p>
+  </div>
+  
+</li></ol></section>
+<section data-group id="sengoku"><h2>古代と戦国</h2><p class="group-lead">どれも駅から離れている。年号の食い違いに注意。</p><ol class="entries"><li id="kokokuji" class="entry" data-reach="far" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">26</span>
+  <div class="body">
+    <h3>興国寺城跡<span class="kana">こうこくじじょうあと</span> <span class="conf ok">確認済み</span></h3>
+    <p>1995年に国史跡に指定された。戦国期に伊勢新九郎盛時（北条早雲）が城主になったと市は述べる。廃城は1607年。2017年4月6日に「続日本100名城」に選ばれ、スタンプラリーの対象になっている。沼津城・三枚橋城ではなく、この城が選ばれた城である。</p>
+    <dl class="facts"><dt>距離感</dt><dd>遠方（バスで約35分以上）</dd><dt>行き方</dt><dd>南口からバスで「東根古屋」下車、徒歩5分（バスの所要時間は未確認）。JR原駅からは徒歩約30分で、駅から遠い郊外。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/siro/kouk.htm" rel="noreferrer">沼津市 興国寺城跡</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="matsubara" class="entry" data-reach="bus" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">28</span>
+  <div class="body">
+    <h3>千本浜合戦と千本松原の植樹伝承（乗運寺）<span class="kana">せんぼんはまかっせん</span> <span class="conf ok">確認済み</span></h3>
+    <p>1580年、武田軍と北条軍が千本浜の沖で海戦をし、その後千本付近で地上戦になった。徳川家康が武田の背後を攻めたため、勝頼は兵を引いた。千本には戦死者を葬ったとされる首塚がある。千本松原は、戦国期の戦いで松が切られ、増誉上人が植え直したと「伝えられて」いる。乗運寺の紹介ページは、植樹に関わる合戦を1537〜1554年の河東一乱とみる見方を示しており、年代には説がある。乗運寺は増誉上人（長円）の開基で、境内に若山牧水の墓がある。</p>
+    <dl class="facts"><dt>距離感</dt><dd>バス・タクシー（会場から直線で約1.8 km）</dd><dt>注意</dt><dd>増誉上人の植樹は伝承として扱う。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/rekishi/genshikara/ikusa.htm" rel="noreferrer">沼津市 千本浜合戦</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/jiinn/jyouun.htm" rel="noreferrer">沼津市 乗運寺</a><a class="ext" href="https://numazukanko.jp/spot/10056" rel="noreferrer">沼津市公式観光サイト</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="takaosan" class="entry" data-reach="far">
+  <span class="rn" aria-hidden="true">30</span>
+  <div class="body">
+    <h3>高尾山古墳<span class="kana">たかおさんこふん</span> <span class="conf check">要確認</span></h3>
+    <p>全長約62 mの前方後方墳で、3世紀中ごろの築造。東日本でも最古級の前方後方墳のひとつで、奈良の箸墓古墳と同時代と市は述べる。木棺を直接埋め、朱が使われ、銅鏡（破砕鏡）・勾玉・鉄槍・鉄鏃などが出土した。2024年10月に国史跡に指定された。</p>
+    <dl class="facts"><dt>距離感</dt><dd>遠方（バスで約35分以上）</dd><dt>見学</dt><dd>現地は開発計画のため現状保存の扱いで、表面を保護している。見学できるか、現地の案内があるかは確認できていない。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/kofun/takaosan.htm" rel="noreferrer">沼津市 高尾山古墳</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/takaosan/" rel="noreferrer">沼津市 高尾山古墳特設ページ</a></p>
+  </div>
+  
+</li></ol></section>
+<section data-group id="goyotei"><h2>御用邸と資料館</h2><p class="group-lead">南口からバスで約15分。見どころは「観る」の章も参照。</p><ol class="entries"><li id="goyotei-h" class="entry" data-reach="bus" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">32</span>
+  <div class="body">
+    <h3>沼津御用邸の歴史<span class="kana">ぬまづごようていのれきし</span> <span class="conf check">要確認</span></h3>
+    <p>1892年に本邸の造営が始まり、1893年7月に完成した。皇太子（後の大正天皇）が最初に滞在したのは同月で、約1か月。1900年に洋館を増築し、1903年に東附属邸、1905年に川村純義の別邸を買い上げて西附属邸とした。1945年7月の沼津空襲で本邸が焼失し、1969年12月に廃止、沼津市への無償貸与を経て、1970年7月に記念公園として開園した。2006年に「日本の歴史公園100選」、2016年に国の名勝「旧沼津御用邸苑地」に指定された。昭和天皇は歴代で最も滞在日数が多かったと市は書く。</p>
+    <dl class="facts"><dt>距離感</dt><dd>バス・タクシー（会場から直線で約3.8 km）</dd><dt>現況</dt><dd>西附属邸は耐震補強工事中、東附属邸の庭園は立入制限中（2026年11月30日のお知らせ）。2027年9月の状況は不明。</dd><dt>行き方</dt><dd>南口から伊豆箱根バスまたは東海バスで約15分、「御用邸」下車、徒歩3分。北口の会場から歩いて行ける距離ではない。</dd><dt>料金</dt><dd>掲載が一致しないため、ここでは載せない。公園公式で確認する。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://numazu-goyotei.com/" rel="noreferrer">沼津御用邸記念公園 公式</a><a class="ext" href="https://numazu-goyotei.com/news-2/" rel="noreferrer">公園公式 お知らせ</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/goyotei/enkaku/index.htm" rel="noreferrer">沼津市 御用邸の沿革</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="rekimin" class="entry" data-reach="bus" data-d24="x" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">34</span>
+  <div class="body">
+    <h3>沼津市歴史民俗資料館<span class="kana">ぬまづし れきしみんぞくしりょうかん</span> <span class="conf check">要確認</span></h3>
+    <p>御用邸記念公園内、旧本邸の跡にある。「沼津内浦・静浦及び周辺地域の漁撈用具」2,539点が、2010年3月に国の重要有形民俗文化財に指定された。移転して整備する構想・計画が公表されているので、2027年に今の場所にあるかは確認が必要。</p>
+    <dl class="facts"><dt>距離感</dt><dd>バス・タクシー（会場から直線で約3.8 km）</dd><dt>時間</dt><dd>9:00〜16:00／月曜（祝日の場合は開館）、毎月の最終平日、祝日の翌日、12/29〜1/3は休み。入館は無料だが、公園の入園料が必要。</dd><dt>2027年9月</dt><dd>24日（金）は祝日の翌日のため休館の見込み。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/rekishiminzoku/index.htm" rel="noreferrer">沼津市 歴史民俗資料館</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/rekishiminzoku/riyou/index.htm" rel="noreferrer">沼津市 歴史民俗資料館 ご利用案内</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/rekishiminzoku/itenseibi/index.htm" rel="noreferrer">沼津市 歴史民俗資料館 移転整備</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day x" role="img" aria-label="9月24日（金）: 休みの見込み"><span class="dn">24 金</span><span class="ds"></span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li></ol></section>
+<section data-group id="lit"><h2>文学と建築</h2><p class="group-lead">千本浜公園の文学碑、芹沢光治良記念館とその建築。</p><ol class="entries"><li id="bokusui-monuments" class="entry" data-reach="bus" data-d24="o" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">36</span>
+  <div class="body">
+    <h3>若山牧水と千本浜公園の文学碑<span class="kana">わかやまぼくすいとぶんがくひ</span> <span class="conf ok">確認済み</span></h3>
+    <p>牧水は1885年に宮崎で生まれ、1920年に沼津へ移り、1925年に千本松原の近くに住まいを構え、1928年に亡くなって乗運寺に葬られた。千本浜公園の歌碑は没後の1929年の建立で、富士山麓から運んだ重さ15トンの自然石に「幾山河」の歌が刻まれている。市はこれを全国に260余りある牧水歌碑の第1号と説明する。公園には沼津公園石柱、明石海人歌碑、角田竹冷句碑、昭憲皇太后歌碑、観海学人文学碑、井上靖文学碑、子守歌石碑を合わせた計8基がある。井上靖は1922年に沼津中学へ転校し、『あすなろ物語』『夏草冬濤』に沼津時代を書いた。</p>
+    <dl class="facts"><dt>距離感</dt><dd>バス・タクシー（会場から直線で約1.8 km）</dd><dt>記念館</dt><dd>若山牧水記念館は1987年11月開館。開館時間などは「観る」の章。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/bungaku/boku_kahi.htm" rel="noreferrer">沼津市 牧水歌碑</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/bungaku/senbon.htm" rel="noreferrer">沼津市 千本浜公園の文学碑</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/bungaku/inoue.htm" rel="noreferrer">沼津市 井上靖文学碑</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/wakayama.htm" rel="noreferrer">沼津市 若山牧水記念館</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day o" role="img" aria-label="9月24日（金）: 定休日に当たらない見込み"><span class="dn">24 金</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li>
+<li id="serizawa" class="entry" data-reach="bus" data-d24="x" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">38</span>
+  <div class="body">
+    <h3>芹沢光治良記念館（設計：菊竹清訓）<span class="kana">せりざわこうじろうきねんかん</span> <span class="conf check">要確認</span></h3>
+    <p>芹沢光治良は1896年に我入道の網元の家に生まれた作家で、『巴里に死す』『人間の運命』などで知られる。1970年竣工の建物は菊竹清訓の設計で、四隅の塔状のコアが柱として構造を支える。階段室の十字形スリットとガラスの浮玉の照明が海中を連想させ、浮玉は芹沢の生家が網元だったことにちなむ。市の施設ページは、西洋の教会をモチーフに、地下から屋上へ光が入る設計だと説明している。</p>
+    <dl class="facts"><dt>距離感</dt><dd>バス・タクシー</dd><dt>時間</dt><dd>9:00〜16:30（入館16:00まで）／月曜（祝日の場合は翌日）、祝日の翌日、12/29〜1/3は休み。高校生以上100円、小人50円（市内の小中学生は無料）。我入道蔓陀ヶ原517-1、TEL 055-932-0255</dd><dt>行き方</dt><dd>南口2番のりば（東海バス）の「我入道循環」で約15分、「沼津リハビリテーション病院」下車、西へ約1分。</dd><dt>2027年9月</dt><dd>24日（金）は祝日の翌日のため休館の見込み。</dd><dt>菊竹建築ツアー</dt><dd>観光協会は2026年12月6日に第1回を行った。2027年9月に開かれるかは分からない。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/serizawa/index.htm" rel="noreferrer">沼津市 芹沢光治良記念館</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/serizawa/shisetsu/index.htm" rel="noreferrer">沼津市 芹沢光治良記念館 施設</a><a class="ext" href="https://www.bunka.go.jp/kindai/kenzoubutsu/research/shizuoka/011/index.html" rel="noreferrer">文化庁 近現代建造物緊急重点調査（静岡県）</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day x" role="img" aria-label="9月24日（金）: 休みの見込み"><span class="dn">24 金</span><span class="ds"></span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li></ol></section>
+<section data-group id="russia"><h2>ディアナ号とヘダ号（戸田）</h2><p class="group-lead">遠方（バスで約70分とデマンドタクシー約30分）。ここでは話だけ。</p><ol class="entries"><li id="heda" class="entry" data-reach="far" data-d24="x" data-d25="o" data-d26="o">
+  <span class="rn" aria-hidden="true">40</span>
+  <div class="body">
+    <h3>ディアナ号の遭難とヘダ号の建造<span class="kana">でぃあなごうとへだごう</span> <span class="conf check">要確認</span></h3>
+    <p>1854年、プチャーチンがディアナ号で下田に来航した。11月4日の安政東海地震と津波で船が傷み、戸田へ曳航中に田子の浦沖で沈没した。乗組員約500人は陸路で戸田へ入り、戸田の船大工の協力でスクーナー船「ヘダ号」を約100日で造った。1855年3月22日に出港し、11月にペテルブルクに着いたとされる。戸田では同型の船がさらに6隻、江戸の石川島でも4隻が造られ、西洋式造船が各地に伝わったとされる。市年表は「日本初の洋式帆船」と書く。</p>
+    <dl class="facts"><dt>距離感</dt><dd>遠方（バスで約35分以上）（会場から直線で約16.5 km）</dd><dt>博物館</dt><dd>戸田造船郷土資料博物館・駿河湾深海生物館（戸田2710-1、TEL 0558-94-2384）。9:00〜16:30／水曜、祝日の翌日、年末年始は休み。大人200円、小人100円。1969年にソ連政府が建設費として500万円を寄贈した。</dd><dt>行き方</dt><dd>沼津駅からバスで約70分で「江梨」、そこからデマンドタクシー約30分（公式）。日帰りで気軽に行ける距離ではない。</dd><dt>2027年9月</dt><dd>24日（金）は祝日の翌日のため休館の見込み。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/zosen/zosen/index.htm" rel="noreferrer">沼津市 ヘダ号の建造</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/zosen/index.htm" rel="noreferrer">沼津市 戸田造船郷土資料博物館</a><a class="ext" href="https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/zosen/access/index.htm" rel="noreferrer">沼津市 博物館へのアクセス</a></p>
+  </div>
+  <div class="days" role="group" aria-label="会期3日の営業の目安"><span class="day x" role="img" aria-label="9月24日（金）: 休みの見込み"><span class="dn">24 金</span><span class="ds"></span></span><span class="day o" role="img" aria-label="9月25日（土）: 定休日に当たらない見込み"><span class="dn">25 土</span><span class="ds">○</span></span><span class="day o" role="img" aria-label="9月26日（日）: 定休日に当たらない見込み"><span class="dn">26 日</span><span class="ds">○</span></span></div>
+</li></ol></section>
+<section data-group id="guide"><h2>ガイドといっしょに歩く</h2><ol class="entries"><li id="volunteer" class="entry" data-reach="walk">
+  <span class="rn" aria-hidden="true">42</span>
+  <div class="body">
+    <h3>ぬまづ観光ボランティアガイド<span class="kana">ぬまづかんこうぼらんてぃあがいど</span> <span class="conf check">要確認</span></h3>
+    <p>待機ガイドが、沼津港びゅうおと沼津御用邸記念公園に土日祝に常駐し、ときどき英語のガイドもある。依頼ガイドでは、モデルコースを相談できる。「沼津歴史浪漫ウオーク」は、沼津駅北口の江原素六銅像前に集まって歩く行事で、2026年11月29日にも行われた。</p>
+    <dl class="facts"><dt>距離感</dt><dd>徒歩10分圏</dd><dt>注意</dt><dd>ガイドの話や行事報告にある歴史の説は、一次資料と照合できていないので、ここでは採っていない。2027年9月の予定は未確認。</dd></dl>
+    <p class="srcline"><span>出典</span><a class="ext" href="https://numadu-boranthia-gaido.com/" rel="noreferrer">ぬまづ観光ボランティアガイド</a></p>
+  </div>
+  
+</li></ol></section></div>
+    </main>
+    <nav class="pager" aria-label="前後のシート"><a class="prev" href="../see/"><span class="pl">前のシート</span><span class="pt">観る</span></a><a class="next" href="../plan/"><span class="pl">次のシート</span><span class="pt">プラン</span></a></nav>
+    <footer class="colophon">
+  <p>PyCon JP 2027 参加者のための、ボランティアによる非公式の沼津案内。営業時間・料金・運行・休館は2026-12-13（2026年12月13日）時点の情報で、2027年9月に変わることがある。出発前に各項目の出典で確かめてほしい。</p>
+  <p><a class="ext" href="https://2027.pycon.jp" rel="noreferrer">PyCon JP 2027 公式サイト</a><br>
+  <a href="../about/#sources">出典の一覧</a></p>
+</footer>
+  </div>
+</div></div>
+</body>
+</html>
