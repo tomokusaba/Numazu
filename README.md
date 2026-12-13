@@ -34,6 +34,7 @@ node tools\build.mjs
 | 出典のURLの組み立て・取得日 | `tools/content/src.mjs`（`RETRIEVED`） |
 | 見た目 | `assets/css/site.css`（設計の考え方は `DESIGN.md`） |
 | 図（地図、断面図など） | `tools/figures.mjs` |
+| 写真の追加時のルール | `.github/skills/preserve-photo-aspect-ratio/SKILL.md` |
 
 日本語と英語は、各項目の `L('日本語', 'English')` に並べて書きます。出典は `src: [S(...), NK(...), CITY(...)]` のように `tools/content/src.mjs` のヘルパーで項目に付けると、各項目の下と「出典」シートの一覧に自動で出ます。
 

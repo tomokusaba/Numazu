@@ -240,7 +240,7 @@ function renderEntriesPage(ctx, data) {
     .map((g) => {
       const items = g.items.map((e) => { const html = renderEntry(ctx, e, n); n += 2; return html; }).join('\n');
       const images = g.images?.length
-        ? `<div class="photo-grid">${g.images.map((image) => `<figure class="photo"><img src="${esc(ctx.asset(image.src))}" alt="${ctx.t(image.alt)}" loading="lazy" decoding="async" width="1800" height="1350"><figcaption>${ctx.t(image.caption)}</figcaption></figure>`).join('')}</div>`
+        ? `<div class="photo-grid">${g.images.map((image) => `<figure class="photo"><img src="${esc(ctx.asset(image.src))}" alt="${ctx.t(image.alt)}" loading="lazy" decoding="async" width="${image.width}" height="${image.height}"><figcaption>${ctx.t(image.caption)}</figcaption></figure>`).join('')}</div>`
         : '';
       return `<section data-group id="${esc(g.id)}"><h2>${ctx.t(g.title)}</h2>${g.lead ? `<p class="group-lead">${ctx.t(g.lead)}</p>` : ''}${images}<ol class="entries">${items}</ol></section>`;
     })

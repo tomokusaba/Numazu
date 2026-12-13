@@ -385,7 +385,7 @@ body:lang(ja) { word-break: auto-phrase; line-break: strict; }
 /* ユーザー提供の戸田の風景写真 */
 .photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0 1.5rem; }
 .photo { min-width: 0; border: 1px solid var(--ink); padding: 0.35rem; background: var(--paper); }
-.photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.photo img { display: block; width: 100%; height: auto; }
 .photo figcaption { font-size: 0.82rem; padding: 0.2rem 0.35rem 0.1rem; }
 @media (max-width: 640px) { .photo-grid { grid-template-columns: 1fr; } }
 
