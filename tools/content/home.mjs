@@ -13,7 +13,7 @@ export const home = {
     [L('会場', 'Venue'), L('プラサ ヴェルデ（沼津市大手町1-1-4）', 'Plaza Verde (Otemachi 1-1-4, Numazu)')],
     [L('駅から', 'From the station'), L('JR沼津駅の北口から徒歩約3分', 'About a 3-minute walk from the JR Numazu Station north exit')],
     [L('東京から', 'From Tokyo'), L('約70分（新幹線こだま＋東海道線）', 'About 70 minutes (Kodama shinkansen plus the Tokaido Line)')],
-    [L('観光案内所', 'Tourist office'), L('駅ビル アントレ2階、10:00〜18:00、TEL 055-964-1300', 'Antre station building, 2nd floor, 10:00–18:00, +81-55-964-1300')],
+    [L('観光案内所', 'Tourist office'), L('沼津駅南口側・駅ビル アントレ2階、10:00〜18:00、TEL 055-964-1300', 'Antre station building, 2nd floor, Numazu Station south side, 10:00–18:00, +81-55-964-1300')],
   ],
   stamp: L(
     'PyCon JP 非公式の、ボランティアによる案内。会議の公式情報は PyCon JP 2027 の公式サイトで確認してください。',

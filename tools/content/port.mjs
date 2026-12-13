@@ -234,7 +234,7 @@ export const port = {
           id: 'himono', reach: 'town', conf: 'ok',
           name: L('沼津の干物', 'Numazu himono'), kana: 'ぬまづのひもの',
           body: L('沼津市の水産業ページは、あじの干物など多様な加工品を作る全国屈指の産地だと述べる。市観光サイトは、駿河湾の魚、富士山の伏流水、低温・少雨・強い季節風という気候が背景にあると説明し、魚を塩汁に漬ける製法で味は生産者ごとに違うとしている。', 'The city\'s fisheries page calls Numazu one of Japan\'s leading producers of processed fish such as dried horse mackerel. The tourism site credits Suruga Bay fish, Mt. Fuji groundwater, and a cool, dry, windy climate, and says each producer\'s taste differs because the fish soak in brine.'),
-          facts: [[L('買える場所', 'Where to buy'), L('沼津みなと新鮮館、駅直結のアントレ1階（沼津みやげの売り場）など', 'Numazu Minato Shinsenkan; the first floor of Antre, directly connected to the station')]],
+          facts: [[L('買える場所', 'Where to buy'), L('沼津みなと新鮮館、沼津駅南口側の駅直結ビル・アントレ1階（沼津みやげの売り場）など', 'Numazu Minato Shinsenkan; the first floor of Antre, directly connected to Numazu Station on the south side')]],
           src: [CITY('/business/sangyo/suisan/index.htm'), NK('/gourmet/20015'), NT('/eat/antre/')],
         },
         {
@@ -318,9 +318,9 @@ export const port = {
         {
           id: 'antre', reach: 'walk', ll: [35.1005, 138.8606], conf: 'ok', sched: {},
           name: L('沼津駅ビル アントレ', 'Antre (station building)'), kana: 'ぬまづえきびる あんとれ',
-          body: L('JR沼津駅直結の駅ビル。1階は干物やお茶などの沼津みやげ、弁当、総菜。2階に沼津観光案内所があり、手ぶら観光サービス（1個700円、10:00〜17:30、当日限り）で荷物を預けられる。', 'A shopping building connected directly to JR Numazu Station. The first floor sells Numazu souvenirs such as dried fish and tea, bento, and deli items. The Numazu tourist information office is on the second floor and offers a hands-free service to store luggage (700 yen per item, 10:00–17:30, same day only).'),
+          body: L('JR沼津駅南口側の駅直結ビル。1階は干物やお茶などの沼津みやげ、弁当、総菜。2階に沼津観光案内所があり、手ぶら観光サービス（1個700円、10:00〜17:30、当日限り）で荷物を預けられる。', 'A shopping building connected directly to JR Numazu Station on the south side. The first floor sells Numazu souvenirs such as dried fish and tea, bento, and deli items. The Numazu tourist information office is on the second floor and offers a hands-free service to store luggage (700 yen per item, 10:00–17:30, same day only).'),
           facts: [[L('時間', 'Hours'), L('1階 9:00〜20:00、2階 10:00〜20:00。観光案内所は10:00〜18:00（TEL 055-964-1300）', '1F 9:00–20:00, 2F 10:00–20:00. Tourist information 10:00–18:00 (TEL +81-55-964-1300)')]],
-          src: [S('アントレ 公式', 'Antre (official)', 'http://www.parche.co.jp/antre/'), NT('/eat/antre/')],
+          src: [S('アントレ 公式', 'Antre (official)', 'http://www.parche.co.jp/antre/'), S('アントレ アクセス（2026-12-14確認）', 'Antre access (checked 14 December 2026)', 'https://www.parche.co.jp/antre/access/'), NT('/eat/antre/')],
         },
         {
           id: 'hosaka', reach: 'walk', ll: [35.0997, 138.8616], side: 'S', sched: { closed: [0, 3], maybe: true }, conf: 'check',

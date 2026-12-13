@@ -1,5 +1,6 @@
 // 「行き方」ページ: 経路、駅と会場、市内の移動、天気、防災、連絡先
-// 取得日はすべて 2026-12-13。時刻・運賃・営業時間は変わるので、公式で確認する前提で書く。
+// 取得日は原則 2026-12-13。アントレの南口側の位置は 2026-12-14 に公式地図で再確認。
+// 時刻・運賃・営業時間は変わるので、公式で確認する前提で書く。
 import { L } from '../lib.mjs';
 import { NK, NT, CITY, S, PV } from './src.mjs';
 import { eat } from './eat.mjs';
@@ -97,12 +98,9 @@ export const access = {
               title: L('北口側', 'North side'),
               rows: [
                 { k: L('プラサ ヴェルデ（会場）', 'Plaza Verde (venue)'), v: L('徒歩約3分。', 'About a 3-minute walk.') },
-                { k: L('アントレ（駅ビル）', 'Antre (station building)'), v: L('JR沼津駅直結。1階9:00〜20:00、2階10:00〜20:00。どちらの出口側かは公式に明記がない。', 'Directly linked to JR Numazu Station. 1st floor 9:00–20:00, 2nd floor 10:00–20:00. The official pages do not say which exit side it is on.') },
-                { k: L('沼津観光案内所', 'Numazu Tourist Information'), v: L('アントレ2階。10:00〜18:00、TEL 055-964-1300。定休日は公式に記載なし。', 'Antre 2nd floor. 10:00–18:00, +81-55-964-1300. No closing day is stated officially.') },
-                { k: L('手ぶら観光サービス', 'Hands-free luggage service'), v: L('1個700円、預かりは10:00〜17:30、当日限り。縦・横・高さの合計200 cm以内。貴重品・精密機器・壊れ物は不可。', '700 yen per item, accepted 10:00–17:30, same-day only. Length plus width plus height up to 200 cm. No valuables, precision devices, or fragile items.') },
-                { k: L('コインロッカー', 'Coin lockers'), v: L('アントレ1階の東側生鮮入口の外。会場のキラメッセ1階にもある（施設利用者向け）。', 'Outside the east fresh-food entrance on Antre\'s 1st floor, and also on the 1st floor of Kirameisse at the venue (for facility users).') },
+                { k: L('コインロッカー', 'Coin lockers'), v: L('会場のキラメッセ1階（施設利用者向け）。', 'On the 1st floor of Kirameisse at the venue (for facility users).') },
               ],
-              src: [S('アントレ（パルシェ）', 'Antre (Parche)', 'https://www.parche.co.jp/antre/'), S('アントレ 観光案内所', 'Antre: tourist information', 'https://www.parche.co.jp/antre/tenants/34'), S('アントレ インフォメーション', 'Antre: information', 'https://www.parche.co.jp/antre/information/'), PV('/visitor/facility_guide/', 'プラサ ヴェルデ フロアガイド', 'Plaza Verde floor guide')],
+              src: [PV('/visitor/facility_guide/', 'プラサ ヴェルデ フロアガイド', 'Plaza Verde floor guide')],
             },
           ],
           right: [
@@ -110,12 +108,16 @@ export const access = {
               type: 'contacts',
               title: L('南口側', 'South side'),
               rows: [
+                { k: L('アントレ（駅ビル）', 'Antre (station building)'), v: L('JR沼津駅南口側の駅直結ビル。1階9:00〜20:00、2階10:00〜20:00。', 'Directly connected to JR Numazu Station on the south side. 1st floor 9:00–20:00, 2nd floor 10:00–20:00.') },
+                { k: L('沼津観光案内所', 'Numazu Tourist Information'), v: L('アントレ2階。10:00〜18:00、TEL 055-964-1300。定休日は公式に記載なし。', 'Antre 2nd floor. 10:00–18:00, +81-55-964-1300. No closing day is stated officially.') },
+                { k: L('手ぶら観光サービス', 'Hands-free luggage service'), v: L('アントレ2階の沼津観光案内所で受付。1個700円、預かりは10:00〜17:30、当日限り。縦・横・高さの合計200 cm以内。貴重品・精密機器・壊れ物は不可。', 'At Numazu Tourist Information on Antre\'s 2nd floor. 700 yen per item, accepted 10:00–17:30, same-day only. Length plus width plus height up to 200 cm. No valuables, precision devices, or fragile items.') },
+                { k: L('コインロッカー', 'Coin lockers'), v: L('アントレ1階の東側生鮮入口の外。', 'Outside the east fresh-food entrance on Antre\'s 1st floor.') },
                 { k: L('バスターミナル', 'Bus terminal'), v: L('東海バス・伊豆箱根バス・富士急シティバスが使う。市は発車案内のデジタルサイネージを設置している（英語表示あり）。スマホ版は numazu-station-signage.web.app', 'Used by Tokai Bus, Izuhakone Bus, and Fujikyu City Bus. The city runs digital departure signage with English display; the smartphone version is at numazu-station-signage.web.app') },
                 { k: L('仲見世商店街', 'Nakamise shopping street'), v: L('商店街の公式サイトでは、南口から徒歩2分。南北約250 mの全蓋アーケード。', 'The street\'s own site says 2 minutes from the south exit: a roofed arcade about 250 m long, north to south.') },
                 { k: L('南口のきっぷうりばほか', 'South-exit ticket office'), v: L('きっぷうりばは南口、5:50〜22:00。サポートつき指定席券売機は南北両口、6:00〜22:30。', 'The ticket office is at the south exit, 5:50–22:00. Assisted reserved-seat machines at both exits, 6:00–22:30.') },
                 { k: L('エレベーター', 'Elevators'), v: L('1・2番線（下り）、3・4番線（上り）、3・5・6番線（御殿場線・上り）にある。', 'On platforms 1 and 2 (down), 3 and 4 (up), and 3, 5, and 6 (Gotemba Line, up).') },
               ],
-              src: [S('沼津市 バスターミナル', 'Numazu City: bus terminal', 'https://www.city.numazu.shizuoka.jp/kurashi/access/bus/shinai/terminal.htm'), S('沼津仲見世商店街', 'Numazu Nakamise shopping street', 'https://www.numazu-nakamise.jp/'), JR('/station-guide/shizuoka/numazu/index.html', 'JR東海 沼津駅', 'JR Central: Numazu Station'), JR('/station-guide/shizuoka/numazu/barrier-free.html', 'JR東海 沼津駅 バリアフリー', 'JR Central: Numazu Station accessibility')],
+              src: [S('アントレ（パルシェ）', 'Antre (Parche)', 'https://www.parche.co.jp/antre/'), S('アントレ アクセス（2026-12-14確認）', 'Antre access (checked 14 December 2026)', 'https://www.parche.co.jp/antre/access/'), S('アントレ 観光案内所', 'Antre: tourist information', 'https://www.parche.co.jp/antre/tenants/34'), S('アントレ インフォメーション', 'Antre: information', 'https://www.parche.co.jp/antre/information/'), S('沼津市 バスターミナル', 'Numazu City: bus terminal', 'https://www.city.numazu.shizuoka.jp/kurashi/access/bus/shinai/terminal.htm'), S('沼津仲見世商店街', 'Numazu Nakamise shopping street', 'https://www.numazu-nakamise.jp/'), JR('/station-guide/shizuoka/numazu/index.html', 'JR東海 沼津駅', 'JR Central: Numazu Station'), JR('/station-guide/shizuoka/numazu/barrier-free.html', 'JR東海 沼津駅 バリアフリー', 'JR Central: Numazu Station accessibility')],
             },
           ],
         },
@@ -263,7 +265,7 @@ export const access = {
         {
           type: 'contacts',
           rows: [
-            { k: L('沼津観光案内所（観光協会）', 'Numazu Tourist Information (tourism association)'), v: L('アントレ2階 TEL 055-964-1300、10:00〜18:00 numazutravel.com', 'Antre 2nd floor, +81-55-964-1300, 10:00–18:00, numazutravel.com') },
+            { k: L('沼津観光案内所（観光協会）', 'Numazu Tourist Information (tourism association)'), v: L('沼津駅南口側・アントレ2階 TEL 055-964-1300、10:00〜18:00 numazutravel.com', 'Antre 2nd floor, Numazu Station south side, +81-55-964-1300, 10:00–18:00, numazutravel.com') },
             { k: L('沼津市 観光戦略課', 'Numazu City Tourism Strategy Division'), v: L('TEL 055-934-4747 numazukanko.jp', '+81-55-934-4747, numazukanko.jp') },
             { k: L('沼津市 交通政策室', 'Numazu City Transport Policy Office'), v: L('TEL 055-934-4759', '+81-55-934-4759') },
             { k: L('沼津市 危機管理課', 'Numazu City Crisis Management Division'), v: L('TEL 055-934-4803', '+81-55-934-4803') },

@@ -111,7 +111,7 @@ export const plan = {
           steps: [
             { tm: '1', t: L('会場の中のCafé Verde。屋上庭園には屋根がなく（PyCon JPの会場下見ブログ）、雨の日には向かない。開放は4〜9月が9:00〜17:00。', 'Café Verde inside the venue. The rooftop garden has no roof (per the PyCon JP venue-visit blog), so it is not for rainy days. It is open 9:00–17:00 from April to September.'), href: 'eat/#venue', guess: true },
             { tm: '2', t: L('港の屋内施設（深海水族館、新鮮館、港八十三番地）。バス移動が必要。', 'Indoor port facilities (the deep sea aquarium, Shinsenkan, Minato 83). A bus ride is needed.'), href: 'see/#port', guess: true },
-            { tm: '3', t: L('観光案内所（アントレ2階、10:00〜18:00）で、その日の営業状況を聞く。', 'Ask at the tourist office (Antre 2nd floor, 10:00–18:00) about that day\'s opening situation.'), href: 'access/#station', guess: true },
+            { tm: '3', t: L('観光案内所（沼津駅南口側・アントレ2階、10:00〜18:00）で、その日の営業状況を聞く。', 'Ask at the tourist office (Antre 2nd floor, Numazu Station south side, 10:00–18:00) about that day\'s opening situation.'), href: 'access/#station', guess: true },
           ],
           note: L('台風が近いときは、公式の防災情報を優先する。', 'When a typhoon is near, put official disaster information first.'),
           src: [PV('/visitor/facility_guide/', 'プラサ ヴェルデ フロアガイド', 'Plaza Verde floor guide'), NT('/osusume/'), S('PyCon JP 2027 会場下見ブログ', 'PyCon JP 2027 venue-visit blog', 'https://2027.pycon.jp/blog/2026-10-venue-visit.html')],
