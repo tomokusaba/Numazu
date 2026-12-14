@@ -165,6 +165,13 @@ export const eat = {
             [L('場所', 'Where'), L('高島町5-16。北口から徒歩3分、沼津駅から237m', 'Takashima-cho 5-16; 3 min on foot from the north exit, 237 m from the station')],
             [L('時間', 'Hours'), L('11:00〜14:00（土日祝は〜14:30）、17:00〜20:30。定休日の表示が食い違う（水曜／第1・第3木曜）。予約可、駐車場14台', '11:00–14:00 (to 14:30 on weekends and holidays) and 17:00–20:30. The closing day is listed inconsistently (Wednesday, or the 1st and 3rd Thursdays). Reservations accepted; 14 parking spaces')],
           ],
+          images: [
+            {
+              src: 'assets/img/senraku-kita-katsudon.jpg', width: 1800, height: 1350,
+              alt: L('洋食 千楽 北口店のカツ丼。卵とじのカツと長ねぎの入った丼。', 'A katsudon at Yoshoku Senraku Kita-guchi, with an egg-bound cutlet and green onions.'),
+              caption: L('料理例：カツ丼（2026年10月11日撮影）。内容・提供状況は変更される場合があります。', 'Dish example: katsudon, photographed 11 October 2026. Items and availability may change.'),
+            },
+          ],
           first: L('カツ丼。', 'The katsudon.'),
           voice: L('カツハヤシ（カツとハヤシライス）を挙げる口コミが多い。昼は満席になり、十数分外で待った例がある。', 'Reviews often mention the katsu-hayashi (cutlet with hashed beef rice). At lunch the shop fills up; one review waited ten-plus minutes outside.'),
           tb: T('22000431', '3.52', 585, '1,000～1,999', '1,000～1,999'),
@@ -268,6 +275,13 @@ export const eat = {
           facts: [
             [L('場所', 'Where'), L('大手町3-1-2 エイブル・コア2F。沼津駅から約160m', 'Otemachi 3-1-2, Able Core 2F; about 160 m from the station')],
             [L('時間', 'Hours'), L('17:00〜翌1:00（L.O. 0:00）／無休。170席、予約可（席予約はお通し代がかかる）', '17:00–01:00 (last order 00:00); open daily. 170 seats; reservations accepted (a table charge applies)')],
+          ],
+          images: [
+            {
+              src: 'assets/img/yuuga-sashimi.jpg', width: 1800, height: 1350,
+              alt: L('ゆうがで撮影した、赤い盆に盛られた刺身の盛り合わせ。', 'A sashimi assortment served on a red tray at Yuuga.'),
+              caption: L('料理例：刺身の盛り合わせ（2026年10月11日撮影）。現在の内容・提供状況は店舗でご確認ください。', 'Dish example: sashimi assortment, photographed 11 October 2026. Check with the restaurant for the current selection and availability.'),
+            },
           ],
           first: L('「直送」地魚5種盛り合わせ。', 'The "direct-delivery" five-kind local fish platter.'),
           voice: L('地魚のお造りが良かった、窓際の4人席が落ち着く、という口コミがある一方、コースは平凡だったという感想もある。', 'Some reviews praise the local fish sashimi and the quiet window seats; others found a course meal ordinary.'),
