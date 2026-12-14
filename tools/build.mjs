@@ -11,6 +11,7 @@ import { eat } from './content/eat.mjs';
 import { port } from './content/port.mjs';
 import { see } from './content/see.mjs';
 import { history } from './content/history.mjs';
+import { pilgrimage } from './content/pilgrimage.mjs';
 import { plan } from './content/plan.mjs';
 import { access } from './content/access.mjs';
 import { about } from './content/about.mjs';
@@ -24,6 +25,7 @@ const PAGES = [
   { key: 'port', dir: 'port', nav: L('港と名物', 'Port & food'), data: port, kind: 'entries' },
   { key: 'see', dir: 'see', nav: L('観る', 'See'), data: see, kind: 'entries' },
   { key: 'history', dir: 'history', nav: L('歴史', 'History'), data: history, kind: 'entries' },
+  { key: 'pilgrimage', dir: 'pilgrimage', nav: L('聖地巡り', 'Pilgrimage'), data: pilgrimage, kind: 'sections' },
   { key: 'plan', dir: 'plan', nav: L('プラン', 'Plan'), data: plan, kind: 'sections' },
   { key: 'access', dir: 'access', nav: L('行き方', 'Access'), data: access, kind: 'sections' },
   { key: 'about', dir: 'about', nav: L('出典', 'Sources'), data: about, kind: 'sections' },
@@ -344,6 +346,9 @@ const HOSTS = {
   'www.jma.go.jp': L('気象庁', 'Japan Meteorological Agency'),
   'www.data.jma.go.jp': L('気象庁', 'Japan Meteorological Agency'),
   'www.pref.shizuoka.jp': L('静岡県', 'Shizuoka Prefecture'),
+  'www.llsunshine-numazu.jp': L('沼津まちあるきスタンプ公式', 'Official Numazu walking-stamp site'),
+  'www.lovelive-anime.jp': L('ラブライブ！公式サイト', 'Love Live! official site'),
+  'www.tokaibus.jp': L('東海バス', 'Tokai Bus'),
 };
 
 function renderSources(ctx, all) {

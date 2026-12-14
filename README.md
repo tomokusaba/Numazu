@@ -8,7 +8,7 @@ Azure Static Web Apps で配信する静的サイトです。ルートにある�
 
 | 場所 | 内容 |
 | --- | --- |
-| `index.html`, `eat/`, `port/`, `see/`, `history/`, `plan/`, `access/`, `about/` | 日本語の8シート（生成物） |
+| `index.html`, `eat/`, `port/`, `see/`, `history/`, `pilgrimage/`, `plan/`, `access/`, `about/` | 日本語の9シート（生成物） |
 | `en/` | 英語版（生成物） |
 | `404.html`, `robots.txt`, `staticwebapp.config.json` | Static Web Apps の設定と補助ファイル |
 | `assets/` | CSS、JS、favicon。外部フォントや外部通信はなし |
@@ -28,6 +28,7 @@ node tools\build.mjs
 | 港と名物 | `tools/content/port.mjs` |
 | 観る | `tools/content/see.mjs` |
 | 歴史 | `tools/content/history.mjs` |
+| 聖地巡り | `tools/content/pilgrimage.mjs` |
 | プラン | `tools/content/plan.mjs` |
 | 行き方 | `tools/content/access.mjs` |
 | ホームと出典の説明 | `tools/content/home.mjs`, `about.mjs` |

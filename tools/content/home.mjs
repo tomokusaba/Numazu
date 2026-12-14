@@ -69,6 +69,11 @@ export const home = {
       body: L('沼津市の年表と各史跡のページに基づく年表つき。資料で年号が違うものは併記し、9月24日に休館しそうな資料館も示した。', 'With a timeline from the city\'s chronology and the pages of each site. Differing years are shown side by side, and museums likely to be closed on 24 September are flagged.'),
       go: [['station', L('駅の周り', 'Around the station')], ['kaido', L('東海道', 'Tokaido')], ['goyotei', L('御用邸', 'Imperial Villa')], ['lit', L('文学と建築', 'Literature')]],
     },
+    pilgrimage: {
+      head: L('会場から内浦まで、ラブライブ！サンシャイン!!の舞台を歩く', 'Walk the Love Live! Sunshine!! settings from the venue to Uchiura'),
+      body: L('沼津市公式のロケ地案内と公共交通コースを基に、短時間・半日・内浦1日の回り方を整理。学校・住宅地・道路でのルールと、公式まちあるきスタンプの確認先も載せた。', 'Based on the city\'s official location and public-transport courses, with short, half-day, and Uchiura itineraries. Also covers etiquette around schools, homes, and roads, and where to check the official walking stamps.'),
+      go: [['route-map', L('距離の目安', 'Distances')], ['locations', L('場所', 'Locations')], ['plans', L('回り方', 'Routes')], ['manners', L('マナー', 'Etiquette')], ['stamps', L('スタンプ', 'Stamps')]],
+    },
     plan: {
       head: L('会期の日ごとの目安と、時間別のモデルプラン', 'A day-by-day outline and model plans by available time'),
       body: L('昼休みの1時間、夕方の3時間、日曜の午前など、使える時間に合わせた過ごし方。公式の案内によるものと、筆者の推測を分けて示した。', 'Ways to spend a lunch hour, an evening, or a Sunday morning. Official suggestions and the author\'s guesses are kept apart.'),

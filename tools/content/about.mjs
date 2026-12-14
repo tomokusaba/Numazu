@@ -66,6 +66,7 @@ export const about = {
             L('掲載している現地写真は、このガイドのためにご提供いただいたもの。沼津市のフォト＆ムービーライブラリーや各施設の公式サイトからの転載はしていない。', 'The on-location photographs were contributed to this guide. None were reproduced from the city photo library or the venues’ websites.'),
             L('図はすべて、このガイドのために描いた原画のSVG。地図・断面図・フローは概略で、測量図や設計図ではない。', 'All figures are original SVG drawings made for this guide. The map, section, and flow are sketches, not surveys or plans.'),
             L('提供写真には、現地の看板やキャラクターの掲示が写っている。写真内の図柄だけを切り出して素材として使ってはいない。', 'The contributed photographs include signs and character displays at the locations. We have not extracted the artwork from these photographs for use as separate assets.'),
+            L('「聖地巡り」では、アニメのキャラクター画像・作中画面・公式イラストを転載せず、実在の場所への行き方、現地での行動ルール、一次情報へのリンクだけを載せる。', 'The Pilgrimage sheet does not reproduce character images, scenes, or official illustrations. It contains only directions to real places, on-site conduct, and links to primary information.'),
           ],
         },
       ],

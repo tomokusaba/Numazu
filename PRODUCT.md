@@ -19,11 +19,12 @@ PyCon JP 2027 の参加者。Python を使う開発者・学習者で、主に�
 ## Operating Context
 - ホスティング: Azure Static Web Apps。デプロイスクリプトは Azure 側で生成されるので作らない。ビルド工程のない純粋な静的ファイル（HTML/CSS/JS）を前提にする。
 - 言語: 日本語＋英語（主要ページの英語版も作る）。
-- 参考にした一次情報: 沼津市公式観光サイト numazukanko.jp、沼津観光協会 numazutravel.com、沼津市公式サイト city.numazu.shizuoka.jp、PyCon JP 2027 公式 2027.pycon.jp（会場下見ブログを含む）。
+- 参考にした一次情報: 沼津市公式観光サイト numazukanko.jp、沼津観光協会 numazutravel.com、沼津市公式サイト city.numazu.shizuoka.jp、沼津まちあるきスタンプ公式 llsunshine-numazu.jp、ラブライブ！公式 lovelive-anime.jp、東海バス tokaibus.jp、PyCon JP 2027 公式 2027.pycon.jp（会場下見ブログを含む）。
 
 ## Capabilities and Constraints
 - 立ち位置: 有志による非公式の参加者向けガイド。PyCon JP のロゴは使わず、公式サイトへリンクする。
 - 画像: 図はオリジナルの SVG。掲載写真はユーザー提供のものに限り、外部サイトの写真・文章は転載しない（事実を自分の言葉で要約し、一次情報へリンク）。
+- 聖地巡り: 作品のキャラクター画像・場面・公式イラストは転載せず、実在の場所、移動、現地マナー、一次情報へのリンクだけを案内する。
 - 事実の扱い: 確認できたことだけを書く。変動する情報（営業時間、料金、運行）は「要確認」とし、確認日を示す。2027年9月のイベント開催は未確定のものを断定しない。
 - 非ログイン・個人情報なし。トラッキングなし。
 
