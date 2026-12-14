@@ -234,6 +234,28 @@ export const eat = {
             [L('場所', 'Where'), L('大手町1-1-6 イーラde 3F。南口から徒歩1分、駅から154m', 'Otemachi 1-1-6, Era de 3F; 1 min from the south exit, 154 m from the station')],
             [L('時間', 'Hours'), L('11:00〜21:00（L.O. 20:45）／定休日なし（法定点検日を除く）。71席、予約不可', '11:00–21:00 (last order 20:45); no regular closing day except statutory inspection days. 71 seats; no reservations')],
           ],
+          images: [
+            {
+              src: 'assets/img/uogashi-sushi-platter.jpg', width: 1800, height: 1350,
+              alt: L('魚がし鮨で撮影した、握り鮨などの盛り合わせ。', 'An assortment of nigiri sushi photographed at Uogashi Sushi.'),
+              caption: L('握り鮨などの盛り合わせ（2026年10月10日撮影）。', 'An assortment of nigiri sushi, photographed 10 October 2026.'),
+            },
+            {
+              src: 'assets/img/uogashi-sushi-character-display.jpg', width: 1800, height: 2400,
+              alt: L('店内に飾られたキャラクターパネル。', 'A character display inside the restaurant.'),
+              caption: L('店内のキャラクターパネル（2026年10月10日撮影）。', 'Character display inside the restaurant, photographed 10 October 2026.'),
+            },
+            {
+              src: 'assets/img/uogashi-sushi-menu.jpg', width: 1800, height: 1350,
+              alt: L('注文用タッチパネルに表示された、鮨のセットメニュー。', 'Sushi set menus shown on the ordering touchscreen.'),
+              caption: L('注文用タッチパネルの表示（2026年10月10日撮影）。内容・価格は変更される場合があります。', 'Ordering touchscreen photographed 10 October 2026. Items and prices may change.'),
+            },
+            {
+              src: 'assets/img/uogashi-sushi-storefront.jpg', width: 1800, height: 1350,
+              alt: L('沼津魚がし鮨の店頭看板と、本日のおすすめを案内するボード。', 'Uogashi Sushi storefront sign and a board listing the day’s recommendations.'),
+              caption: L('店頭の看板とおすすめ案内（2026年10月10日撮影）。', 'Storefront sign and recommendations, photographed 10 October 2026.'),
+            },
+          ],
           first: L('昼は「おもてなしランチ」。', 'At lunch, the "Omotenashi lunch".'),
           voice: L('土曜の夕方でも入れた、ネタが大きく安定している、という口コミがある。生ビール半額などのサービス日が出てくる。', 'Reviews say it took walk-ins even on a Saturday evening and call the toppings generous and consistent; there are mentions of half-price draft beer days.'),
           tb: T('22004788', '3.43', 445, '1,000～1,999', '2,000～2,999'),
