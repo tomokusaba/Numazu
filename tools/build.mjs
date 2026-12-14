@@ -349,6 +349,8 @@ const HOSTS = {
   'www.llsunshine-numazu.jp': L('沼津まちあるきスタンプ公式', 'Official Numazu walking-stamp site'),
   'www.lovelive-anime.jp': L('ラブライブ！公式サイト', 'Love Live! official site'),
   'www.tokaibus.jp': L('東海バス', 'Tokai Bus'),
+  'www.e-bivi.com': L('BiVi沼津', 'BiVi Numazu'),
+  'premiumshop.tokyo': L('プレミアムショップ公式', 'Premium Shop (official)'),
 };
 
 function renderSources(ctx, all) {

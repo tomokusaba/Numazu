@@ -71,7 +71,7 @@ export const home = {
     },
     pilgrimage: {
       head: L('会場から内浦まで、ラブライブ！サンシャイン!!の舞台を歩く', 'Walk the Love Live! Sunshine!! settings from the venue to Uchiura'),
-      body: L('沼津市公式のロケ地案内と公共交通コースを基に、短時間・半日・内浦1日の回り方を整理。学校・住宅地・道路でのルールと、公式まちあるきスタンプの確認先も載せた。', 'Based on the city\'s official location and public-transport courses, with short, half-day, and Uchiura itineraries. Also covers etiquette around schools, homes, and roads, and where to check the official walking stamps.'),
+      body: L('沼津市公式のロケ地案内と公共交通コースを基に、会場隣のBiVi沼津プレミアムショップ、短時間・半日・内浦1日の回り方を整理。学校・住宅地・道路でのルールと、公式まちあるきスタンプの確認先も載せた。', 'Based on the city\'s official location and public-transport courses, with the BiVi Numazu Premium Shop next to the venue, plus short, half-day, and Uchiura itineraries. Also covers etiquette around schools, homes, and roads, and where to check the official walking stamps.'),
       go: [['route-map', L('距離の目安', 'Distances')], ['locations', L('場所', 'Locations')], ['plans', L('回り方', 'Routes')], ['manners', L('マナー', 'Etiquette')], ['stamps', L('スタンプ', 'Stamps')]],
     },
     plan: {

@@ -19,6 +19,16 @@ const TOKAI_BUS = S(
   'Tokai Bus timetable from Numazu Station',
   'https://www.tokaibus.jp/images/6145.pdf',
 );
+const BIVI = S(
+  'BiVi沼津 店舗ページ',
+  'BiVi Numazu shop page',
+  'https://www.e-bivi.com/numazu/shop/index.jsp?bf=1&fmt=1&shopid=3028',
+);
+const PREMIUM_SHOP = S(
+  'プレミアムショップ BiVi沼津店 公式',
+  'BiVi Numazu Premium Shop (official)',
+  'https://premiumshop.tokyo/lovelive_BiVinumazu/',
+);
 
 export const pilgrimage = {
   title: L('聖地巡り', 'Pilgrimage'),
@@ -38,6 +48,7 @@ export const pilgrimage = {
           no: 6,
           steps: [
             { t: L('プラサ ヴェルデ', 'Plaza Verde'), s: L('会場。北口側の出発点', 'The venue, starting on the north side'), subject: true },
+            { t: L('BiVi沼津 1階のプレミアムショップ', 'BiVi Numazu Premium Shop, 1F'), s: L('会場の隣。グッズ販売の必須スポット', 'Next to the venue; an essential stop for merchandise') },
             { t: L('沼津駅南口', 'Numazu Station south exit'), s: L('改札外で北口側へ行き来せず、地上を回る', 'Go around at street level; the exits are not connected outside the gates') },
             { t: L('東海バス 3番のりば', 'Tokai Bus stand 3'), s: L('内浦方面。行先・系統は当日の案内で確認', 'For Uchiura; check the destination and route number on the day') },
             { t: L('長井崎小中一貫学校入口周辺', 'Around Nagaizaki school entrance'), s: L('公共の待合所・バス停周辺だけを見る', 'View only the public bus stop and waiting area') },
@@ -48,7 +59,7 @@ export const pilgrimage = {
           type: 'contacts',
           title: L('使える時間の目安', 'Rough time needed'),
           rows: [
-            { k: L('60〜90分', '60–90 minutes'), v: L('会場、沼津駅北口・南口、仲見世通り。会議の合間向き。', 'The venue, both station exits, and Nakamise Street—suitable between sessions.') },
+            { k: L('60〜90分', '60–90 minutes'), v: L('会場、BiVi沼津のプレミアムショップ、沼津駅北口・南口、仲見世通り。会議の合間・前後向き。', 'The venue, the BiVi Numazu Premium Shop, both station exits, and Nakamise Street—suitable around conference sessions.') },
             { k: L('3〜5時間', '3–5 hours'), v: L('中央公園・狩野川・沼津港・びゅうお。バスの待ち時間を含める。', 'Central Park, the Kano River, Numazu Port, and Byuo, including bus waiting time.') },
             { k: L('5〜7時間', '5–7 hours'), v: L('内浦のバス停、三の浦、三津海水浴場、水族館。会議外の日に。', 'Uchiura bus stops, Sannoura, Mito Beach, and the aquarium—best on a day outside the conference.') },
           ],
@@ -69,8 +80,8 @@ export const pilgrimage = {
           rows: [
             [
               L('会場周辺', 'Near the venue'),
-              L('プラサ ヴェルデ／沼津駅', 'Plaza Verde / Numazu Station'),
-              L('公式案内ではプラサ ヴェルデが2期以降の新しい活動拠点、駅北口・南口周辺が舞台として紹介される。会場施設の公開範囲と駅の南北構造を守る。', 'The official route presents Plaza Verde as a new activity base from the second season and the areas by both station exits as settings. Stay within public facility areas and observe the station\'s north-south layout.'),
+              L('プラサ ヴェルデ／BiVi沼津／沼津駅', 'Plaza Verde / BiVi Numazu / Numazu Station'),
+              L('BiVi沼津はプラサ ヴェルデの隣にあり、1階に「ラブライブ！サンシャイン!!＆幻日のヨハネ プレミアムショップ」がある。会場の外へ出たら最初に確認したい場所。営業日・時間は公式サイトで要確認。', 'BiVi Numazu is next to Plaza Verde, with the “Love Live! Sunshine!! & Yohane of the Parhelion Premium Shop” on the first floor. Check this first after leaving the venue; verify opening days and hours on the official site.'),
             ],
             [
               L('市街地', 'City center'),
@@ -104,7 +115,17 @@ export const pilgrimage = {
             ],
           ],
           note: L('各場所の最新の営業時間・休業日・入館条件は、「観る」「行き方」と、表の出典リンクで確認する。', 'Check current hours, closures, and admission conditions on the See and Access sheets and at the table\'s source links.'),
-          src: [OFFICIAL_ROUTE, PUBLIC_TRANSPORT_ROUTE, CITY('/takara100/category/nigiwai/092.htm', 'ぬまづの宝100選「ラブライブ！サンシャイン!!の聖地」', 'Numazu 100 Treasures: Love Live! Sunshine!! pilgrimage sites')],
+          src: [BIVI, PREMIUM_SHOP, OFFICIAL_ROUTE, PUBLIC_TRANSPORT_ROUTE, CITY('/takara100/category/nigiwai/092.htm', 'ぬまづの宝100選「ラブライブ！サンシャイン!!の聖地」', 'Numazu 100 Treasures: Love Live! Sunshine!! pilgrimage sites')],
+        },
+        {
+          type: 'contacts',
+          title: L('会場の隣：BiVi沼津プレミアムショップ', 'Next to the venue: BiVi Numazu Premium Shop'),
+          rows: [
+            { k: L('場所', 'Where'), v: L('BiVi沼津1階（大手町1-1-5）。プラサ ヴェルデ（1-1-4）の隣。', 'BiVi Numazu, 1st floor (1-1-5 Otemachi), next to Plaza Verde (1-1-4).') },
+            { k: L('現行営業時間', 'Current hours'), v: L('2026年12月15日確認：月〜金11:00〜19:00、土日祝11:00〜20:00。カプセルトイもこの営業時間。臨時休業・変更あり。', 'Checked 15 December 2026: 11:00–19:00 Monday–Friday and 11:00–20:00 weekends/holidays. Capsule-toy machines follow these hours; temporary closures and changes may apply.') },
+            { k: L('会期で確認', 'For the conference'), v: L('2027年9月の営業は未公表。金曜24日・土曜25日だけでなく、スプリントの26日も公式サイトの最新案内を確認する。', 'Hours for September 2027 are not yet announced. Check the official page for Friday 24th, Saturday 25th, and sprint day, Sunday 26th.') },
+          ],
+          src: [BIVI, PREMIUM_SHOP],
         },
       ],
     },
@@ -120,11 +141,12 @@ export const pilgrimage = {
           dur: L('約60〜90分・推測', 'About 60–90 minutes, estimate'),
           steps: [
             { tm: '0:00', t: L('プラサ ヴェルデの公開されている通路・外観から始める。施設の指示や催事の動線を優先する。', 'Start with the public passages and exterior of Plaza Verde. Follow facility instructions and event routes.'), href: 'access/#venue', guess: true },
-            { tm: '0:20', t: L('沼津駅北口へ。南口へ行くなら改札内の乗客用通路には入らず、地上を三ツ目ガード方面へ回る。', 'Go to the station north exit. For the south side, do not use the passenger-only through route; go around at street level via the Mitsume underpass.'), href: 'access/#station', guess: true },
-            { tm: '0:45', t: L('南口・アントレ周辺と仲見世通りを確認し、会場へ戻る。', 'Visit the south exit, Antre, and Nakamise Street, then return to the venue.'), href: 'access/#station', guess: true },
+            { tm: '0:10', t: L('隣のBiVi沼津1階へ。ラブライブ！サンシャイン!!のプレミアムショップを先に回る。営業時間はその日確認する。', 'Go next door to BiVi Numazu, 1st floor. Visit the Love Live! Sunshine!! Premium Shop first, after confirming that day\'s opening hours.'), guess: true },
+            { tm: '0:30', t: L('沼津駅北口へ。南口へ行くなら改札内の乗客用通路には入らず、地上を三ツ目ガード方面へ回る。', 'Go to the station north exit. For the south side, do not use the passenger-only through route; go around at street level via the Mitsume underpass.'), href: 'access/#station', guess: true },
+            { tm: '0:55', t: L('南口・アントレ周辺と仲見世通りを確認し、会場へ戻る。', 'Visit the south exit, Antre, and Nakamise Street, then return to the venue.'), href: 'access/#station', guess: true },
           ],
           note: L('会期中は時間が読みにくい。中央公園や狩野川まで足を延ばす案は、昼休みではなく会議前後に回す。', 'Conference-time breaks are hard to predict. Save a walk to Central Park or the Kano River for before or after the conference, not a lunch break.'),
-          src: [OFFICIAL_ROUTE],
+          src: [BIVI, PREMIUM_SHOP, OFFICIAL_ROUTE],
         },
         {
           type: 'plan',
